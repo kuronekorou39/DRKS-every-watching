@@ -1140,14 +1140,14 @@
       },
       {
        "stream_id": "316847584243",
-       "start": "2026-11-28T13:02:08.000Z",
-       "end": "2026-11-28T17:49:40.275Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-11-28T13:02:15.000Z",
+       "end": "2026-11-28T17:55:18.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "裏ハイパーゲーム大会 FINAL",
        "game": "Special Events",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2943222798",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a012ed261bcae56a24ee_kato_junichi0817_316847584243_1795870928//thumb/thumb0-320x180.jpg"
       }
      ]
     },
