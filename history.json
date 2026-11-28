@@ -1148,6 +1148,17 @@
        "game": "Special Events",
        "url": "https://www.twitch.tv/videos/2943222798",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a012ed261bcae56a24ee_kato_junichi0817_316847584243_1795870928//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316848779763",
+       "start": "2026-11-28T18:58:46.000Z",
+       "end": "2026-11-28T18:59:40.370Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "寝る前に１０分話す",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
