@@ -1159,6 +1159,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2943515409",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/240af7a41cac6fb15bf7_kato_junichi0817_316848779763_1795892326//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316787911794",
+       "start": "2026-11-29T03:30:01.000Z",
+       "end": "2026-11-29T03:39:51.597Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【DAY2】配信者ハイパーゲーム大会FINAL",
+       "game": "Special Events",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
