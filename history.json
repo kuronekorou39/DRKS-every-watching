@@ -1173,14 +1173,14 @@
       },
       {
        "stream_id": "316793388146",
-       "start": "2026-11-30T09:55:54.000Z",
-       "end": "2026-11-30T13:11:04.283Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-11-30T09:55:59.000Z",
+       "end": "2026-11-30T13:17:27.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ハイゲFIANLの出演者一人一人に感謝を述べていく放送",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2945137547",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/238270d7d7ef6d8c230d_kato_junichi0817_316793388146_1796032554//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2042,7 +2042,7 @@
       {
        "stream_id": "316793838066",
        "start": "2026-11-30T11:48:25.000Z",
-       "end": "2026-11-30T13:11:04.284Z",
+       "end": "2026-11-30T13:21:04.100Z",
        "end_source": "poll",
        "live": true,
        "title": "ハイゲfinalとても楽しんでしまい、記憶が混濁している男の放送",
@@ -6296,6 +6296,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2942087570",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/15a753a4f41bf17e5a5e_batora324_316767985649_1795769233//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316856613107",
+       "start": "2026-11-30T13:12:46.000Z",
+       "end": "2026-11-30T13:21:04.101Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ハイゲ緊張した",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
