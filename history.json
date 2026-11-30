@@ -1174,7 +1174,7 @@
       {
        "stream_id": "316793388146",
        "start": "2026-11-30T09:55:54.000Z",
-       "end": "2026-11-30T12:31:03.408Z",
+       "end": "2026-11-30T12:41:03.825Z",
        "end_source": "poll",
        "live": true,
        "title": "ハイゲFIANLの出演者一人一人に感謝を述べていく放送",
@@ -2042,7 +2042,7 @@
       {
        "stream_id": "316793838066",
        "start": "2026-11-30T11:48:25.000Z",
-       "end": "2026-11-30T12:31:03.409Z",
+       "end": "2026-11-30T12:41:03.825Z",
        "end_source": "poll",
        "live": true,
        "title": "ハイゲfinalとても楽しんでしまい、記憶が混濁している男の放送",
@@ -5521,14 +5521,14 @@
       },
       {
        "stream_id": "316782170737",
-       "start": "2026-11-30T10:59:05.000Z",
-       "end": "2026-11-30T12:31:03.410Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-11-30T10:59:12.000Z",
+       "end": "2026-11-30T12:34:50.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "お疲れさまでした",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2945160151",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5817d3eea45a13d79c81_assarisyoko1_316782170737_1796036345//thumb/thumb0-320x180.jpg"
       }
      ]
     }
