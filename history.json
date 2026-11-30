@@ -1174,7 +1174,7 @@
       {
        "stream_id": "316793388146",
        "start": "2026-11-30T09:55:54.000Z",
-       "end": "2026-11-30T11:41:05.718Z",
+       "end": "2026-11-30T11:51:03.799Z",
        "end_source": "poll",
        "live": true,
        "title": "ハイゲFIANLの出演者一人一人に感謝を述べていく放送",
@@ -2038,6 +2038,17 @@
        "game": "PUBG: BATTLEGROUNDS",
        "url": "https://www.twitch.tv/videos/2942015924",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/914ea834489be7f78e61_indegnasen0706_316841260403_1795758389//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316793838066",
+       "start": "2026-11-30T11:48:25.000Z",
+       "end": "2026-11-30T11:51:03.800Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ハイゲfinalとても楽しんでしまい、記憶が混濁している男の放送",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -3579,7 +3590,7 @@
       {
        "stream_id": "316781640305",
        "start": "2026-11-30T08:19:59.000Z",
-       "end": "2026-11-30T11:41:05.720Z",
+       "end": "2026-11-30T11:51:03.801Z",
        "end_source": "poll",
        "live": true,
        "title": "ハイゲ 楽しかったんだよ",
@@ -5511,7 +5522,7 @@
       {
        "stream_id": "316782170737",
        "start": "2026-11-30T10:59:05.000Z",
-       "end": "2026-11-30T11:41:05.720Z",
+       "end": "2026-11-30T11:51:03.801Z",
        "end_source": "poll",
        "live": true,
        "title": "お疲れさまでした",
