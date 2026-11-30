@@ -2671,7 +2671,7 @@
        "start": "2026-11-30T02:52:00.000Z",
        "end": "2026-11-30T06:40:53.648Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "ハイパーゲーム大会を語る",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
