@@ -2063,14 +2063,14 @@
       },
       {
        "stream_id": "316859458163",
-       "start": "2026-12-01T07:04:17.000Z",
-       "end": "2026-12-01T09:02:06.014Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-01T07:04:22.000Z",
+       "end": "2026-12-01T09:02:56.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "坂ちゃん達と飲みにいく前にお話しをする",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2945982937",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/241d885292a85196d99f_indegnasen0706_316859458163_1796108657//thumb/thumb0-320x180.jpg"
       }
      ]
     }
