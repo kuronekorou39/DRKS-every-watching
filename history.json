@@ -1196,7 +1196,7 @@
       {
        "stream_id": "316800440690",
        "start": "2026-12-02T01:22:39.000Z",
-       "end": "2026-12-02T08:03:04.604Z",
+       "end": "2026-12-02T08:13:06.265Z",
        "end_source": "poll",
        "live": true,
        "title": "今日のムラゲは何？今日のムラゲはVALO #VCT2026JP",
@@ -2082,6 +2082,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2945982937",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/241d885292a85196d99f_indegnasen0706_316859458163_1796108657//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316864066547",
+       "start": "2026-12-02T08:12:44.000Z",
+       "end": "2026-12-02T08:13:06.265Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "本日より通常運転 さぁ何をしようかナ！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -3645,7 +3656,7 @@
       {
        "stream_id": "316801425010",
        "start": "2026-12-02T07:20:14.000Z",
-       "end": "2026-12-02T08:03:04.605Z",
+       "end": "2026-12-02T08:13:06.266Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍！！！",
