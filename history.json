@@ -2086,7 +2086,7 @@
       {
        "stream_id": "316864066547",
        "start": "2026-12-02T08:12:44.000Z",
-       "end": "2026-12-02T14:43:16.957Z",
+       "end": "2026-12-02T14:53:19.997Z",
        "end_source": "poll",
        "live": true,
        "title": "地球迫る隕石を破壊し、地球を救うゲーム。まるでアルマゲドンのように。No Asteroids←本日より通常運転 さぁ何をしようかナ！",
@@ -3656,7 +3656,7 @@
       {
        "stream_id": "316801425010",
        "start": "2026-12-02T07:20:14.000Z",
-       "end": "2026-12-02T14:43:16.958Z",
+       "end": "2026-12-02T14:53:19.998Z",
        "end_source": "poll",
        "live": true,
        "title": "ポケットモンスターソード 人生縛り",
@@ -5052,7 +5052,7 @@
       {
        "stream_id": "J5f999vd4Mo",
        "start": "2026-12-02T13:49:48.000Z",
-       "end": "2026-12-02T14:43:16.959Z",
+       "end": "2026-12-02T14:53:19.999Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ］本日は皆様に謝罪がございます。更にまさかの半導体が後場に撃沈。明日はついに革ジャン公聴会の公開ライブ。これマンデーくるのか？どうなるトラウマのアメリカ相場見届け生放送！！",
@@ -6421,7 +6421,7 @@
       {
        "stream_id": "316802286706",
        "start": "2026-12-02T11:35:11.000Z",
-       "end": "2026-12-02T14:43:16.959Z",
+       "end": "2026-12-02T14:53:19.999Z",
        "end_source": "poll",
        "live": true,
        "title": "赤帯チャレンジ S＋5475～",
@@ -6725,14 +6725,14 @@
       },
       {
        "stream_id": "316802476146",
-       "start": "2026-12-02T12:03:52.000Z",
-       "end": "2026-12-02T14:43:16.959Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-02T12:03:57.000Z",
+       "end": "2026-12-02T14:52:44.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ピエロのハイゲ振り返り",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/bakumatsu_shishi",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2947018201",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/480e83f31c75328c800c_bakumatsu_shishi_316802476146_1796213032//thumb/thumb0-320x180.jpg"
       }
      ]
     },
