@@ -2085,14 +2085,14 @@
       },
       {
        "stream_id": "316864066547",
-       "start": "2026-12-02T08:12:44.000Z",
-       "end": "2026-12-02T16:33:28.902Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-02T08:12:49.000Z",
+       "end": "2026-12-02T16:39:11.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "地球迫る隕石を破壊し、地球を救うゲーム。まるでアルマゲドンのように。No Asteroids←本日より通常運転 さぁ何をしようかナ！",
        "game": "No Asteroids",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2946930394",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/c52fdbd92e0cbc3b345a_indegnasen0706_316864066547_1796199164//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -3656,7 +3656,7 @@
       {
        "stream_id": "316801425010",
        "start": "2026-12-02T07:20:14.000Z",
-       "end": "2026-12-02T16:33:28.903Z",
+       "end": "2026-12-02T16:43:29.494Z",
        "end_source": "poll",
        "live": true,
        "title": "ポケットモンスターソード 人生縛り",
@@ -6421,7 +6421,7 @@
       {
        "stream_id": "316802286706",
        "start": "2026-12-02T11:35:11.000Z",
-       "end": "2026-12-02T16:33:28.903Z",
+       "end": "2026-12-02T16:43:29.495Z",
        "end_source": "poll",
        "live": true,
        "title": "赤帯チャレンジ S＋5475～",
