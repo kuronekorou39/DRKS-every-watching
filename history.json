@@ -1196,7 +1196,7 @@
       {
        "stream_id": "316800440690",
        "start": "2026-12-02T01:22:39.000Z",
-       "end": "2026-12-02T12:03:16.942Z",
+       "end": "2026-12-02T12:13:20.106Z",
        "end_source": "poll",
        "live": true,
        "title": "ムラゲVSDFM 2027 VCT Pacific Kickoff Japan Qualifier - Playoffs - Day 1をみてゆく～ #VCT2026JP VALORANT",
@@ -2086,7 +2086,7 @@
       {
        "stream_id": "316864066547",
        "start": "2026-12-02T08:12:44.000Z",
-       "end": "2026-12-02T12:03:16.943Z",
+       "end": "2026-12-02T12:13:20.107Z",
        "end_source": "poll",
        "live": true,
        "title": "地球迫る隕石を破壊し、地球を救うゲーム。まるでアルマゲドンのように。No Asteroids←本日より通常運転 さぁ何をしようかナ！",
@@ -3656,7 +3656,7 @@
       {
        "stream_id": "316801425010",
        "start": "2026-12-02T07:20:14.000Z",
-       "end": "2026-12-02T12:03:16.943Z",
+       "end": "2026-12-02T12:13:20.108Z",
        "end_source": "poll",
        "live": true,
        "title": "ポケットモンスターソード 人生縛り",
@@ -6410,7 +6410,7 @@
       {
        "stream_id": "316802286706",
        "start": "2026-12-02T11:35:11.000Z",
-       "end": "2026-12-02T12:03:16.944Z",
+       "end": "2026-12-02T12:13:20.109Z",
        "end_source": "poll",
        "live": true,
        "title": "うい～ｗ",
@@ -6711,6 +6711,17 @@
        "game": "Overwatch",
        "url": "https://www.twitch.tv/videos/2942137140",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/732958f66da4330e6409_bakumatsu_shishi_316780171250_1795777201//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316802476146",
+       "start": "2026-12-02T12:03:52.000Z",
+       "end": "2026-12-02T12:13:20.109Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ピエロのハイゲ振り返り",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/bakumatsu_shishi",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
       }
      ]
     },
