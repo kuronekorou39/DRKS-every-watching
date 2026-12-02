@@ -1196,7 +1196,7 @@
       {
        "stream_id": "316800440690",
        "start": "2026-12-02T01:22:39.000Z",
-       "end": "2026-12-02T07:13:06.037Z",
+       "end": "2026-12-02T07:23:04.312Z",
        "end_source": "poll",
        "live": true,
        "title": "今日のムラゲは何？今日のムラゲはVALO #VCT2026JP",
@@ -3641,6 +3641,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2945105924",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/66235a37c878debbed1a_yuyuta0702_316781640305_1796026799//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316801425010",
+       "start": "2026-12-02T07:20:14.000Z",
+       "end": "2026-12-02T07:23:04.314Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍！！！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
