@@ -1195,14 +1195,14 @@
       },
       {
        "stream_id": "316800440690",
-       "start": "2026-12-02T01:22:39.000Z",
-       "end": "2026-12-02T12:53:17.491Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-02T01:22:44.000Z",
+       "end": "2026-12-02T12:59:20.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ムラゲVSDFM 2027 VCT Pacific Kickoff Japan Qualifier - Playoffs - Day 1をみてゆく～ #VCT2026JP VALORANT",
        "game": "VALORANT",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2946697005",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/226c4ecb474a553a61ab_kato_junichi0817_316800440690_1796174559//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2086,7 +2086,7 @@
       {
        "stream_id": "316864066547",
        "start": "2026-12-02T08:12:44.000Z",
-       "end": "2026-12-02T12:53:17.492Z",
+       "end": "2026-12-02T13:03:17.141Z",
        "end_source": "poll",
        "live": true,
        "title": "地球迫る隕石を破壊し、地球を救うゲーム。まるでアルマゲドンのように。No Asteroids←本日より通常運転 さぁ何をしようかナ！",
@@ -3656,7 +3656,7 @@
       {
        "stream_id": "316801425010",
        "start": "2026-12-02T07:20:14.000Z",
-       "end": "2026-12-02T12:53:17.493Z",
+       "end": "2026-12-02T13:03:17.142Z",
        "end_source": "poll",
        "live": true,
        "title": "ポケットモンスターソード 人生縛り",
@@ -6410,7 +6410,7 @@
       {
        "stream_id": "316802286706",
        "start": "2026-12-02T11:35:11.000Z",
-       "end": "2026-12-02T12:53:17.493Z",
+       "end": "2026-12-02T13:03:17.142Z",
        "end_source": "poll",
        "live": true,
        "title": "赤帯チャレンジ S＋5475～",
@@ -6715,7 +6715,7 @@
       {
        "stream_id": "316802476146",
        "start": "2026-12-02T12:03:52.000Z",
-       "end": "2026-12-02T12:53:17.494Z",
+       "end": "2026-12-02T13:03:17.143Z",
        "end_source": "poll",
        "live": true,
        "title": "ピエロのハイゲ振り返り",
