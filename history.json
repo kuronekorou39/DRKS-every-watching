@@ -6420,14 +6420,14 @@
       },
       {
        "stream_id": "316802286706",
-       "start": "2026-12-02T11:35:11.000Z",
-       "end": "2026-12-02T20:23:28.832Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-02T11:35:17.000Z",
+       "end": "2026-12-02T20:25:21.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "赤帯チャレンジ S＋5475～",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2947004785",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/94f2f37d074603370199_batora324_316802286706_1796211311//thumb/thumb0-320x180.jpg"
       }
      ]
     }
