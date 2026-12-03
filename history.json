@@ -3674,6 +3674,17 @@
        "game": "Pokémon Sword/Shield",
        "url": "https://www.twitch.tv/videos/2946912259",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e12d71eef7281cfe2e13_yuyuta0702_316801425010_1796196014//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316868683635",
+       "start": "2026-12-03T09:01:12.000Z",
+       "end": "2026-12-03T09:04:21.189Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
