@@ -2096,14 +2096,14 @@
       },
       {
        "stream_id": "316794012657",
-       "start": "2026-12-03T03:32:43.000Z",
-       "end": "2026-12-03T07:34:20.733Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-03T03:32:48.000Z",
+       "end": "2026-12-03T07:43:33.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "メシを食らい17時までダラダラとす",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2947712355",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/918f92a36c6e788f3960_indegnasen0706_316794012657_1796268763//thumb/thumb0-320x180.jpg"
       }
      ]
     }
