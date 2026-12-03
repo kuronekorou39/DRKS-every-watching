@@ -5107,7 +5107,7 @@
       {
        "stream_id": "yZb3p4H6ZSg",
        "start": "2026-12-03T13:48:58.000Z",
-       "end": "2026-12-03T14:54:36.323Z",
+       "end": "2026-12-03T15:04:36.047Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】命運を決めるエヌビディア革ジャンの米国公聴会を一緒に見ていく生放送！更にアメリカ相場も同時進行なのでヤバすぎる。どうなる半導体AIの未来は。同時通訳できるとこはしていく男。",
@@ -5698,7 +5698,7 @@
       {
        "stream_id": "316869087859",
        "start": "2026-12-03T10:56:36.000Z",
-       "end": "2026-12-03T14:54:36.323Z",
+       "end": "2026-12-03T15:04:36.047Z",
        "end_source": "poll",
        "live": true,
        "title": "テリファーです！",
@@ -6498,7 +6498,7 @@
       {
        "stream_id": "316807290866",
        "start": "2026-12-03T13:22:12.000Z",
-       "end": "2026-12-03T14:54:36.324Z",
+       "end": "2026-12-03T15:04:36.047Z",
        "end_source": "poll",
        "live": true,
        "title": "昨日爆森した男赤帯は近い S＋5708～",
@@ -6813,14 +6813,14 @@
       },
       {
        "stream_id": "316869460339",
-       "start": "2026-12-03T12:06:12.000Z",
-       "end": "2026-12-03T14:54:36.324Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-03T12:06:17.000Z",
+       "end": "2026-12-03T15:02:22.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ピエロのハイゲ振り返り②(ハイゲ本編と飲み会)",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/bakumatsu_shishi",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2947929157",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d7cc26be7151b1136f4a_bakumatsu_shishi_316869460339_1796299572//thumb/thumb0-320x180.jpg"
       }
      ]
     },
