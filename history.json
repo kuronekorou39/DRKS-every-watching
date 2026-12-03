@@ -4082,7 +4082,7 @@
       {
        "stream_id": "316869627507",
        "start": "2026-12-03T12:36:43.000Z",
-       "end": "2026-12-03T13:14:36.202Z",
+       "end": "2026-12-03T13:24:34.821Z",
        "end_source": "poll",
        "live": true,
        "title": "軽く小一時間だけハイゲやらDRKSの飲み会やらを振り返る男",
@@ -5687,7 +5687,7 @@
       {
        "stream_id": "316869087859",
        "start": "2026-12-03T10:56:36.000Z",
-       "end": "2026-12-03T13:14:36.202Z",
+       "end": "2026-12-03T13:24:34.821Z",
        "end_source": "poll",
        "live": true,
        "title": "テリファーです！",
@@ -6483,6 +6483,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2947004785",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/94f2f37d074603370199_batora324_316802286706_1796211311//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316807290866",
+       "start": "2026-12-03T13:22:12.000Z",
+       "end": "2026-12-03T13:24:34.822Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急】Youtubeの登録者が10万人いきそうな件について",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
@@ -6792,7 +6803,7 @@
       {
        "stream_id": "316869460339",
        "start": "2026-12-03T12:06:12.000Z",
-       "end": "2026-12-03T13:14:36.203Z",
+       "end": "2026-12-03T13:24:34.822Z",
        "end_source": "poll",
        "live": true,
        "title": "ピエロのハイゲ振り返り②(ハイゲ本編と飲み会)",
