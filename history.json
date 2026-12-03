@@ -4081,14 +4081,14 @@
       },
       {
        "stream_id": "316869627507",
-       "start": "2026-12-03T12:36:43.000Z",
-       "end": "2026-12-03T13:44:34.895Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-03T12:36:48.000Z",
+       "end": "2026-12-03T13:47:13.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "軽く小一時間だけハイゲやらDRKSの飲み会やらを振り返る男",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/oniyadayo",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oniyadayo-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2947943703",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/25ec7928164c566d75f9_oniyadayo_316869627507_1796301403//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -5103,6 +5103,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=U-eOrtQNtzo",
        "thumb": "https://i.ytimg.com/vi/U-eOrtQNtzo/mqdefault.jpg"
+      },
+      {
+       "stream_id": "yZb3p4H6ZSg",
+       "start": "2026-12-03T13:48:58.000Z",
+       "end": "2026-12-03T13:54:34.998Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急株ライブ】命運を決めるエヌビディア革ジャンの米国公聴会を一緒に見ていく生放送！更にアメリカ相場も同時進行なのでヤバすぎる。どうなる半導体AIの未来は。同時通訳できるとこはしていく男。",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=yZb3p4H6ZSg",
+       "thumb": "https://i.ytimg.com/vi/yZb3p4H6ZSg/mqdefault.jpg?v=6b10e2a6"
       }
      ]
     }
@@ -5687,7 +5698,7 @@
       {
        "stream_id": "316869087859",
        "start": "2026-12-03T10:56:36.000Z",
-       "end": "2026-12-03T13:44:34.895Z",
+       "end": "2026-12-03T13:54:34.998Z",
        "end_source": "poll",
        "live": true,
        "title": "テリファーです！",
@@ -6487,7 +6498,7 @@
       {
        "stream_id": "316807290866",
        "start": "2026-12-03T13:22:12.000Z",
-       "end": "2026-12-03T13:44:34.895Z",
+       "end": "2026-12-03T13:54:34.999Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急】Youtubeの登録者が10万人いきそうな件について",
@@ -6803,7 +6814,7 @@
       {
        "stream_id": "316869460339",
        "start": "2026-12-03T12:06:12.000Z",
-       "end": "2026-12-03T13:44:34.895Z",
+       "end": "2026-12-03T13:54:34.999Z",
        "end_source": "poll",
        "live": true,
        "title": "ピエロのハイゲ振り返り②(ハイゲ本編と飲み会)",
