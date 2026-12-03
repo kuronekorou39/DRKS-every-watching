@@ -4078,6 +4078,17 @@
        "game": "Powerful Pro Yakyuu 2026-2027",
        "url": "https://www.twitch.tv/videos/2942207564",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d7e1ff603a0ef370f96a_oniyadayo_316769216625_1795785612//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316869627507",
+       "start": "2026-12-03T12:36:43.000Z",
+       "end": "2026-12-03T12:44:21.484Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "軽く小一時間だけハイゲやらDRKSの飲み会やらを振り返る男",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/oniyadayo",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oniyadayo-320x180.jpg"
       }
      ]
     },
@@ -5676,7 +5687,7 @@
       {
        "stream_id": "316869087859",
        "start": "2026-12-03T10:56:36.000Z",
-       "end": "2026-12-03T12:34:19.933Z",
+       "end": "2026-12-03T12:44:21.484Z",
        "end_source": "poll",
        "live": true,
        "title": "テリファーです！",
@@ -6781,7 +6792,7 @@
       {
        "stream_id": "316869460339",
        "start": "2026-12-03T12:06:12.000Z",
-       "end": "2026-12-03T12:34:19.933Z",
+       "end": "2026-12-03T12:44:21.484Z",
        "end_source": "poll",
        "live": true,
        "title": "ピエロのハイゲ振り返り②(ハイゲ本編と飲み会)",
