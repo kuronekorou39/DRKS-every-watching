@@ -3677,14 +3677,14 @@
       },
       {
        "stream_id": "316868683635",
-       "start": "2026-12-03T09:01:12.000Z",
-       "end": "2026-12-03T11:34:19.365Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-03T09:01:17.000Z",
+       "end": "2026-12-03T11:42:27.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "押忍",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2947857793",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f7e4176379d2dfd2ac69_yuyuta0702_316868683635_1796288472//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -5676,7 +5676,7 @@
       {
        "stream_id": "316869087859",
        "start": "2026-12-03T10:56:36.000Z",
-       "end": "2026-12-03T11:34:19.366Z",
+       "end": "2026-12-03T11:44:19.943Z",
        "end_source": "poll",
        "live": true,
        "title": "テリファーです！",
