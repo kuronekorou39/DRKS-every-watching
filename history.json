@@ -1206,14 +1206,14 @@
       },
       {
        "stream_id": "316809764594",
-       "start": "2026-12-04T04:55:20.000Z",
-       "end": "2026-12-04T07:45:21.723Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-04T04:55:25.000Z",
+       "end": "2026-12-04T07:47:37.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "復活",
        "game": "ROB RUN",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2948665463",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b76ba7bea52b0c4b28df_kato_junichi0817_316809764594_1796360120//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2115,6 +2115,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2947712355",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/918f92a36c6e788f3960_indegnasen0706_316794012657_1796268763//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316799397105",
+       "start": "2026-12-04T07:53:01.000Z",
+       "end": "2026-12-04T07:55:21.036Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "布団ちゃんと申します",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
