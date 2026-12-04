@@ -1203,6 +1203,17 @@
        "game": "VALORANT",
        "url": "https://www.twitch.tv/videos/2946697005",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/226c4ecb474a553a61ab_kato_junichi0817_316800440690_1796174559//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316809764594",
+       "start": "2026-12-04T04:55:20.000Z",
+       "end": "2026-12-04T05:05:04.120Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "復活",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
