@@ -1229,7 +1229,7 @@
       {
        "stream_id": "316799781233",
        "start": "2026-12-04T09:56:49.000Z",
-       "end": "2026-12-04T13:25:30.011Z",
+       "end": "2026-12-04T13:35:31.947Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズ４をやっていく初日",
@@ -2141,7 +2141,7 @@
       {
        "stream_id": "316799397105",
        "start": "2026-12-04T07:53:01.000Z",
-       "end": "2026-12-04T13:25:30.012Z",
+       "end": "2026-12-04T13:35:31.948Z",
        "end_source": "poll",
        "live": true,
        "title": "ＤＱＭ４ 人生縛りで行きます ネタバレ禁止← この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD←布団ちゃんと申します",
@@ -2808,6 +2808,17 @@
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
        "thumb": "https://images.kick.com/video_thumbnails/HoxRLbl2K6lU/WTp7GgW20xBl/480.webp"
+      },
+      {
+       "stream_id": "kick-2026-12-04T13:29:41.000Z",
+       "start": "2026-12-04T13:29:41.000Z",
+       "end": "2026-12-04T13:35:31.949Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "雑談",
+       "game": "Just Chatting",
+       "url": "https://kick.com/mokoutoaruotoko",
+       "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
       }
      ]
     }
@@ -5173,7 +5184,7 @@
       {
        "stream_id": "VPK2FxMlNfM",
        "start": "2026-12-04T12:45:40.000Z",
-       "end": "2026-12-04T13:25:30.013Z",
+       "end": "2026-12-04T13:35:31.949Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】みんなのトラウマ雇用統計がくるぞ！Open AIショックでいきなりの半導体クラッシュ。しかしキオクシアえぐい。金利の不安が出ちまうとマンデーが来る。アメリカ相場よ頑張れ見届け放送！",
@@ -7234,7 +7245,7 @@
       {
        "stream_id": "P0-Vr1A2t0k",
        "start": "2026-12-04T12:01:09.000Z",
-       "end": "2026-12-04T13:25:30.014Z",
+       "end": "2026-12-04T13:35:31.950Z",
        "end_source": "poll",
        "live": true,
        "title": "幕末志士のDARK SOULS　番外編「DLC最速突破SP」",
