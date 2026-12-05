@@ -1236,6 +1236,17 @@
        "game": "DRAGON QUEST MONSTERS: The Withered World",
        "url": "https://www.twitch.tv/videos/2948781637",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/fcd075287882cd35b5a0_kato_junichi0817_316799781233_1796378209//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316803244657",
+       "start": "2026-12-05T03:46:26.000Z",
+       "end": "2026-12-05T03:56:08.980Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "１６時からムラゲを見る",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -6586,7 +6597,7 @@
       {
        "stream_id": "316803040241",
        "start": "2026-12-05T02:37:44.000Z",
-       "end": "2026-12-05T03:46:10.037Z",
+       "end": "2026-12-05T03:56:08.982Z",
        "end_source": "poll",
        "live": true,
        "title": "単発で何か→マリメ赤帯チャレンジ",
