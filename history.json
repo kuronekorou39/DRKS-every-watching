@@ -1239,14 +1239,14 @@
       },
       {
        "stream_id": "316803244657",
-       "start": "2026-12-05T03:46:26.000Z",
-       "end": "2026-12-05T08:46:08.593Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-05T03:46:31.000Z",
+       "end": "2026-12-05T08:51:32.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "VCT 2027 Pacific Kickoff Japan Qualifier Playoffs SEMIFINALS - MRG vs REJECT",
        "game": "VALORANT",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2949575619",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/2a126b7707635349246d_kato_junichi0817_316803244657_1796442386//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2163,7 +2163,7 @@
       {
        "stream_id": "316804157937",
        "start": "2026-12-05T08:11:55.000Z",
-       "end": "2026-12-05T08:46:08.594Z",
+       "end": "2026-12-05T08:56:07.477Z",
        "end_source": "poll",
        "live": true,
        "title": "Ｒ１＆アーモンド効果をキめてからｄｑｍへ",
@@ -6608,7 +6608,7 @@
       {
        "stream_id": "316803040241",
        "start": "2026-12-05T02:37:44.000Z",
-       "end": "2026-12-05T08:46:08.596Z",
+       "end": "2026-12-05T08:56:07.478Z",
        "end_source": "poll",
        "live": true,
        "title": "涙の赤帯到達放送 S＋5802～",
