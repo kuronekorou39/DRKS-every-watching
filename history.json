@@ -1251,7 +1251,7 @@
       {
        "stream_id": "316804634097",
        "start": "2026-12-05T10:35:50.000Z",
-       "end": "2026-12-05T11:36:18.928Z",
+       "end": "2026-12-05T11:46:19.457Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズ４をやっていく２日目",
@@ -2174,7 +2174,7 @@
       {
        "stream_id": "316804157937",
        "start": "2026-12-05T08:11:55.000Z",
-       "end": "2026-12-05T11:36:18.929Z",
+       "end": "2026-12-05T11:46:19.458Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラゴンクエストモンスターズ４ 人生縛り ←この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD STUD",
@@ -6618,14 +6618,14 @@
       },
       {
        "stream_id": "316803040241",
-       "start": "2026-12-05T02:37:44.000Z",
-       "end": "2026-12-05T11:36:18.931Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-05T02:37:49.000Z",
+       "end": "2026-12-05T11:39:12.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "涙の赤帯到達放送 S＋5802～",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2949522790",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5b4e9549c66dcbe3effb_batora324_316803040241_1796438264//thumb/thumb0-320x180.jpg"
       }
      ]
     }
