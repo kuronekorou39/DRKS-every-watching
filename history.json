@@ -1240,7 +1240,7 @@
       {
        "stream_id": "316803244657",
        "start": "2026-12-05T03:46:26.000Z",
-       "end": "2026-12-05T04:16:08.376Z",
+       "end": "2026-12-05T04:26:08.427Z",
        "end_source": "poll",
        "live": true,
        "title": "１６時からムラゲを見る",
@@ -6597,11 +6597,11 @@
       {
        "stream_id": "316803040241",
        "start": "2026-12-05T02:37:44.000Z",
-       "end": "2026-12-05T04:16:08.378Z",
+       "end": "2026-12-05T04:26:08.429Z",
        "end_source": "poll",
        "live": true,
-       "title": "単発で何か→マリメ赤帯チャレンジ",
-       "game": "Cooking Simulator",
+       "title": "涙の赤帯到達放送 S＋5802～",
+       "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/batora324",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
