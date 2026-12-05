@@ -6582,6 +6582,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2947967992",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d82d0f2f6e0c8fa9c0dc_batora324_316807290866_1796304132//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316803040241",
+       "start": "2026-12-05T02:37:44.000Z",
+       "end": "2026-12-05T02:45:56.708Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "単発で何か→マリメ赤帯チャレンジ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
