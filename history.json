@@ -1247,6 +1247,17 @@
        "game": "VALORANT",
        "url": "https://www.twitch.tv/videos/2949575619",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/2a126b7707635349246d_kato_junichi0817_316803244657_1796442386//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316804634097",
+       "start": "2026-12-05T10:35:50.000Z",
+       "end": "2026-12-05T10:36:17.566Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ドラクエモンスターズ４をやっていく２日目",
+       "game": "DRAGON QUEST MONSTERS: The Withered World",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2163,7 +2174,7 @@
       {
        "stream_id": "316804157937",
        "start": "2026-12-05T08:11:55.000Z",
-       "end": "2026-12-05T10:26:18.169Z",
+       "end": "2026-12-05T10:36:17.567Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラゴンクエストモンスターズ４ 人生縛り ←この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD STUD",
@@ -6608,7 +6619,7 @@
       {
        "stream_id": "316803040241",
        "start": "2026-12-05T02:37:44.000Z",
-       "end": "2026-12-05T10:26:18.170Z",
+       "end": "2026-12-05T10:36:17.568Z",
        "end_source": "poll",
        "live": true,
        "title": "涙の赤帯到達放送 S＋5802～",
