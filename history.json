@@ -1262,7 +1262,7 @@
       {
        "stream_id": "316882820979",
        "start": "2026-12-06T09:10:32.000Z",
-       "end": "2026-12-06T16:37:16.362Z",
+       "end": "2026-12-06T16:47:16.655Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズ４をやっていく３日目",
@@ -2196,7 +2196,7 @@
       {
        "stream_id": "316819261426",
        "start": "2026-12-06T05:23:04.000Z",
-       "end": "2026-12-06T16:37:16.363Z",
+       "end": "2026-12-06T16:47:16.656Z",
        "end_source": "poll",
        "live": true,
        "title": "人生縛りDQM４【他国マスター注意】この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD STUDIO/SQ",
@@ -3820,14 +3820,14 @@
       },
       {
        "stream_id": "316881973875",
-       "start": "2026-12-06T05:09:31.000Z",
-       "end": "2026-12-06T16:37:16.364Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-06T05:09:36.000Z",
+       "end": "2026-12-06T16:42:09.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ポケットモンスターソード 人生縛り 2週目",
        "game": "Pokémon Sword/Shield",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2950761921",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/4243dbd6b481abaf5ad4_yuyuta0702_316881973875_1796533771//thumb/thumb0-320x180.jpg"
       }
      ]
     }
