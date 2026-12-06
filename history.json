@@ -1262,7 +1262,7 @@
       {
        "stream_id": "316882820979",
        "start": "2026-12-06T09:10:32.000Z",
-       "end": "2026-12-06T18:07:35.693Z",
+       "end": "2026-12-06T18:17:35.969Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズ４をやっていく３日目",
@@ -2195,14 +2195,14 @@
       },
       {
        "stream_id": "316819261426",
-       "start": "2026-12-06T05:23:04.000Z",
-       "end": "2026-12-06T18:07:35.694Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-06T05:23:09.000Z",
+       "end": "2026-12-06T18:11:19.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "人生縛りDQM４【他国マスター注意】この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD STUDIO/SQ",
        "game": "DRAGON QUEST MONSTERS: The Withered World",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2950769886",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/9a132a95b42c3ebd0d7e_indegnasen0706_316819261426_1796534584//thumb/thumb0-320x180.jpg"
       }
      ]
     }
