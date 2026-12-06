@@ -3784,6 +3784,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2947857793",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f7e4176379d2dfd2ac69_yuyuta0702_316868683635_1796288472//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316881973875",
+       "start": "2026-12-06T05:09:31.000Z",
+       "end": "2026-12-06T05:16:49.885Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
@@ -6641,7 +6652,7 @@
       {
        "stream_id": "316807797361",
        "start": "2026-12-06T02:57:39.000Z",
-       "end": "2026-12-06T05:06:50.718Z",
+       "end": "2026-12-06T05:16:49.886Z",
        "end_source": "poll",
        "live": true,
        "title": "配信者が主人公のホラゲ",
