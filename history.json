@@ -2181,6 +2181,17 @@
        "game": "DRAGON QUEST MONSTERS: The Withered World",
        "url": "https://www.twitch.tv/videos/2949716811",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1f0bb94a1316959dcb9d_indegnasen0706_316804157937_1796458315//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316819261426",
+       "start": "2026-12-06T05:23:04.000Z",
+       "end": "2026-12-06T05:26:50.079Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ゲームするまで整い雑談、放送！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -3788,7 +3799,7 @@
       {
        "stream_id": "316881973875",
        "start": "2026-12-06T05:09:31.000Z",
-       "end": "2026-12-06T05:16:49.885Z",
+       "end": "2026-12-06T05:26:50.080Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍",
@@ -6652,7 +6663,7 @@
       {
        "stream_id": "316807797361",
        "start": "2026-12-06T02:57:39.000Z",
-       "end": "2026-12-06T05:16:49.886Z",
+       "end": "2026-12-06T05:26:50.081Z",
        "end_source": "poll",
        "live": true,
        "title": "配信者が主人公のホラゲ",
