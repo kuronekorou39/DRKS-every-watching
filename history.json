@@ -1261,14 +1261,14 @@
       },
       {
        "stream_id": "316882820979",
-       "start": "2026-12-06T09:10:32.000Z",
-       "end": "2026-12-06T18:27:35.084Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-06T09:10:37.000Z",
+       "end": "2026-12-06T18:32:15.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ドラクエモンスターズ４をやっていく３日目",
        "game": "DRAGON QUEST MONSTERS: The Withered World",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2950876438",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/31d717dd31e559eaf304_kato_junichi0817_316882820979_1796548232//thumb/thumb0-320x180.jpg"
       }
      ]
     },
