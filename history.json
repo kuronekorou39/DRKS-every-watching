@@ -1262,7 +1262,7 @@
       {
        "stream_id": "316882820979",
        "start": "2026-12-06T09:10:32.000Z",
-       "end": "2026-12-06T11:57:02.182Z",
+       "end": "2026-12-06T12:07:02.010Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズ４をやっていく３日目",
@@ -2196,7 +2196,7 @@
       {
        "stream_id": "316819261426",
        "start": "2026-12-06T05:23:04.000Z",
-       "end": "2026-12-06T11:57:02.183Z",
+       "end": "2026-12-06T12:07:02.011Z",
        "end_source": "poll",
        "live": true,
        "title": "人生縛りDQM４【他国マスター注意】この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD STUDIO/SQ",
@@ -3810,7 +3810,7 @@
       {
        "stream_id": "316881973875",
        "start": "2026-12-06T05:09:31.000Z",
-       "end": "2026-12-06T11:57:02.184Z",
+       "end": "2026-12-06T12:07:02.012Z",
        "end_source": "poll",
        "live": true,
        "title": "ポケットモンスターソード 人生縛り 2週目",
@@ -5887,7 +5887,7 @@
       {
        "stream_id": "316883002739",
        "start": "2026-12-06T10:03:41.000Z",
-       "end": "2026-12-06T11:57:02.185Z",
+       "end": "2026-12-06T12:07:02.013Z",
        "end_source": "poll",
        "live": true,
        "title": "DBDテリフヮーやったりやんなかったり",
@@ -6708,14 +6708,14 @@
       },
       {
        "stream_id": "316807797361",
-       "start": "2026-12-06T02:57:39.000Z",
-       "end": "2026-12-06T11:57:02.185Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-06T02:57:44.000Z",
+       "end": "2026-12-06T12:01:19.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【ガチ】マリオメーカー最終回 赤帯到達放送 S＋5917～",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2950670055",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/8ee99b1a29ebf008c2f9_batora324_316807797361_1796525859//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7032,6 +7032,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2947929157",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d7cc26be7151b1136f4a_bakumatsu_shishi_316869460339_1796299572//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316883548019",
+       "start": "2026-12-06T12:02:18.000Z",
+       "end": "2026-12-06T12:07:02.014Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "溜まったマシュマロを読む",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/bakumatsu_shishi",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
       }
      ]
     },
