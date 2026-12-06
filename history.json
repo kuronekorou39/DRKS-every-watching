@@ -2185,7 +2185,7 @@
       {
        "stream_id": "316819261426",
        "start": "2026-12-06T05:23:04.000Z",
-       "end": "2026-12-06T05:36:50.067Z",
+       "end": "2026-12-06T05:46:50.376Z",
        "end_source": "poll",
        "live": true,
        "title": "ゲームするまで整い雑談、放送！",
@@ -3799,7 +3799,7 @@
       {
        "stream_id": "316881973875",
        "start": "2026-12-06T05:09:31.000Z",
-       "end": "2026-12-06T05:36:50.068Z",
+       "end": "2026-12-06T05:46:50.377Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍",
@@ -6663,11 +6663,11 @@
       {
        "stream_id": "316807797361",
        "start": "2026-12-06T02:57:39.000Z",
-       "end": "2026-12-06T05:36:50.068Z",
+       "end": "2026-12-06T05:46:50.378Z",
        "end_source": "poll",
        "live": true,
-       "title": "配信者が主人公のホラゲ",
-       "game": "Haishin",
+       "title": "【ガチ】マリオメーカー最終回 赤帯到達放送 S＋5917～",
+       "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/batora324",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
