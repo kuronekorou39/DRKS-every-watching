@@ -6637,6 +6637,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2949522790",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5b4e9549c66dcbe3effb_batora324_316803040241_1796438264//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316807797361",
+       "start": "2026-12-06T02:57:39.000Z",
+       "end": "2026-12-06T03:06:49.678Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "優雅な日曜",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
