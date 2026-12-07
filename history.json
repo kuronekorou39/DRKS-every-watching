@@ -1272,14 +1272,14 @@
       },
       {
        "stream_id": "316813436529",
-       "start": "2026-12-07T09:31:01.000Z",
-       "end": "2026-12-07T15:28:24.785Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-07T09:31:06.000Z",
+       "end": "2026-12-07T15:32:44.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ドラクエモンスターズ4をやっていく 4日目",
        "game": "DRAGON QUEST MONSTERS: The Withered World",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2951849378",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/cf1b5ddc738075edadd7_kato_junichi0817_316813436529_1796635861//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2218,7 +2218,7 @@
       {
        "stream_id": "316813414257",
        "start": "2026-12-07T09:24:01.000Z",
-       "end": "2026-12-07T15:28:24.785Z",
+       "end": "2026-12-07T15:38:24.652Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラゴンクエストモンスターズ４ ４日目 この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD STUDIO/SQU←雑談",
@@ -5344,7 +5344,7 @@
        "title": "【緊急株ライブ】まさかのテスラがスペースXとの合併破談により時間外ドカ下げ。そして半導体が大暴落中。明日の日経平均マンデー勘弁して下さい。23時間解禁の結果はいかに。アメリカ見届け生放送！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=k1Azdxdx3c0",
-       "thumb": "https://i.ytimg.com/vi/k1Azdxdx3c0/mqdefault.jpg?v=6b16a2af"
+       "thumb": "https://i.ytimg.com/vi/k1Azdxdx3c0/mqdefault.jpg"
       }
      ]
     },
