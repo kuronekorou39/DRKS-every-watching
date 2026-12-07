@@ -1273,11 +1273,11 @@
       {
        "stream_id": "316813436529",
        "start": "2026-12-07T09:31:01.000Z",
-       "end": "2026-12-07T10:08:09.889Z",
+       "end": "2026-12-07T10:18:09.864Z",
        "end_source": "poll",
        "live": true,
-       "title": "どらもソ日和",
-       "game": "Just Chatting",
+       "title": "ドラクエモンスターズ4をやっていく 4日目",
+       "game": "DRAGON QUEST MONSTERS: The Withered World",
        "url": "https://www.twitch.tv/kato_junichi0817",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
@@ -2218,7 +2218,7 @@
       {
        "stream_id": "316813414257",
        "start": "2026-12-07T09:24:01.000Z",
-       "end": "2026-12-07T10:08:09.889Z",
+       "end": "2026-12-07T10:18:09.864Z",
        "end_source": "poll",
        "live": true,
        "title": "雑談",
@@ -5949,6 +5949,17 @@
        "game": "Dead by Daylight",
        "url": "https://www.twitch.tv/videos/2950900115",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/81f17cae7c8cba48d51e_assarisyoko1_316883002739_1796551421//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316824599282",
+       "start": "2026-12-07T10:08:39.000Z",
+       "end": "2026-12-07T10:18:09.865Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ドラクエモンスターズやろうぜ！",
+       "game": "DRAGON QUEST MONSTERS: The Withered World",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
