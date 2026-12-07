@@ -2217,14 +2217,14 @@
       },
       {
        "stream_id": "316813414257",
-       "start": "2026-12-07T09:24:01.000Z",
-       "end": "2026-12-07T16:28:38.548Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-07T09:24:06.000Z",
+       "end": "2026-12-07T16:30:16.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "いつかのためのＰＵＢＧ練習",
        "game": "PUBG: BATTLEGROUNDS",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2951847019",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/93fa639139f664a96027_indegnasen0706_316813414257_1796635441//thumb/thumb0-320x180.jpg"
       }
      ]
     }
