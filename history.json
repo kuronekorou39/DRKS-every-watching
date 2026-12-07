@@ -1269,6 +1269,17 @@
        "game": "DRAGON QUEST MONSTERS: The Withered World",
        "url": "https://www.twitch.tv/videos/2950876438",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/31d717dd31e559eaf304_kato_junichi0817_316882820979_1796548232//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316813436529",
+       "start": "2026-12-07T09:31:01.000Z",
+       "end": "2026-12-07T09:38:09.568Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "どらもソ日和",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2207,7 +2218,7 @@
       {
        "stream_id": "316813414257",
        "start": "2026-12-07T09:24:01.000Z",
-       "end": "2026-12-07T09:28:09.698Z",
+       "end": "2026-12-07T09:38:09.569Z",
        "end_source": "poll",
        "live": true,
        "title": "雑談",
