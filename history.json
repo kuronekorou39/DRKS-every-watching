@@ -2203,6 +2203,17 @@
        "game": "DRAGON QUEST MONSTERS: The Withered World",
        "url": "https://www.twitch.tv/videos/2950769886",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/9a132a95b42c3ebd0d7e_indegnasen0706_316819261426_1796534584//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316813414257",
+       "start": "2026-12-07T09:24:01.000Z",
+       "end": "2026-12-07T09:28:09.698Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "雑談",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
