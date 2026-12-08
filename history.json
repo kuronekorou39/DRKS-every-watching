@@ -3886,14 +3886,14 @@
       },
       {
        "stream_id": "316817788913",
-       "start": "2026-12-08T09:11:22.000Z",
-       "end": "2026-12-08T15:39:40.552Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-08T09:11:28.000Z",
+       "end": "2026-12-08T15:41:49.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ポケットモンスターソード 人生縛り 2週目",
        "game": "Pokémon Sword/Shield",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2952749071",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/07e214a65d873bdc0496_yuyuta0702_316817788913_1796721082//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -6030,7 +6030,7 @@
       {
        "stream_id": "316891880563",
        "start": "2026-12-08T10:36:36.000Z",
-       "end": "2026-12-08T15:39:40.552Z",
+       "end": "2026-12-08T15:49:40.539Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズやろうぜ！2",
@@ -6863,7 +6863,7 @@
       {
        "stream_id": "316891762547",
        "start": "2026-12-08T10:05:08.000Z",
-       "end": "2026-12-08T15:39:40.553Z",
+       "end": "2026-12-08T15:49:40.539Z",
        "end_source": "poll",
        "live": true,
        "title": "赤帯へいくいかなければならない S＋5880～",
