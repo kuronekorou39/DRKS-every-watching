@@ -1295,11 +1295,11 @@
       {
        "stream_id": "316828895346",
        "start": "2026-12-08T09:19:02.000Z",
-       "end": "2026-12-08T09:59:26.192Z",
+       "end": "2026-12-08T10:09:27.231Z",
        "end_source": "poll",
        "live": true,
-       "title": "ドラモン最終回日和",
-       "game": "Just Chatting",
+       "title": "ドラクエモンスターズ４をやっていく最終回",
+       "game": "DRAGON QUEST MONSTERS: The Withered World",
        "url": "https://www.twitch.tv/kato_junichi0817",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
@@ -3887,7 +3887,7 @@
       {
        "stream_id": "316817788913",
        "start": "2026-12-08T09:11:22.000Z",
-       "end": "2026-12-08T09:59:26.193Z",
+       "end": "2026-12-08T10:09:27.232Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍！",
@@ -6848,6 +6848,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2950670055",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/8ee99b1a29ebf008c2f9_batora324_316807797361_1796525859//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316891762547",
+       "start": "2026-12-08T10:05:08.000Z",
+       "end": "2026-12-08T10:09:27.233Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯赤帯",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
