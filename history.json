@@ -6029,14 +6029,14 @@
       },
       {
        "stream_id": "316891880563",
-       "start": "2026-12-08T10:36:36.000Z",
-       "end": "2026-12-08T16:59:40.830Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-08T10:36:43.000Z",
+       "end": "2026-12-08T17:06:13.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ドラクエモンスターズやろうぜ！2",
        "game": "DRAGON QUEST MONSTERS: The Withered World",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2952778756",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a55cd1ab60f57d0875f0_assarisyoko1_316891880563_1796726196//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -6863,7 +6863,7 @@
       {
        "stream_id": "316891762547",
        "start": "2026-12-08T10:05:08.000Z",
-       "end": "2026-12-08T16:59:40.831Z",
+       "end": "2026-12-08T17:09:41.417Z",
        "end_source": "poll",
        "live": true,
        "title": "赤帯へいくいかなければならない S＋5880～",
