@@ -1291,6 +1291,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2952172281",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1f73f586409124675990_kato_junichi0817_316815571697_1796668810//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316828895346",
+       "start": "2026-12-08T09:19:02.000Z",
+       "end": "2026-12-08T09:19:26.813Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ドラモン最終回日和",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -3872,6 +3883,17 @@
        "game": null,
        "url": "https://www.twitch.tv/videos/2951886281",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/6f50289df29fc770258d_yuyuta0702_316813796209_1796641536//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316817788913",
+       "start": "2026-12-08T09:11:22.000Z",
+       "end": "2026-12-08T09:19:26.815Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
