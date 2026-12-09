@@ -1305,14 +1305,14 @@
       },
       {
        "stream_id": "316820988273",
-       "start": "2026-12-09T02:17:22.000Z",
-       "end": "2026-12-09T08:20:41.460Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-09T02:17:27.000Z",
+       "end": "2026-12-09T08:27:52.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ROB RUN",
        "game": "ROB RUN",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2953460708",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/6984cbb3fa8e887f025c_kato_junichi0817_316820988273_1796782642//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2273,7 +2273,7 @@
       {
        "stream_id": "316821966961",
        "start": "2026-12-09T08:05:13.000Z",
-       "end": "2026-12-09T08:20:41.461Z",
+       "end": "2026-12-09T08:30:42.541Z",
        "end_source": "poll",
        "live": true,
        "title": "NPCに紛れながら隠れるゲーム アウトライアー←雑談裏返り男",
@@ -6918,7 +6918,7 @@
       {
        "stream_id": "316895415539",
        "start": "2026-12-09T05:59:44.000Z",
-       "end": "2026-12-09T08:20:41.462Z",
+       "end": "2026-12-09T08:30:42.543Z",
        "end_source": "poll",
        "live": true,
        "title": "俺のレート返してもらうことできるか？ S＋5729～ →19時からわいわいおじさんと遊ぶ",
