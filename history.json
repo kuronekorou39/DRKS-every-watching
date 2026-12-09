@@ -1317,7 +1317,7 @@
       {
        "stream_id": "316897690611",
        "start": "2026-12-09T14:57:59.000Z",
-       "end": "2026-12-09T17:51:17.739Z",
+       "end": "2026-12-09T18:01:17.517Z",
        "end_source": "poll",
        "live": true,
        "title": "ROB RUN死ぬほど",
@@ -6106,14 +6106,14 @@
       },
       {
        "stream_id": "316833556850",
-       "start": "2026-12-09T10:11:10.000Z",
-       "end": "2026-12-09T17:51:17.742Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-09T10:11:17.000Z",
+       "end": "2026-12-09T17:54:47.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ドラクエモンスターズやろうぜ！3",
        "game": "DRAGON QUEST MONSTERS: The Withered World",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2953686085",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f2c3baeb0987131635bf_assarisyoko1_316833556850_1796811070//thumb/thumb0-320x180.jpg"
       }
      ]
     }
