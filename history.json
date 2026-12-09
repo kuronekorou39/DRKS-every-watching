@@ -1306,7 +1306,7 @@
       {
        "stream_id": "316820988273",
        "start": "2026-12-09T02:17:22.000Z",
-       "end": "2026-12-09T07:50:41.230Z",
+       "end": "2026-12-09T08:00:41.371Z",
        "end_source": "poll",
        "live": true,
        "title": "ROB RUN",
@@ -2264,7 +2264,7 @@
        "start": "2026-12-09T07:01:16.000Z",
        "end": "2026-12-09T07:50:41.231Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "雑談裏返り男",
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/indegnasen0706",
@@ -6907,7 +6907,7 @@
       {
        "stream_id": "316895415539",
        "start": "2026-12-09T05:59:44.000Z",
-       "end": "2026-12-09T07:50:41.232Z",
+       "end": "2026-12-09T08:00:41.374Z",
        "end_source": "poll",
        "live": true,
        "title": "俺のレート返してもらうことできるか？ S＋5729～ →19時からわいわいおじさんと遊ぶ",
