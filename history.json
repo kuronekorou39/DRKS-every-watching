@@ -1317,7 +1317,7 @@
       {
        "stream_id": "316897690611",
        "start": "2026-12-09T14:57:59.000Z",
-       "end": "2026-12-09T16:01:06.966Z",
+       "end": "2026-12-09T16:11:04.839Z",
        "end_source": "poll",
        "live": true,
        "title": "ROB RUN死ぬほど",
@@ -5448,13 +5448,13 @@
       {
        "stream_id": "1D9FQyjqnQk",
        "start": "2026-12-09T13:43:35.000Z",
-       "end": "2026-12-09T16:01:06.970Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-09T16:01:42.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【緊急株ライブ】ついに年内最後のアメリカFOMCくる！！どうなるこの金利。５ポイントアップの破滅のサプライズはあるのか。そして暴落続ける半導体。俺はこのアメリカ相場を見届けないといけない！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=1D9FQyjqnQk",
-       "thumb": "https://i.ytimg.com/vi/1D9FQyjqnQk/mqdefault.jpg?v=6b195772"
+       "thumb": "https://i.ytimg.com/vi/1D9FQyjqnQk/mqdefault.jpg"
       }
      ]
     },
@@ -6107,7 +6107,7 @@
       {
        "stream_id": "316833556850",
        "start": "2026-12-09T10:11:10.000Z",
-       "end": "2026-12-09T16:01:06.970Z",
+       "end": "2026-12-09T16:11:04.842Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズやろうぜ！3",
