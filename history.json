@@ -1317,7 +1317,7 @@
       {
        "stream_id": "316897690611",
        "start": "2026-12-09T14:57:59.000Z",
-       "end": "2026-12-09T23:21:31.385Z",
+       "end": "2026-12-09T23:31:33.534Z",
        "end_source": "poll",
        "live": true,
        "title": "ROB RUN死ぬほど",
@@ -5455,6 +5455,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=1D9FQyjqnQk",
        "thumb": "https://i.ytimg.com/vi/1D9FQyjqnQk/mqdefault.jpg"
+      },
+      {
+       "stream_id": "l87RSan-6Qs",
+       "start": "2026-12-09T23:28:19.000Z",
+       "end": "2026-12-09T23:31:33.537Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "FOMC想定通りで無事通過だと！更にブロードコム決算も最強！！エヌビディアも提出が間に合った！！アメリカ半導体メモリーはイケイケ！さぁ全てを織り込んだ世界にぶち上げを。朝の寄り付き株ライブ生放送！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=l87RSan-6Qs",
+       "thumb": "https://i.ytimg.com/vi/l87RSan-6Qs/mqdefault.jpg?v=6b199264"
       }
      ]
     },
