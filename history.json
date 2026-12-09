@@ -1313,6 +1313,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2953460708",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/6984cbb3fa8e887f025c_kato_junichi0817_316820988273_1796782642//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316897690611",
+       "start": "2026-12-09T14:57:59.000Z",
+       "end": "2026-12-09T15:01:05.850Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ROB RUN死ぬほど",
+       "game": "ROB RUN",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2273,7 +2284,7 @@
       {
        "stream_id": "316821966961",
        "start": "2026-12-09T08:05:13.000Z",
-       "end": "2026-12-09T14:51:04.744Z",
+       "end": "2026-12-09T15:01:05.851Z",
        "end_source": "poll",
        "live": true,
        "title": "PUBGポイント賭け←雑談",
@@ -5437,7 +5448,7 @@
       {
        "stream_id": "1D9FQyjqnQk",
        "start": "2026-12-09T13:43:35.000Z",
-       "end": "2026-12-09T14:51:04.745Z",
+       "end": "2026-12-09T15:01:05.853Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】ついに年内最後のアメリカFOMCくる！！どうなるこの金利。５ポイントアップの破滅のサプライズはあるのか。そして暴落続ける半導体。俺はこのアメリカ相場を見届けないといけない！",
@@ -6096,7 +6107,7 @@
       {
        "stream_id": "316833556850",
        "start": "2026-12-09T10:11:10.000Z",
-       "end": "2026-12-09T14:51:04.746Z",
+       "end": "2026-12-09T15:01:05.854Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズやろうぜ！3",
