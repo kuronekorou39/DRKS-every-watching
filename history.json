@@ -2273,7 +2273,7 @@
       {
        "stream_id": "316821966961",
        "start": "2026-12-09T08:05:13.000Z",
-       "end": "2026-12-09T10:10:41.715Z",
+       "end": "2026-12-09T10:20:42.082Z",
        "end_source": "poll",
        "live": true,
        "title": "布団ちゃん風 チラズ風ゲーム←←NPCに紛れながら隠れるゲーム アウトライアー←雑談裏返り男",
@@ -6081,6 +6081,17 @@
        "game": "DRAGON QUEST MONSTERS: The Withered World",
        "url": "https://www.twitch.tv/videos/2952778756",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a55cd1ab60f57d0875f0_assarisyoko1_316891880563_1796726196//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316833556850",
+       "start": "2026-12-09T10:11:10.000Z",
+       "end": "2026-12-09T10:20:42.083Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ドラクエモンスターズやろうぜ！3",
+       "game": "DRAGON QUEST MONSTERS: The Withered World",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
@@ -6918,7 +6929,7 @@
       {
        "stream_id": "316895415539",
        "start": "2026-12-09T05:59:44.000Z",
-       "end": "2026-12-09T10:10:41.716Z",
+       "end": "2026-12-09T10:20:42.083Z",
        "end_source": "poll",
        "live": true,
        "title": "わいわいおじさんと協力鬼畜ゲーやる",
