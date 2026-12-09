@@ -1306,7 +1306,7 @@
       {
        "stream_id": "316820988273",
        "start": "2026-12-09T02:17:22.000Z",
-       "end": "2026-12-09T07:00:42.593Z",
+       "end": "2026-12-09T07:10:41.409Z",
        "end_source": "poll",
        "live": true,
        "title": "１７時まで暇つぶす男",
@@ -2258,6 +2258,17 @@
        "game": "PUBG: BATTLEGROUNDS",
        "url": "https://www.twitch.tv/videos/2951847019",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/93fa639139f664a96027_indegnasen0706_316813414257_1796635441//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316895595891",
+       "start": "2026-12-09T07:01:16.000Z",
+       "end": "2026-12-09T07:10:41.409Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "雑談裏返り男",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -6896,7 +6907,7 @@
       {
        "stream_id": "316895415539",
        "start": "2026-12-09T05:59:44.000Z",
-       "end": "2026-12-09T07:00:42.595Z",
+       "end": "2026-12-09T07:10:41.411Z",
        "end_source": "poll",
        "live": true,
        "title": "俺のレート返してもらうことできるか？ S＋5729～ →19時からわいわいおじさんと遊ぶ",
