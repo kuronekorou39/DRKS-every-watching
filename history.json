@@ -1306,7 +1306,7 @@
       {
        "stream_id": "316820988273",
        "start": "2026-12-09T02:17:22.000Z",
-       "end": "2026-12-09T02:20:18.820Z",
+       "end": "2026-12-09T02:30:19.738Z",
        "end_source": "poll",
        "live": true,
        "title": "１７時まで暇つぶす男",
@@ -5404,13 +5404,13 @@
       {
        "stream_id": "jY1ox4MDMTE",
        "start": "2026-12-08T23:46:20.000Z",
-       "end": "2026-12-09T02:20:18.822Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-09T02:21:53.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ついに来てしまったFOMC！！どうなる日経平均。半導体メモリーの先行きがヤバすぎる。もう暴落はキツいんです。ここを乗り越えて年末ラリーお願いします。朝の寄り付き株ライブ生放送！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=jY1ox4MDMTE",
-       "thumb": "https://i.ytimg.com/vi/jY1ox4MDMTE/mqdefault.jpg?v=6b184108"
+       "thumb": "https://i.ytimg.com/vi/jY1ox4MDMTE/mqdefault.jpg"
       }
      ]
     },
