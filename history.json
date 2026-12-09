@@ -1306,7 +1306,7 @@
       {
        "stream_id": "316820988273",
        "start": "2026-12-09T02:17:22.000Z",
-       "end": "2026-12-09T05:50:17.954Z",
+       "end": "2026-12-09T06:00:19.015Z",
        "end_source": "poll",
        "live": true,
        "title": "１７時まで暇つぶす男",
@@ -6892,6 +6892,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2952767408",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f98f8fae28ad82dab82e_batora324_316891762547_1796724308//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316895415539",
+       "start": "2026-12-09T05:59:44.000Z",
+       "end": "2026-12-09T06:00:19.017Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "俺のレート返してもらうことできるか？ S＋5729～ →19時からわいわいおじさんと遊ぶ",
+       "game": "Super Mario Maker 2",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
