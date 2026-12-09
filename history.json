@@ -2273,10 +2273,10 @@
       {
        "stream_id": "316821966961",
        "start": "2026-12-09T08:05:13.000Z",
-       "end": "2026-12-09T13:41:04.895Z",
+       "end": "2026-12-09T13:51:04.952Z",
        "end_source": "poll",
        "live": true,
-       "title": "【ニコニコ同窓会リレー in GAMES STORE】＃PR",
+       "title": "雑談",
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/indegnasen0706",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
@@ -5433,6 +5433,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=jY1ox4MDMTE",
        "thumb": "https://i.ytimg.com/vi/jY1ox4MDMTE/mqdefault.jpg"
+      },
+      {
+       "stream_id": "1D9FQyjqnQk",
+       "start": "2026-12-09T13:43:35.000Z",
+       "end": "2026-12-09T13:51:04.954Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急株ライブ】ついに年内最後のアメリカFOMCくる！！どうなるこの金利。５ポイントアップの破滅のサプライズはあるのか。そして暴落続ける半導体。俺はこのアメリカ相場を見届けないといけない！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=1D9FQyjqnQk",
+       "thumb": "https://i.ytimg.com/vi/1D9FQyjqnQk/mqdefault.jpg?v=6b195772"
       }
      ]
     },
@@ -6085,7 +6096,7 @@
       {
        "stream_id": "316833556850",
        "start": "2026-12-09T10:11:10.000Z",
-       "end": "2026-12-09T13:41:04.897Z",
+       "end": "2026-12-09T13:51:04.954Z",
        "end_source": "poll",
        "live": true,
        "title": "ドラクエモンスターズやろうぜ！3",
