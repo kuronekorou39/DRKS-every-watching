@@ -1328,7 +1328,7 @@
       {
        "stream_id": "316827512561",
        "start": "2026-12-10T12:45:09.000Z",
-       "end": "2026-12-10T13:41:55.915Z",
+       "end": "2026-12-10T13:51:54.608Z",
        "end_source": "poll",
        "live": true,
        "title": "帰宅",
@@ -5488,6 +5488,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=l87RSan-6Qs",
        "thumb": "https://i.ytimg.com/vi/l87RSan-6Qs/mqdefault.jpg"
+      },
+      {
+       "stream_id": "nGCR_mtW42U",
+       "start": "2026-12-10T13:46:44.000Z",
+       "end": "2026-12-10T13:51:54.611Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急株ライブ】CPIで半導体マンデーで草！！メジャーSQ前日！！FOMCもCPIも乗り越えたんだ。日経平均サマーラリーしろ！！頼むから半導体下がらないでください。お願いします。魂の米国時間株ライブ！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=nGCR_mtW42U",
+       "thumb": "https://i.ytimg.com/vi/nGCR_mtW42U/mqdefault.jpg?v=6b1aa84a"
       }
      ]
     },
@@ -7333,7 +7344,7 @@
       {
        "stream_id": "316827295601",
        "start": "2026-12-10T12:06:48.000Z",
-       "end": "2026-12-10T13:41:55.919Z",
+       "end": "2026-12-10T13:51:54.612Z",
        "end_source": "poll",
        "live": true,
        "title": "ドロクサ定期集会 反省会",
