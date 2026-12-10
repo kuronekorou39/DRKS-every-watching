@@ -3942,7 +3942,7 @@
       {
        "stream_id": "316899884019",
        "start": "2026-12-10T05:24:59.000Z",
-       "end": "2026-12-10T07:41:42.432Z",
+       "end": "2026-12-10T07:51:42.409Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍！！！！",
@@ -6983,14 +6983,14 @@
       },
       {
        "stream_id": "316899686643",
-       "start": "2026-12-10T04:14:56.000Z",
-       "end": "2026-12-10T07:41:42.433Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-10T04:15:01.000Z",
+       "end": "2026-12-10T07:49:22.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "DRKSの集まりまでマリメ S＋5715～",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2954462222",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/58929b6b4ee7d754714f_batora324_316899686643_1796876096//thumb/thumb0-320x180.jpg"
       }
      ]
     }
