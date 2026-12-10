@@ -7318,6 +7318,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2950960457",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/282083823cc6503ad767_bakumatsu_shishi_316883548019_1796558538//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316827295601",
+       "start": "2026-12-10T12:06:48.000Z",
+       "end": "2026-12-10T12:11:55.614Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ドロクサ定期集会 反省会",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/bakumatsu_shishi",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
       }
      ]
     },
