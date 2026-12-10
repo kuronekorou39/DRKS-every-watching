@@ -3941,14 +3941,14 @@
       },
       {
        "stream_id": "316899884019",
-       "start": "2026-12-10T05:24:59.000Z",
-       "end": "2026-12-10T08:01:41.201Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-10T05:25:04.000Z",
+       "end": "2026-12-10T08:04:41.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "押忍！！！！",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2954498293",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/ecbbcd9a626a14b74975_yuyuta0702_316899884019_1796880299//thumb/thumb0-320x180.jpg"
       }
      ]
     }
