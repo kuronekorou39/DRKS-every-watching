@@ -3938,6 +3938,17 @@
        "game": "Pokémon Sword/Shield",
        "url": "https://www.twitch.tv/videos/2952749071",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/07e214a65d873bdc0496_yuyuta0702_316817788913_1796721082//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316899884019",
+       "start": "2026-12-10T05:24:59.000Z",
+       "end": "2026-12-10T05:31:41.235Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍！！！！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
@@ -6973,7 +6984,7 @@
       {
        "stream_id": "316899686643",
        "start": "2026-12-10T04:14:56.000Z",
-       "end": "2026-12-10T05:21:41.473Z",
+       "end": "2026-12-10T05:31:41.236Z",
        "end_source": "poll",
        "live": true,
        "title": "DRKSの集まりまでマリメ S＋5715～",
