@@ -1327,14 +1327,14 @@
       },
       {
        "stream_id": "316827512561",
-       "start": "2026-12-10T12:45:09.000Z",
-       "end": "2026-12-10T15:01:55.859Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-10T12:45:14.000Z",
+       "end": "2026-12-10T15:09:11.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "帰宅",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2954669055",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f066e863fa7259050e4f_kato_junichi0817_316827512561_1796906709//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -5492,7 +5492,7 @@
       {
        "stream_id": "nGCR_mtW42U",
        "start": "2026-12-10T13:46:44.000Z",
-       "end": "2026-12-10T15:01:55.862Z",
+       "end": "2026-12-10T15:11:55.425Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】CPIで半導体マンデーで草！！メジャーSQ前日！！FOMCもCPIも乗り越えたんだ。日経平均サマーラリーしろ！！頼むから半導体下がらないでください。お願いします。魂の米国時間株ライブ！",
