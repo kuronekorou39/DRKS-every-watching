@@ -1338,14 +1338,14 @@
       },
       {
        "stream_id": "316902392819",
-       "start": "2026-12-10T16:20:30.000Z",
-       "end": "2026-12-10T21:02:12.091Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-10T16:20:35.000Z",
+       "end": "2026-12-10T21:05:35.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ROB RUNちょっとやって寝る",
        "game": "ROB RUN",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2954799077",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e82fb07ed4a4b17b163e_kato_junichi0817_316902392819_1796919630//thumb/thumb0-320x180.jpg"
       }
      ]
     },
