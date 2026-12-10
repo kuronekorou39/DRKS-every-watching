@@ -1324,6 +1324,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2953830231",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/ad4f07dc5e3c7a48f4ad_kato_junichi0817_316897690611_1796828279//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316827512561",
+       "start": "2026-12-10T12:45:09.000Z",
+       "end": "2026-12-10T12:51:55.482Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "帰宅",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -7322,7 +7333,7 @@
       {
        "stream_id": "316827295601",
        "start": "2026-12-10T12:06:48.000Z",
-       "end": "2026-12-10T12:41:55.948Z",
+       "end": "2026-12-10T12:51:55.485Z",
        "end_source": "poll",
        "live": true,
        "title": "ドロクサ定期集会 反省会",
