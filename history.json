@@ -1335,6 +1335,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2954669055",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f066e863fa7259050e4f_kato_junichi0817_316827512561_1796906709//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316902392819",
+       "start": "2026-12-10T16:20:30.000Z",
+       "end": "2026-12-10T16:22:11.414Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ROB RUNちょっとやって寝る",
+       "game": "ROB RUN",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
