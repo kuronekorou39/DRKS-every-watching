@@ -1328,7 +1328,7 @@
       {
        "stream_id": "316827512561",
        "start": "2026-12-10T12:45:09.000Z",
-       "end": "2026-12-10T14:51:55.706Z",
+       "end": "2026-12-10T15:01:55.859Z",
        "end_source": "poll",
        "live": true,
        "title": "帰宅",
@@ -5492,7 +5492,7 @@
       {
        "stream_id": "nGCR_mtW42U",
        "start": "2026-12-10T13:46:44.000Z",
-       "end": "2026-12-10T14:51:55.709Z",
+       "end": "2026-12-10T15:01:55.862Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】CPIで半導体マンデーで草！！メジャーSQ前日！！FOMCもCPIも乗り越えたんだ。日経平均サマーラリーしろ！！頼むから半導体下がらないでください。お願いします。魂の米国時間株ライブ！",
@@ -7343,14 +7343,14 @@
       },
       {
        "stream_id": "316827295601",
-       "start": "2026-12-10T12:06:48.000Z",
-       "end": "2026-12-10T14:51:55.710Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-10T12:06:53.000Z",
+       "end": "2026-12-10T15:00:52.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ドロクサ定期集会 反省会",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/bakumatsu_shishi",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2954650706",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/acaf7c84be69c7087cb9_bakumatsu_shishi_316827295601_1796904408//thumb/thumb0-320x180.jpg"
       }
      ]
     },
