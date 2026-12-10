@@ -6969,6 +6969,17 @@
        "game": "Paddle Paddle Paddle",
        "url": "https://www.twitch.tv/videos/2953596507",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/35bb3debea2fe88f1ba6_batora324_316895415539_1796795984//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316899686643",
+       "start": "2026-12-10T04:14:56.000Z",
+       "end": "2026-12-10T04:21:31.842Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "DRKSの集まりまでマリメ S＋5715～",
+       "game": "Super Mario Maker 2",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
