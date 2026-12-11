@@ -1349,14 +1349,14 @@
       },
       {
        "stream_id": "316841247602",
-       "start": "2026-12-11T03:47:50.000Z",
-       "end": "2026-12-11T09:32:46.594Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-11T03:47:55.000Z",
+       "end": "2026-12-11T09:37:56.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "2027 VCT Pacific Kickoff Japan Qualifier - Finals MRG応援配信",
        "game": "VALORANT",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2955350693",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1b2b11b9ea7b98d89ea1_kato_junichi0817_316841247602_1796960870//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2328,7 +2328,7 @@
       {
        "stream_id": "316841426802",
        "start": "2026-12-11T04:52:06.000Z",
-       "end": "2026-12-11T09:32:46.596Z",
+       "end": "2026-12-11T09:42:46.477Z",
        "end_source": "poll",
        "live": true,
        "title": "PUKEY GODDESS SHOT TRICK←雪合戦のゲーム、SNOWBALLZ←ふう、グラコロ食って何かすんべ",
@@ -3997,7 +3997,7 @@
       {
        "stream_id": "316905033715",
        "start": "2026-12-11T09:30:30.000Z",
-       "end": "2026-12-11T09:32:46.597Z",
+       "end": "2026-12-11T09:42:46.478Z",
        "end_source": "poll",
        "live": true,
        "title": "福岡きたっちゃ",
