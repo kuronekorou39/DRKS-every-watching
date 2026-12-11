@@ -1350,7 +1350,7 @@
       {
        "stream_id": "316841247602",
        "start": "2026-12-11T03:47:50.000Z",
-       "end": "2026-12-11T09:22:45.976Z",
+       "end": "2026-12-11T09:32:46.594Z",
        "end_source": "poll",
        "live": true,
        "title": "2027 VCT Pacific Kickoff Japan Qualifier - Finals MRG応援配信",
@@ -2328,7 +2328,7 @@
       {
        "stream_id": "316841426802",
        "start": "2026-12-11T04:52:06.000Z",
-       "end": "2026-12-11T09:22:45.977Z",
+       "end": "2026-12-11T09:32:46.596Z",
        "end_source": "poll",
        "live": true,
        "title": "PUKEY GODDESS SHOT TRICK←雪合戦のゲーム、SNOWBALLZ←ふう、グラコロ食って何かすんべ",
@@ -3993,6 +3993,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2954498293",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/ecbbcd9a626a14b74975_yuyuta0702_316899884019_1796880299//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316905033715",
+       "start": "2026-12-11T09:30:30.000Z",
+       "end": "2026-12-11T09:32:46.597Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "福岡きたっちゃ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
