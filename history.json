@@ -1357,6 +1357,17 @@
        "game": "VALORANT",
        "url": "https://www.twitch.tv/videos/2955350693",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1b2b11b9ea7b98d89ea1_kato_junichi0817_316841247602_1796960870//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316906264563",
+       "start": "2026-12-11T13:29:36.000Z",
+       "end": "2026-12-11T13:32:46.107Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "帰宅！ちょっと何かやる男",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2328,7 +2339,7 @@
       {
        "stream_id": "316841426802",
        "start": "2026-12-11T04:52:06.000Z",
-       "end": "2026-12-11T13:22:46.253Z",
+       "end": "2026-12-11T13:32:46.108Z",
        "end_source": "poll",
        "live": true,
        "title": "PUKEY GODDESS SHOT TRICK←雪合戦のゲーム、SNOWBALLZ←ふう、グラコロ食って何かすんべ",
@@ -7083,7 +7094,7 @@
       {
        "stream_id": "316831301233",
        "start": "2026-12-11T10:55:46.000Z",
-       "end": "2026-12-11T13:22:46.255Z",
+       "end": "2026-12-11T13:32:46.110Z",
        "end_source": "poll",
        "live": true,
        "title": "Now Loadingが終わらない",
@@ -7797,7 +7808,7 @@
       {
        "stream_id": "fI7DQYzokZU",
        "start": "2026-12-11T11:00:54.000Z",
-       "end": "2026-12-11T13:22:46.255Z",
+       "end": "2026-12-11T13:32:46.110Z",
        "end_source": "poll",
        "live": true,
        "title": "幕末志士のDARK SOULS　番外編最終回「深淵撃滅SP」",
