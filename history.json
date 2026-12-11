@@ -1372,7 +1372,7 @@
       {
        "stream_id": "316844558834",
        "start": "2026-12-11T16:39:49.000Z",
-       "end": "2026-12-11T19:03:10.232Z",
+       "end": "2026-12-11T19:13:24.182Z",
        "end_source": "poll",
        "live": true,
        "title": "気分が良いのでrobrunして寝ます",
@@ -2361,7 +2361,7 @@
       {
        "stream_id": "316844780530",
        "start": "2026-12-11T18:01:49.000Z",
-       "end": "2026-12-11T19:03:10.233Z",
+       "end": "2026-12-11T19:13:24.183Z",
        "end_source": "poll",
        "live": true,
        "title": "ティファが出るということで深夜のランクマ復活(テリーだけどね)",
@@ -7115,14 +7115,14 @@
       },
       {
        "stream_id": "316831301233",
-       "start": "2026-12-11T10:55:46.000Z",
-       "end": "2026-12-11T19:03:10.234Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-11T10:55:51.000Z",
+       "end": "2026-12-11T19:03:49.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "Now Loadingが終わらない",
        "game": "NowLoading Forever",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2955525564",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/51a0d66f2a6ffb4aaf8b_batora324_316831301233_1796986546//thumb/thumb0-320x180.jpg"
       }
      ]
     }
