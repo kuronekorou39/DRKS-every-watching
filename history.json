@@ -1350,7 +1350,7 @@
       {
        "stream_id": "316841247602",
        "start": "2026-12-11T03:47:50.000Z",
-       "end": "2026-12-11T05:22:34.084Z",
+       "end": "2026-12-11T05:32:34.111Z",
        "end_source": "poll",
        "live": true,
        "title": "2027 VCT Pacific Kickoff Japan Qualifier - Finals MRG応援配信",
@@ -2328,7 +2328,7 @@
       {
        "stream_id": "316841426802",
        "start": "2026-12-11T04:52:06.000Z",
-       "end": "2026-12-11T05:22:34.085Z",
+       "end": "2026-12-11T05:32:34.112Z",
        "end_source": "poll",
        "live": true,
        "title": "ふう、グラコロ食って何かすんべ",
@@ -7060,14 +7060,14 @@
       },
       {
        "stream_id": "316829654385",
-       "start": "2026-12-11T01:37:57.000Z",
-       "end": "2026-12-11T05:22:34.086Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-11T01:38:03.000Z",
+       "end": "2026-12-11T05:31:56.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "なんだこのレート！？ S＋5706～ 一旦14時ごろまで",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2955262259",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e741783a898fe79eee8e_batora324_316829654385_1796953077//thumb/thumb0-320x180.jpg"
       }
      ]
     }
