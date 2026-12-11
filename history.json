@@ -2328,7 +2328,7 @@
       {
        "stream_id": "316841426802",
        "start": "2026-12-11T04:52:06.000Z",
-       "end": "2026-12-11T10:52:46.609Z",
+       "end": "2026-12-11T11:02:46.068Z",
        "end_source": "poll",
        "live": true,
        "title": "PUKEY GODDESS SHOT TRICK←雪合戦のゲーム、SNOWBALLZ←ふう、グラコロ食って何かすんべ",
@@ -3997,7 +3997,7 @@
       {
        "stream_id": "316905033715",
        "start": "2026-12-11T09:30:30.000Z",
-       "end": "2026-12-11T10:52:46.610Z",
+       "end": "2026-12-11T11:02:46.069Z",
        "end_source": "poll",
        "live": true,
        "title": "福岡きたっちゃ",
@@ -7079,6 +7079,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2955262259",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e741783a898fe79eee8e_batora324_316829654385_1796953077//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316831301233",
+       "start": "2026-12-11T10:55:46.000Z",
+       "end": "2026-12-11T11:02:46.070Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "はなそ！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
@@ -7782,6 +7793,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=ZJgdQaziZ9c",
        "thumb": "https://i.ytimg.com/vi/ZJgdQaziZ9c/mqdefault.jpg"
+      },
+      {
+       "stream_id": "fI7DQYzokZU",
+       "start": "2026-12-11T11:00:54.000Z",
+       "end": "2026-12-11T11:02:46.070Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "幕末志士のDARK SOULS　番外編最終回「深淵撃滅SP」",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=fI7DQYzokZU",
+       "thumb": "https://i.ytimg.com/vi/fI7DQYzokZU/mqdefault.jpg?v=6b1badfd"
       }
      ]
     }
