@@ -1350,7 +1350,7 @@
       {
        "stream_id": "316841247602",
        "start": "2026-12-11T03:47:50.000Z",
-       "end": "2026-12-11T08:42:46.072Z",
+       "end": "2026-12-11T08:52:45.764Z",
        "end_source": "poll",
        "live": true,
        "title": "2027 VCT Pacific Kickoff Japan Qualifier - Finals MRG応援配信",
@@ -2328,11 +2328,11 @@
       {
        "stream_id": "316841426802",
        "start": "2026-12-11T04:52:06.000Z",
-       "end": "2026-12-11T08:42:46.074Z",
+       "end": "2026-12-11T08:52:45.765Z",
        "end_source": "poll",
        "live": true,
-       "title": "ふう、グラコロ食って何かすんべ",
-       "game": "Kanji de Go Go!",
+       "title": "雪合戦のゲーム、SNOWBALLZ←ふう、グラコロ食って何かすんべ",
+       "game": "Snowballz",
        "url": "https://www.twitch.tv/indegnasen0706",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
