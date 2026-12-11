@@ -1360,14 +1360,14 @@
       },
       {
        "stream_id": "316906264563",
-       "start": "2026-12-11T13:29:36.000Z",
-       "end": "2026-12-11T15:53:09.944Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-11T13:29:41.000Z",
+       "end": "2026-12-11T16:01:55.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "OUTLIERをやる",
        "game": "OUTLiER",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2955600051",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/cfde91bfc2fa41fe50cc_kato_junichi0817_316906264563_1796995776//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -7094,7 +7094,7 @@
       {
        "stream_id": "316831301233",
        "start": "2026-12-11T10:55:46.000Z",
-       "end": "2026-12-11T15:53:09.946Z",
+       "end": "2026-12-11T16:03:10.489Z",
        "end_source": "poll",
        "live": true,
        "title": "Now Loadingが終わらない",
@@ -7814,7 +7814,7 @@
        "title": "幕末志士のDARK SOULS　番外編最終回「深淵撃滅SP」",
        "game": null,
        "url": "https://www.youtube.com/watch?v=fI7DQYzokZU",
-       "thumb": "https://i.ytimg.com/vi/fI7DQYzokZU/mqdefault.jpg?v=6b1badfd"
+       "thumb": "https://i.ytimg.com/vi/fI7DQYzokZU/mqdefault.jpg"
       }
      ]
     }
