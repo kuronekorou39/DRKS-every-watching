@@ -1372,7 +1372,7 @@
       {
        "stream_id": "316844558834",
        "start": "2026-12-11T16:39:49.000Z",
-       "end": "2026-12-11T17:53:11.127Z",
+       "end": "2026-12-11T18:03:10.211Z",
        "end_source": "poll",
        "live": true,
        "title": "気分が良いのでrobrunして寝ます",
@@ -2357,6 +2357,17 @@
        "game": "Drunken Goddess Reflux",
        "url": "https://www.twitch.tv/videos/2955387144",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b62431f53651efd60370_indegnasen0706_316841426802_1796964726//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316844780530",
+       "start": "2026-12-11T18:01:49.000Z",
+       "end": "2026-12-11T18:03:10.212Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ティファが出るということで深夜のランクマ復活(テリーだけどね)",
+       "game": "Street Fighter 6",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -7105,7 +7116,7 @@
       {
        "stream_id": "316831301233",
        "start": "2026-12-11T10:55:46.000Z",
-       "end": "2026-12-11T17:53:11.129Z",
+       "end": "2026-12-11T18:03:10.213Z",
        "end_source": "poll",
        "live": true,
        "title": "Now Loadingが終わらない",
