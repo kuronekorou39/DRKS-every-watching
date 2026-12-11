@@ -1346,6 +1346,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2954799077",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e82fb07ed4a4b17b163e_kato_junichi0817_316902392819_1796919630//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316841247602",
+       "start": "2026-12-11T03:47:50.000Z",
+       "end": "2026-12-11T03:52:34.427Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "2027 VCT Pacific Kickoff Japan Qualifier - Finals MRG応援配信",
+       "game": "VALORANT",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -7039,7 +7050,7 @@
       {
        "stream_id": "316829654385",
        "start": "2026-12-11T01:37:57.000Z",
-       "end": "2026-12-11T03:42:34.691Z",
+       "end": "2026-12-11T03:52:34.430Z",
        "end_source": "poll",
        "live": true,
        "title": "なんだこのレート！？ S＋5706～ 一旦14時ごろまで",
