@@ -3105,6 +3105,17 @@
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
        "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
+      },
+      {
+       "stream_id": "kick-2026-12-12T23:01:42.000Z",
+       "start": "2026-12-12T23:01:42.000Z",
+       "end": "2026-12-12T23:04:33.766Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "あ",
+       "game": "Just Chatting",
+       "url": "https://kick.com/mokoutoaruotoko",
+       "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
       }
      ]
     }
