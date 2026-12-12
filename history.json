@@ -1383,7 +1383,7 @@
       {
        "stream_id": "316834818929",
        "start": "2026-12-12T04:56:20.000Z",
-       "end": "2026-12-12T07:03:59.267Z",
+       "end": "2026-12-12T07:13:59.862Z",
        "end_source": "poll",
        "live": true,
        "title": "ムラゲVALO応援隊長",
@@ -7148,14 +7148,14 @@
       },
       {
        "stream_id": "316834289905",
-       "start": "2026-12-12T02:07:50.000Z",
-       "end": "2026-12-12T07:03:59.270Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-12T02:07:55.000Z",
+       "end": "2026-12-12T07:12:58.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "赤帯に行かせてもらうことできるか？ S＋5740～",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2956223223",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b3a1caa40453975b64ca_batora324_316834289905_1797041270//thumb/thumb0-320x180.jpg"
       }
      ]
     }
