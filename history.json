@@ -1379,6 +1379,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2955726821",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5b3bee6b45a9b2c102ae_kato_junichi0817_316844558834_1797007189//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316834818929",
+       "start": "2026-12-12T04:56:20.000Z",
+       "end": "2026-12-12T05:03:45.282Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ムラゲVALO応援隊長",
+       "game": "VALORANT",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -7138,7 +7149,7 @@
       {
        "stream_id": "316834289905",
        "start": "2026-12-12T02:07:50.000Z",
-       "end": "2026-12-12T04:53:45.819Z",
+       "end": "2026-12-12T05:03:45.284Z",
        "end_source": "poll",
        "live": true,
        "title": "赤帯に行かせてもらうことできるか？ S＋5740～",
