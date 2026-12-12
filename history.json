@@ -1394,7 +1394,7 @@
       {
        "stream_id": "316911593075",
        "start": "2026-12-12T14:45:47.000Z",
-       "end": "2026-12-12T16:54:12.477Z",
+       "end": "2026-12-12T17:04:13.368Z",
        "end_source": "poll",
        "live": true,
        "title": "真夜中のロブラン",
@@ -2393,14 +2393,14 @@
       },
       {
        "stream_id": "316847112050",
-       "start": "2026-12-12T07:59:22.000Z",
-       "end": "2026-12-12T16:54:12.478Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-12T07:59:28.000Z",
+       "end": "2026-12-12T17:03:05.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "パガゲーフェスティバル2026fainal",
        "game": "Others",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2956434918",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a7fc0a5b730904ec9847_indegnasen0706_316847112050_1797062362//thumb/thumb0-320x180.jpg"
       }
      ]
     }
