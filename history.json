@@ -1382,14 +1382,14 @@
       },
       {
        "stream_id": "316834818929",
-       "start": "2026-12-12T04:56:20.000Z",
-       "end": "2026-12-12T08:33:59.355Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-12T04:56:25.000Z",
+       "end": "2026-12-12T08:40:55.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ムラゲVALO応援隊長",
        "game": "VALORANT",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2956347166",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3d8be41d7256f3b20257_kato_junichi0817_316834818929_1797051380//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2383,7 +2383,7 @@
       {
        "stream_id": "316847112050",
        "start": "2026-12-12T07:59:22.000Z",
-       "end": "2026-12-12T08:33:59.356Z",
+       "end": "2026-12-12T08:43:58.512Z",
        "end_source": "poll",
        "live": true,
        "title": "19時ごろから買い溜めてたパカゲーを解放しよう",
