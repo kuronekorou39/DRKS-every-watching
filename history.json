@@ -1383,7 +1383,7 @@
       {
        "stream_id": "316834818929",
        "start": "2026-12-12T04:56:20.000Z",
-       "end": "2026-12-12T07:53:59.332Z",
+       "end": "2026-12-12T08:03:59.224Z",
        "end_source": "poll",
        "live": true,
        "title": "ムラゲVALO応援隊長",
@@ -2371,12 +2371,23 @@
       },
       {
        "stream_id": "316844780530",
-       "start": "2026-12-11T18:01:49.000Z",
-       "end": "2026-12-11T20:03:22.206Z",
-       "end_source": "poll",
+       "start": "2026-12-11T18:01:54.000Z",
+       "end": "2026-12-11T20:11:27.000Z",
+       "end_source": "vod",
        "live": false,
        "title": "ティファが出るということで深夜のランクマ復活(テリーだけどね)",
        "game": "Street Fighter 6",
+       "url": "https://www.twitch.tv/videos/2955795766",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/65ce0385f7c91da25452_indegnasen0706_316844780530_1797012109//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316847112050",
+       "start": "2026-12-12T07:59:22.000Z",
+       "end": "2026-12-12T08:03:59.225Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "19時ごろから買い溜めてたパカゲーを解放しよう",
+       "game": "Just Chatting",
        "url": "https://www.twitch.tv/indegnasen0706",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
