@@ -1405,7 +1405,7 @@
       {
        "stream_id": "316914643315",
        "start": "2026-12-13T07:53:36.000Z",
-       "end": "2026-12-13T10:25:02.270Z",
+       "end": "2026-12-13T10:35:02.807Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３を実況していく",
@@ -2416,7 +2416,7 @@
       {
        "stream_id": "316914564467",
        "start": "2026-12-13T07:28:04.000Z",
-       "end": "2026-12-13T10:25:02.271Z",
+       "end": "2026-12-13T10:35:02.808Z",
        "end_source": "poll",
        "live": true,
        "title": "１９時半までハッピーホイールをやろうや！←まずはメッシ",
@@ -4118,7 +4118,7 @@
       {
        "stream_id": "316840560241",
        "start": "2026-12-13T08:59:35.000Z",
-       "end": "2026-12-13T10:25:02.272Z",
+       "end": "2026-12-13T10:35:02.808Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍",
@@ -7222,6 +7222,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2956223223",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b3a1caa40453975b64ca_batora324_316834289905_1797041270//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316840886513",
+       "start": "2026-12-13T10:31:38.000Z",
+       "end": "2026-12-13T10:35:02.809Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "20時からアマングアス ルール教えてくれ",
+       "game": "Among Us",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
