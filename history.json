@@ -1412,6 +1412,17 @@
        "game": "Among Us",
        "url": "https://www.twitch.tv/videos/2957445898",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/aa090fcc0e58bf6df69e_kato_junichi0817_316914643315_1797148416//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316842356337",
+       "start": "2026-12-13T16:20:07.000Z",
+       "end": "2026-12-13T16:25:18.756Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "悪いやつらが手を組んだROB RUN～こく兄と一緒に～",
+       "game": "ROB RUN",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2415,14 +2426,14 @@
       },
       {
        "stream_id": "316914564467",
-       "start": "2026-12-13T07:28:04.000Z",
-       "end": "2026-12-13T16:15:18.354Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-13T07:28:09.000Z",
+       "end": "2026-12-13T16:17:41.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "アモングアス←１９時半までハッピーホイールをやろうや！←まずはメッシ",
        "game": "Among Us",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2957435738",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f36efd095fc6c7738f99_indegnasen0706_316914564467_1797146884//thumb/thumb0-320x180.jpg"
       }
      ]
     }
