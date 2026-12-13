@@ -1416,7 +1416,7 @@
       {
        "stream_id": "316842356337",
        "start": "2026-12-13T16:20:07.000Z",
-       "end": "2026-12-13T22:55:28.609Z",
+       "end": "2026-12-13T23:05:27.370Z",
        "end_source": "poll",
        "live": true,
        "title": "悪いやつらが手を組んだROB RUN～こく兄と一緒に～",
@@ -3158,6 +3158,17 @@
        "live": false,
        "title": "みんなでアマンガス",
        "game": "Among Us",
+       "url": "https://kick.com/mokoutoaruotoko",
+       "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
+      },
+      {
+       "stream_id": "kick-2026-12-13T22:57:19.000Z",
+       "start": "2026-12-13T22:57:19.000Z",
+       "end": "2026-12-13T23:05:27.371Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "あ",
+       "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
        "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
       }
