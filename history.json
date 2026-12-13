@@ -1405,7 +1405,7 @@
       {
        "stream_id": "316914643315",
        "start": "2026-12-13T07:53:36.000Z",
-       "end": "2026-12-13T08:54:45.149Z",
+       "end": "2026-12-13T09:04:46.427Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３を実況していく",
@@ -2416,11 +2416,11 @@
       {
        "stream_id": "316914564467",
        "start": "2026-12-13T07:28:04.000Z",
-       "end": "2026-12-13T08:54:45.150Z",
+       "end": "2026-12-13T09:04:46.429Z",
        "end_source": "poll",
        "live": true,
-       "title": "まずはメッシ",
-       "game": "Just Chatting",
+       "title": "１９時半までハッピーホイールをやろうや！←まずはメッシ",
+       "game": "Happy Wheels",
        "url": "https://www.twitch.tv/indegnasen0706",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
@@ -4114,6 +4114,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2955495217",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/207497f6334d43352e63_yuyuta0702_316905033715_1796981430//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316840560241",
+       "start": "2026-12-13T08:59:35.000Z",
+       "end": "2026-12-13T09:04:46.429Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
