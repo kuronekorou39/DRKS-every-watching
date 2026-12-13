@@ -1404,14 +1404,14 @@
       },
       {
        "stream_id": "316914643315",
-       "start": "2026-12-13T07:53:36.000Z",
-       "end": "2026-12-13T15:45:19.864Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-13T07:53:41.000Z",
+       "end": "2026-12-13T15:54:53.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "みんなでAmong Us",
        "game": "Among Us",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2957445898",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/aa090fcc0e58bf6df69e_kato_junichi0817_316914643315_1797148416//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2416,7 +2416,7 @@
       {
        "stream_id": "316914564467",
        "start": "2026-12-13T07:28:04.000Z",
-       "end": "2026-12-13T15:45:19.865Z",
+       "end": "2026-12-13T15:55:20.886Z",
        "end_source": "poll",
        "live": true,
        "title": "アモングアス←１９時半までハッピーホイールをやろうや！←まずはメッシ",
@@ -3142,7 +3142,7 @@
       {
        "stream_id": "kick-2026-12-13T10:45:31.000Z",
        "start": "2026-12-13T10:45:31.000Z",
-       "end": "2026-12-13T15:45:19.866Z",
+       "end": "2026-12-13T15:55:20.887Z",
        "end_source": "poll",
        "live": true,
        "title": "みんなでアマンガス",
@@ -4129,7 +4129,7 @@
       {
        "stream_id": "316840560241",
        "start": "2026-12-13T08:59:35.000Z",
-       "end": "2026-12-13T15:45:19.866Z",
+       "end": "2026-12-13T15:55:20.887Z",
        "end_source": "poll",
        "live": true,
        "title": "アモアスみんなでやるぞい",
@@ -6349,7 +6349,7 @@
       {
        "stream_id": "316915290739",
        "start": "2026-12-13T10:50:22.000Z",
-       "end": "2026-12-13T15:45:19.866Z",
+       "end": "2026-12-13T15:55:20.888Z",
        "end_source": "poll",
        "live": true,
        "title": "みんなでAmongus",
@@ -7248,7 +7248,7 @@
       {
        "stream_id": "316840886513",
        "start": "2026-12-13T10:31:38.000Z",
-       "end": "2026-12-13T15:45:19.867Z",
+       "end": "2026-12-13T15:55:20.888Z",
        "end_source": "poll",
        "live": true,
        "title": "20時からアマングアス ルール教えてくれ",
@@ -7597,7 +7597,7 @@
       {
        "stream_id": "316915290355",
        "start": "2026-12-13T10:50:20.000Z",
-       "end": "2026-12-13T15:45:19.867Z",
+       "end": "2026-12-13T15:55:20.888Z",
        "end_source": "poll",
        "live": true,
        "title": "ドロクサ+2人で沼Among Us",
@@ -7984,7 +7984,7 @@
       {
        "stream_id": "ZEIWK2OqVjM",
        "start": "2026-12-13T10:48:49.000Z",
-       "end": "2026-12-13T15:45:19.867Z",
+       "end": "2026-12-13T15:55:20.888Z",
        "end_source": "poll",
        "live": true,
        "title": "ドロクサ+2人でAmong Us",
