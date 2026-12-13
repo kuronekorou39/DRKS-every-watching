@@ -1401,6 +1401,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2956650332",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3e1fbd2921c6a44e3474_kato_junichi0817_316911593075_1797086747//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316914643315",
+       "start": "2026-12-13T07:53:36.000Z",
+       "end": "2026-12-13T07:54:46.390Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "進撃の巨人３を実況していく",
+       "game": "Attack on Titan 3",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2405,7 +2416,7 @@
       {
        "stream_id": "316914564467",
        "start": "2026-12-13T07:28:04.000Z",
-       "end": "2026-12-13T07:44:46.264Z",
+       "end": "2026-12-13T07:54:46.391Z",
        "end_source": "poll",
        "live": true,
        "title": "まずはメッシ",
