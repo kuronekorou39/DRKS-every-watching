@@ -2434,6 +2434,17 @@
        "game": "Among Us",
        "url": "https://www.twitch.tv/videos/2957435738",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f36efd095fc6c7738f99_indegnasen0706_316914564467_1797146884//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316919400051",
+       "start": "2026-12-14T09:16:17.000Z",
+       "end": "2026-12-14T09:25:52.649Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "あにー？やってるー？",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -3175,7 +3186,7 @@
       {
        "stream_id": "kick-2026-12-14T06:23:20.000Z",
        "start": "2026-12-14T06:23:20.000Z",
-       "end": "2026-12-14T09:15:52.697Z",
+       "end": "2026-12-14T09:25:52.649Z",
        "end_source": "poll",
        "live": true,
        "title": "あ",
@@ -4173,7 +4184,7 @@
       {
        "stream_id": "316856390130",
        "start": "2026-12-14T08:56:32.000Z",
-       "end": "2026-12-14T09:15:52.697Z",
+       "end": "2026-12-14T09:25:52.650Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍ｗ",
