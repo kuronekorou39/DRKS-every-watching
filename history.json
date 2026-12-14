@@ -4205,14 +4205,14 @@
       },
       {
        "stream_id": "316856390130",
-       "start": "2026-12-14T08:56:32.000Z",
-       "end": "2026-12-14T17:56:03.757Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-14T08:56:37.000Z",
+       "end": "2026-12-14T17:56:45.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "久々に学マス",
        "game": "Gakuen iDOLM@STER",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2958420618",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1817c9e057b1f85903e2_yuyuta0702_316856390130_1797238592//thumb/thumb0-320x180.jpg"
       }
      ]
     }
