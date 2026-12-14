@@ -1445,6 +1445,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2958658386",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/9137bc1c19ef299c439b_kato_junichi0817_316921295091_1797267094//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316847568753",
+       "start": "2026-12-14T22:10:10.000Z",
+       "end": "2026-12-14T22:16:17.411Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "朝のROB RUN こく、早く来てくれ編",
+       "game": "ROB RUN",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
