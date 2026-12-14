@@ -1449,7 +1449,7 @@
       {
        "stream_id": "316847568753",
        "start": "2026-12-14T22:10:10.000Z",
-       "end": "2026-12-14T23:36:16.599Z",
+       "end": "2026-12-14T23:46:18.253Z",
        "end_source": "poll",
        "live": true,
        "title": "朝のROB RUN こく、早く来てくれ編",
@@ -5796,6 +5796,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=5CiB1O580ZM",
        "thumb": "https://i.ytimg.com/vi/5CiB1O580ZM/mqdefault.jpg"
+      },
+      {
+       "stream_id": "u91ri9jTIB8",
+       "start": "2026-12-14T23:44:59.000Z",
+       "end": "2026-12-14T23:46:18.255Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "オラクル神決算きたぁぁぁぁ！あるのか半導体。米国市場で灯った希望の火を日経平均へ！残るはマイクロンの決算のみ！！マンデーはもう来ない！迎えくる最高の年末を迎えるべく挑む。朝の寄り付き株ライブ！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=u91ri9jTIB8",
+       "thumb": "https://i.ytimg.com/vi/u91ri9jTIB8/mqdefault.jpg?v=6b203b4e"
       }
      ]
     },
