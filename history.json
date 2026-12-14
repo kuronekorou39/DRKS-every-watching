@@ -1423,6 +1423,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2957738994",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/2f72ac742db54ce8b8a9_kato_junichi0817_316842356337_1797178807//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316857132658",
+       "start": "2026-12-14T11:59:57.000Z",
+       "end": "2026-12-14T12:05:53.537Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "飯食って進撃",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2438,7 +2449,7 @@
       {
        "stream_id": "316919400051",
        "start": "2026-12-14T09:16:17.000Z",
-       "end": "2026-12-14T11:55:52.888Z",
+       "end": "2026-12-14T12:05:53.538Z",
        "end_source": "poll",
        "live": true,
        "title": "2023年３月～オープンレック時代のキャプチャーを見る枠←あにー？やってるー？",
@@ -4184,7 +4195,7 @@
       {
        "stream_id": "316856390130",
        "start": "2026-12-14T08:56:32.000Z",
-       "end": "2026-12-14T11:55:52.889Z",
+       "end": "2026-12-14T12:05:53.539Z",
        "end_source": "poll",
        "live": true,
        "title": "ポケットモンスターソード 人生縛り ２週目",
@@ -7325,7 +7336,7 @@
       {
        "stream_id": "316919688435",
        "start": "2026-12-14T10:36:47.000Z",
-       "end": "2026-12-14T11:55:52.890Z",
+       "end": "2026-12-14T12:05:53.540Z",
        "end_source": "poll",
        "live": true,
        "title": "20時からみんなに送ってもらったスタンプを紹介する",
