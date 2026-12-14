@@ -3175,7 +3175,7 @@
       {
        "stream_id": "kick-2026-12-14T06:23:20.000Z",
        "start": "2026-12-14T06:23:20.000Z",
-       "end": "2026-12-14T08:55:52.726Z",
+       "end": "2026-12-14T09:05:54.055Z",
        "end_source": "poll",
        "live": true,
        "title": "あ",
@@ -4169,6 +4169,17 @@
        "game": "Among Us",
        "url": "https://www.twitch.tv/videos/2957472451",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/0cf6c6d0527f94ecae52_yuyuta0702_316840560241_1797152375//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316856390130",
+       "start": "2026-12-14T08:56:32.000Z",
+       "end": "2026-12-14T09:05:54.055Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍ｗ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
