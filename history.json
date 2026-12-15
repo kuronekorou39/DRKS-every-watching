@@ -3230,7 +3230,7 @@
       {
        "stream_id": "kick-2026-12-15T08:04:09.000Z",
        "start": "2026-12-15T08:04:09.000Z",
-       "end": "2026-12-15T10:36:53.210Z",
+       "end": "2026-12-15T10:46:53.497Z",
        "end_source": "poll",
        "live": true,
        "title": "最後の餃子",
@@ -6488,6 +6488,17 @@
        "game": "Among Us",
        "url": "https://www.twitch.tv/videos/2957521279",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f468e123453cc6c5abdf_assarisyoko1_316915290739_1797159022//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316849605873",
+       "start": "2026-12-15T10:39:22.000Z",
+       "end": "2026-12-15T10:46:53.498Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "デッドバイデイライトやるぞ！",
+       "game": "Dead by Daylight",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
