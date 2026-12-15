@@ -1460,7 +1460,7 @@
       {
        "stream_id": "316861267954",
        "start": "2026-12-15T11:10:40.000Z",
-       "end": "2026-12-15T11:57:00.232Z",
+       "end": "2026-12-15T12:07:02.443Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３をやる3日目",
@@ -3241,7 +3241,7 @@
       {
        "stream_id": "kick-2026-12-15T08:04:09.000Z",
        "start": "2026-12-15T08:04:09.000Z",
-       "end": "2026-12-15T11:57:00.233Z",
+       "end": "2026-12-15T12:07:02.445Z",
        "end_source": "poll",
        "live": true,
        "title": "最後の餃子",
@@ -6503,7 +6503,7 @@
       {
        "stream_id": "316849605873",
        "start": "2026-12-15T10:39:22.000Z",
-       "end": "2026-12-15T11:57:00.234Z",
+       "end": "2026-12-15T12:07:02.446Z",
        "end_source": "poll",
        "live": true,
        "title": "デッドバイデイライトやるぞ！",
@@ -8156,6 +8156,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=ZEIWK2OqVjM",
        "thumb": "https://i.ytimg.com/vi/ZEIWK2OqVjM/mqdefault.jpg"
+      },
+      {
+       "stream_id": "ivNLGdcKFcI",
+       "start": "2026-12-15T12:00:48.000Z",
+       "end": "2026-12-15T12:07:02.447Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "幕末志士の進撃の巨人3",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=ivNLGdcKFcI",
+       "thumb": "https://i.ytimg.com/vi/ivNLGdcKFcI/mqdefault.jpg?v=6b2103cd"
       }
      ]
     }
