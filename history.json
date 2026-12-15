@@ -1448,14 +1448,14 @@
       },
       {
        "stream_id": "316847568753",
-       "start": "2026-12-14T22:10:10.000Z",
-       "end": "2026-12-15T03:56:38.778Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-14T22:10:15.000Z",
+       "end": "2026-12-15T04:05:37.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "朝のROB RUN こく、早く来てくれ編",
        "game": "ROB RUN",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2958919816",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1b21d3aed7c059d7376d_kato_junichi0817_316847568753_1797286210//thumb/thumb0-320x180.jpg"
       }
      ]
     },
