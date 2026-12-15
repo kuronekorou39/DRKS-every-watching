@@ -3226,6 +3226,17 @@
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
        "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
+      },
+      {
+       "stream_id": "kick-2026-12-15T08:04:09.000Z",
+       "start": "2026-12-15T08:04:09.000Z",
+       "end": "2026-12-15T08:06:52.628Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "最後の餃子",
+       "game": "Just Chatting",
+       "url": "https://kick.com/mokoutoaruotoko",
+       "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
       }
      ]
     }
