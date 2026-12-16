@@ -1459,14 +1459,25 @@
       },
       {
        "stream_id": "316861267954",
-       "start": "2026-12-15T11:10:40.000Z",
-       "end": "2026-12-15T14:37:01.233Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-15T11:10:45.000Z",
+       "end": "2026-12-15T15:46:03.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "進撃の巨人３をやる3日目",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2959364386",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/dc7ec31280c4556d8e37_kato_junichi0817_316861267954_1797333040//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316862723442",
+       "start": "2026-12-15T17:08:20.000Z",
+       "end": "2026-12-15T22:44:41.000Z",
+       "end_source": "vod",
+       "live": false,
+       "title": "ROB RUN 最終章",
+       "game": null,
+       "url": "https://www.twitch.tv/videos/2959569993",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/ed8ce2c03b406c50cef3_kato_junichi0817_316862723442_1797354494//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -5833,13 +5844,24 @@
       {
        "stream_id": "Pw4o8vWRUaM",
        "start": "2026-12-15T13:44:05.000Z",
-       "end": "2026-12-15T14:37:01.235Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-15T15:34:11.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【緊急株ライブ】頼むぞPPI！！オラクル好決算の次に控えるはマイクロン決算！！耐えてくれ半導体！！ドル円も162円突破、円安はどこまで進むのか！？半導体の夜明けを願う漢のアメリカ見届け株ライブ！！！！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=Pw4o8vWRUaM",
-       "thumb": "https://i.ytimg.com/vi/Pw4o8vWRUaM/mqdefault.jpg?v=6b21447a"
+       "thumb": "https://i.ytimg.com/vi/Pw4o8vWRUaM/mqdefault.jpg"
+      },
+      {
+       "stream_id": "qZlfvb7wAmc",
+       "start": "2026-12-15T23:46:28.000Z",
+       "end": "2026-12-16T02:19:08.000Z",
+       "end_source": "vod",
+       "live": false,
+       "title": "マンデーやめろ。また一気に下がるアメリカ指数。信用取引の強制決済ラッシュを前に日経平均はまさかのヨコヨコか？終わらない悪材料と寄り天を前に我々はこの地獄を観測する！朝の寄り付き株ライブ生放送！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=qZlfvb7wAmc",
+       "thumb": "https://i.ytimg.com/vi/qZlfvb7wAmc/mqdefault.jpg"
       }
      ]
     },
@@ -6513,14 +6535,14 @@
       },
       {
        "stream_id": "316849605873",
-       "start": "2026-12-15T10:39:22.000Z",
-       "end": "2026-12-15T14:37:01.235Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-15T10:39:29.000Z",
+       "end": "2026-12-15T15:01:41.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "デッドバイデイライトやるぞ！",
        "game": "Dead by Daylight",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2959352022",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/2a8a7a3770269fcd4df3_assarisyoko1_316849605873_1797331162//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -8171,13 +8193,13 @@
       {
        "stream_id": "ivNLGdcKFcI",
        "start": "2026-12-15T12:00:48.000Z",
-       "end": "2026-12-15T14:37:01.235Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-15T14:45:04.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "幕末志士の進撃の巨人3",
        "game": null,
        "url": "https://www.youtube.com/watch?v=ivNLGdcKFcI",
-       "thumb": "https://i.ytimg.com/vi/ivNLGdcKFcI/mqdefault.jpg?v=6b2103cd"
+       "thumb": "https://i.ytimg.com/vi/ivNLGdcKFcI/mqdefault.jpg"
       }
      ]
     }
