@@ -1482,7 +1482,7 @@
       {
        "stream_id": "316865391346",
        "start": "2026-12-16T10:12:47.000Z",
-       "end": "2026-12-16T12:44:12.841Z",
+       "end": "2026-12-16T12:54:12.302Z",
        "end_source": "poll",
        "live": true,
        "title": "【衝撃】今回の実況で新たな事実が明らかに！？〈加藤純一の進撃の巨人3実況#4〉",
@@ -7835,6 +7835,17 @@
        "game": "Among Us",
        "url": "https://www.twitch.tv/videos/2957521238",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/450940c6136d57640830_bakumatsu_shishi_316915290355_1797159020//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316854661617",
+       "start": "2026-12-16T12:46:10.000Z",
+       "end": "2026-12-16T12:54:12.305Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "切り捨て御免 ～あゆたろうをアソビ大全で無礼討ち～",
+       "game": "Clubhouse Games: 51 Worldwide Classics",
+       "url": "https://www.twitch.tv/bakumatsu_shishi",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
       }
      ]
     },
@@ -8233,6 +8244,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=ivNLGdcKFcI",
        "thumb": "https://i.ytimg.com/vi/ivNLGdcKFcI/mqdefault.jpg"
+      },
+      {
+       "stream_id": "Y_h-JucmWKw",
+       "start": "2026-12-16T12:47:20.000Z",
+       "end": "2026-12-16T12:54:12.305Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "切り捨て御免　～あゆたろうをアソビ大全で無礼討ち～",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=Y_h-JucmWKw",
+       "thumb": "https://i.ytimg.com/vi/Y_h-JucmWKw/mqdefault.jpg?v=6b225288"
       }
      ]
     }
