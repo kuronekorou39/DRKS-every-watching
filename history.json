@@ -1481,14 +1481,14 @@
       },
       {
        "stream_id": "316865391346",
-       "start": "2026-12-16T10:12:47.000Z",
-       "end": "2026-12-16T15:14:26.373Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-16T10:12:52.000Z",
+       "end": "2026-12-16T15:21:06.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【衝撃】今回の実況で新たな事実が明らかに！？〈加藤純一の進撃の巨人3実況#4〉",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2960240684",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/34eb78210b65c54850d2_kato_junichi0817_316865391346_1797415967//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -8254,7 +8254,7 @@
        "title": "切り捨て御免　～あゆたろうをアソビ大全で無礼討ち～",
        "game": null,
        "url": "https://www.youtube.com/watch?v=Y_h-JucmWKw",
-       "thumb": "https://i.ytimg.com/vi/Y_h-JucmWKw/mqdefault.jpg?v=6b225288"
+       "thumb": "https://i.ytimg.com/vi/Y_h-JucmWKw/mqdefault.jpg"
       }
      ]
     }
