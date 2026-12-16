@@ -2504,7 +2504,7 @@
       {
        "stream_id": "316927719411",
        "start": "2026-12-16T06:12:02.000Z",
-       "end": "2026-12-16T07:33:57.998Z",
+       "end": "2026-12-16T07:43:57.687Z",
        "end_source": "poll",
        "live": true,
        "title": "17時までの魂の雑談(メシも食う)",
@@ -4271,14 +4271,14 @@
       },
       {
        "stream_id": "316864747762",
-       "start": "2026-12-16T06:57:53.000Z",
-       "end": "2026-12-16T07:33:57.998Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-16T06:57:58.000Z",
+       "end": "2026-12-16T07:41:08.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ライブのリハをする",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2960172810",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/2210f41a1cf9bb47f012_yuyuta0702_316864747762_1797404273//thumb/thumb0-320x180.jpg"
       }
      ]
     }
