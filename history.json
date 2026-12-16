@@ -2504,7 +2504,7 @@
       {
        "stream_id": "316927719411",
        "start": "2026-12-16T06:12:02.000Z",
-       "end": "2026-12-16T06:53:57.211Z",
+       "end": "2026-12-16T07:03:57.808Z",
        "end_source": "poll",
        "live": true,
        "title": "17時までの魂の雑談(メシも食う)",
@@ -4268,6 +4268,17 @@
        "game": "Gakuen iDOLM@STER",
        "url": "https://www.twitch.tv/videos/2958420618",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1817c9e057b1f85903e2_yuyuta0702_316856390130_1797238592//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316864747762",
+       "start": "2026-12-16T06:57:53.000Z",
+       "end": "2026-12-16T07:03:57.808Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ライブのリハをする",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
