@@ -1489,6 +1489,17 @@
        "game": "Attack on Titan 3",
        "url": "https://www.twitch.tv/videos/2960240684",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/34eb78210b65c54850d2_kato_junichi0817_316865391346_1797415967//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316855594225",
+       "start": "2026-12-16T16:50:45.000Z",
+       "end": "2026-12-16T16:54:26.507Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ROB RUN 最終章２日目",
+       "game": "ROB RUN",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
