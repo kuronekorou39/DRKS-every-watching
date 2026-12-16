@@ -2503,14 +2503,14 @@
       },
       {
        "stream_id": "316927719411",
-       "start": "2026-12-16T06:12:02.000Z",
-       "end": "2026-12-16T07:53:57.058Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-16T06:12:07.000Z",
+       "end": "2026-12-16T08:00:45.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "17時までの魂の雑談(メシも食う)",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2960155655",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/923c13d60a6739330a08_indegnasen0706_316927719411_1797401522//thumb/thumb0-320x180.jpg"
       }
      ]
     }
