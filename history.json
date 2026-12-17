@@ -1515,7 +1515,7 @@
       {
        "stream_id": "316871268850",
        "start": "2026-12-17T15:19:05.000Z",
-       "end": "2026-12-17T15:25:18.540Z",
+       "end": "2026-12-17T15:35:19.164Z",
        "end_source": "poll",
        "live": true,
        "title": "RONB RUN 最終章３日目",
@@ -2559,7 +2559,7 @@
       {
        "stream_id": "316932902515",
        "start": "2026-12-17T10:19:36.000Z",
-       "end": "2026-12-17T15:25:18.541Z",
+       "end": "2026-12-17T15:35:19.165Z",
        "end_source": "poll",
        "live": true,
        "title": "くまのレストラン←下痢便げっそり男",
@@ -4338,7 +4338,7 @@
       {
        "stream_id": "316932644595",
        "start": "2026-12-17T08:59:59.000Z",
-       "end": "2026-12-17T15:25:18.542Z",
+       "end": "2026-12-17T15:35:19.165Z",
        "end_source": "poll",
        "live": true,
        "title": "学マスやる夫ｗ",
@@ -5954,13 +5954,13 @@
       {
        "stream_id": "dxiW9ETafNw",
        "start": "2026-12-17T13:45:29.000Z",
-       "end": "2026-12-17T15:25:18.542Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-17T15:28:06.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【緊急株ライブ】睡眠投資法炸裂！！キオクシア+11%！！日経6万！！ここから始まる黄金の物語、その目撃者は君だ。来いよ、反撃の時間だぜ。さぁ始めようか…伝説の夜を。魂のアメリカ時間株ライブ！！！！！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=dxiW9ETafNw",
-       "thumb": "https://i.ytimg.com/vi/dxiW9ETafNw/mqdefault.jpg?v=6b23e643"
+       "thumb": "https://i.ytimg.com/vi/dxiW9ETafNw/mqdefault.jpg"
       }
      ]
     },
