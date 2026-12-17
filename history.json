@@ -1504,7 +1504,7 @@
       {
        "stream_id": "316931968115",
        "start": "2026-12-17T05:11:06.000Z",
-       "end": "2026-12-17T10:15:02.578Z",
+       "end": "2026-12-17T10:25:03.965Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３をやる5日目",
@@ -2544,6 +2544,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2960155655",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/923c13d60a6739330a08_indegnasen0706_316927719411_1797401522//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316932902515",
+       "start": "2026-12-17T10:19:36.000Z",
+       "end": "2026-12-17T10:25:03.966Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "下痢便げっそり男",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -4316,7 +4327,7 @@
       {
        "stream_id": "316932644595",
        "start": "2026-12-17T08:59:59.000Z",
-       "end": "2026-12-17T10:15:02.579Z",
+       "end": "2026-12-17T10:25:03.967Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍ｗ",
