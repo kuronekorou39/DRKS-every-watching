@@ -1515,7 +1515,7 @@
       {
        "stream_id": "316871268850",
        "start": "2026-12-17T15:19:05.000Z",
-       "end": "2026-12-17T15:55:19.807Z",
+       "end": "2026-12-17T16:05:19.203Z",
        "end_source": "poll",
        "live": true,
        "title": "RONB RUN 最終章３日目",
@@ -2558,14 +2558,14 @@
       },
       {
        "stream_id": "316932902515",
-       "start": "2026-12-17T10:19:36.000Z",
-       "end": "2026-12-17T15:55:19.808Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-17T10:19:41.000Z",
+       "end": "2026-12-17T16:00:35.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "くまのレストラン←下痢便げっそり男",
        "game": "Bear's Restaurant",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2961127302",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1ea2e6bed7894eaafc1c_indegnasen0706_316932902515_1797502776//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -4338,7 +4338,7 @@
       {
        "stream_id": "316932644595",
        "start": "2026-12-17T08:59:59.000Z",
-       "end": "2026-12-17T15:55:19.809Z",
+       "end": "2026-12-17T16:05:19.204Z",
        "end_source": "poll",
        "live": true,
        "title": "学マスやる夫ｗ",
