@@ -1503,14 +1503,14 @@
       },
       {
        "stream_id": "316931968115",
-       "start": "2026-12-17T05:11:06.000Z",
-       "end": "2026-12-17T15:05:18.746Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-17T05:11:11.000Z",
+       "end": "2026-12-17T15:12:55.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "進撃の巨人３をやる5日目",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2961015153",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/0b58d07dbfc4f7504bd7_kato_junichi0817_316931968115_1797484266//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2548,7 +2548,7 @@
       {
        "stream_id": "316932902515",
        "start": "2026-12-17T10:19:36.000Z",
-       "end": "2026-12-17T15:05:18.747Z",
+       "end": "2026-12-17T15:15:19.115Z",
        "end_source": "poll",
        "live": true,
        "title": "くまのレストラン←下痢便げっそり男",
@@ -4327,7 +4327,7 @@
       {
        "stream_id": "316932644595",
        "start": "2026-12-17T08:59:59.000Z",
-       "end": "2026-12-17T15:05:18.748Z",
+       "end": "2026-12-17T15:15:19.116Z",
        "end_source": "poll",
        "live": true,
        "title": "学マスやる夫ｗ",
@@ -5943,7 +5943,7 @@
       {
        "stream_id": "dxiW9ETafNw",
        "start": "2026-12-17T13:45:29.000Z",
-       "end": "2026-12-17T15:05:18.748Z",
+       "end": "2026-12-17T15:15:19.116Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】睡眠投資法炸裂！！キオクシア+11%！！日経6万！！ここから始まる黄金の物語、その目撃者は君だ。来いよ、反撃の時間だぜ。さぁ始めようか…伝説の夜を。魂のアメリカ時間株ライブ！！！！！",
