@@ -1504,7 +1504,7 @@
       {
        "stream_id": "316931968115",
        "start": "2026-12-17T05:11:06.000Z",
-       "end": "2026-12-17T12:05:02.369Z",
+       "end": "2026-12-17T12:15:02.453Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３をやる5日目",
@@ -2548,7 +2548,7 @@
       {
        "stream_id": "316932902515",
        "start": "2026-12-17T10:19:36.000Z",
-       "end": "2026-12-17T12:05:02.370Z",
+       "end": "2026-12-17T12:15:02.454Z",
        "end_source": "poll",
        "live": true,
        "title": "くまのレストラン←下痢便げっそり男",
@@ -4327,7 +4327,7 @@
       {
        "stream_id": "316932644595",
        "start": "2026-12-17T08:59:59.000Z",
-       "end": "2026-12-17T12:05:02.371Z",
+       "end": "2026-12-17T12:15:02.455Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍ｗ",
@@ -7890,6 +7890,17 @@
        "game": "Clubhouse Games: 51 Worldwide Classics",
        "url": "https://www.twitch.tv/videos/2960307300",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/9b8178e38bf00aa34322_bakumatsu_shishi_316854661617_1797425170//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316858793201",
+       "start": "2026-12-17T12:05:20.000Z",
+       "end": "2026-12-17T12:15:02.456Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "罰ゲームの肉選びと死んだら終わりダクソ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/bakumatsu_shishi",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
       }
      ]
     },
