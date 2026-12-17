@@ -1504,7 +1504,7 @@
       {
        "stream_id": "316931968115",
        "start": "2026-12-17T05:11:06.000Z",
-       "end": "2026-12-17T13:45:19.723Z",
+       "end": "2026-12-17T13:55:18.677Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３をやる5日目",
@@ -2548,7 +2548,7 @@
       {
        "stream_id": "316932902515",
        "start": "2026-12-17T10:19:36.000Z",
-       "end": "2026-12-17T13:45:19.724Z",
+       "end": "2026-12-17T13:55:18.678Z",
        "end_source": "poll",
        "live": true,
        "title": "くまのレストラン←下痢便げっそり男",
@@ -4327,7 +4327,7 @@
       {
        "stream_id": "316932644595",
        "start": "2026-12-17T08:59:59.000Z",
-       "end": "2026-12-17T13:45:19.725Z",
+       "end": "2026-12-17T13:55:18.679Z",
        "end_source": "poll",
        "live": true,
        "title": "学マスやる夫ｗ",
@@ -5939,6 +5939,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=qZlfvb7wAmc",
        "thumb": "https://i.ytimg.com/vi/qZlfvb7wAmc/mqdefault.jpg"
+      },
+      {
+       "stream_id": "dxiW9ETafNw",
+       "start": "2026-12-17T13:45:29.000Z",
+       "end": "2026-12-17T13:55:18.679Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急株ライブ】睡眠投資法炸裂！！キオクシア+11%！！日経6万！！ここから始まる黄金の物語、その目撃者は君だ。来いよ、反撃の時間だぜ。さぁ始めようか…伝説の夜を。魂のアメリカ時間株ライブ！！！！！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=dxiW9ETafNw",
+       "thumb": "https://i.ytimg.com/vi/dxiW9ETafNw/mqdefault.jpg?v=6b23e643"
       }
      ]
     },
@@ -7894,7 +7905,7 @@
       {
        "stream_id": "316858793201",
        "start": "2026-12-17T12:05:20.000Z",
-       "end": "2026-12-17T13:45:19.726Z",
+       "end": "2026-12-17T13:55:18.680Z",
        "end_source": "poll",
        "live": true,
        "title": "罰ゲームの肉選びと死んだら終わりダクソ※ビッツ禁止",
