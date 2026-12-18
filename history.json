@@ -2570,7 +2570,7 @@
       {
        "stream_id": "316861846129",
        "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T08:56:03.998Z",
+       "end": "2026-12-18T09:06:04.851Z",
        "end_source": "poll",
        "live": true,
        "title": "魔聖王と申します",
@@ -4356,6 +4356,17 @@
        "game": "Gakuen iDOLM@STER",
        "url": "https://www.twitch.tv/videos/2961100044",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/ff1b5bef275978da1254_yuyuta0702_316932644595_1797497999//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316873965170",
+       "start": "2026-12-18T08:59:32.000Z",
+       "end": "2026-12-18T09:06:04.852Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
