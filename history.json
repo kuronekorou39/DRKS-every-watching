@@ -2570,7 +2570,7 @@
       {
        "stream_id": "316861846129",
        "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T12:26:25.546Z",
+       "end": "2026-12-18T12:36:25.209Z",
        "end_source": "poll",
        "live": true,
        "title": "謎のゲーム１０ミリオンピクセル←魔聖王と申します",
@@ -4360,7 +4360,7 @@
       {
        "stream_id": "316873965170",
        "start": "2026-12-18T08:59:32.000Z",
-       "end": "2026-12-18T12:26:25.547Z",
+       "end": "2026-12-18T12:36:25.210Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 初見プレイ",
@@ -4774,14 +4774,14 @@
       },
       {
        "stream_id": "316874192242",
-       "start": "2026-12-18T10:09:01.000Z",
-       "end": "2026-12-18T12:26:25.547Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-18T10:09:06.000Z",
+       "end": "2026-12-18T12:32:09.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "関優太とおにやのバジリスクⅣ最速解析チャンネル生放送！絶対に解析して見せる#PR",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/oniyadayo",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oniyadayo-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2961994112",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/16004f7762eb0e7ec427_oniyadayo_316874192242_1797588541//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -6690,7 +6690,7 @@
       {
        "stream_id": "316874114034",
        "start": "2026-12-18T09:46:49.000Z",
-       "end": "2026-12-18T12:26:25.548Z",
+       "end": "2026-12-18T12:36:25.211Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#1 ネタバレあり© SQUARE ENIX",
@@ -8391,7 +8391,7 @@
       {
        "stream_id": "OX8rN4kvDTo",
        "start": "2026-12-18T12:02:03.000Z",
-       "end": "2026-12-18T12:26:25.548Z",
+       "end": "2026-12-18T12:36:25.212Z",
        "end_source": "poll",
        "live": true,
        "title": "幕末志士の進撃の巨人3　～#2 トロスト区奪還編～",
