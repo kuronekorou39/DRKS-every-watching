@@ -2570,7 +2570,7 @@
       {
        "stream_id": "316861846129",
        "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T09:46:05.459Z",
+       "end": "2026-12-18T09:56:04.468Z",
        "end_source": "poll",
        "live": true,
        "title": "謎のゲーム１０ミリオンピクセル←魔聖王と申します",
@@ -4360,7 +4360,7 @@
       {
        "stream_id": "316873965170",
        "start": "2026-12-18T08:59:32.000Z",
-       "end": "2026-12-18T09:46:05.461Z",
+       "end": "2026-12-18T09:56:04.469Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍",
@@ -6675,6 +6675,17 @@
        "game": "Dead by Daylight",
        "url": "https://www.twitch.tv/videos/2959352022",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/2a8a7a3770269fcd4df3_assarisyoko1_316849605873_1797331162//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316874114034",
+       "start": "2026-12-18T09:46:49.000Z",
+       "end": "2026-12-18T09:56:04.470Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "なにかする",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
