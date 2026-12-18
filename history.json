@@ -2566,6 +2566,17 @@
        "game": "Bear's Restaurant",
        "url": "https://www.twitch.tv/videos/2961127302",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1ea2e6bed7894eaafc1c_indegnasen0706_316932902515_1797502776//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316861846129",
+       "start": "2026-12-18T05:54:00.000Z",
+       "end": "2026-12-18T05:56:03.931Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "魔聖王と申します",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
