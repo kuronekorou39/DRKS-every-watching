@@ -2570,7 +2570,7 @@
       {
        "stream_id": "316861846129",
        "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T12:46:25.621Z",
+       "end": "2026-12-18T12:56:25.840Z",
        "end_source": "poll",
        "live": true,
        "title": "謎のゲーム１０ミリオンピクセル←魔聖王と申します",
@@ -4360,7 +4360,7 @@
       {
        "stream_id": "316873965170",
        "start": "2026-12-18T08:59:32.000Z",
-       "end": "2026-12-18T12:46:25.622Z",
+       "end": "2026-12-18T12:56:25.841Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 初見プレイ",
@@ -6690,7 +6690,7 @@
       {
        "stream_id": "316874114034",
        "start": "2026-12-18T09:46:49.000Z",
-       "end": "2026-12-18T12:46:25.623Z",
+       "end": "2026-12-18T12:56:25.841Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#1 ネタバレあり© SQUARE ENIX",
@@ -7607,6 +7607,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2958455233",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/378e775c3484b5afca07_batora324_316919688435_1797244607//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316863386353",
+       "start": "2026-12-18T12:54:08.000Z",
+       "end": "2026-12-18T12:56:25.842Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "新居から少しだけ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
@@ -8391,7 +8402,7 @@
       {
        "stream_id": "OX8rN4kvDTo",
        "start": "2026-12-18T12:02:03.000Z",
-       "end": "2026-12-18T12:46:25.624Z",
+       "end": "2026-12-18T12:56:25.842Z",
        "end_source": "poll",
        "live": true,
        "title": "幕末志士の進撃の巨人3　～#2 トロスト区奪還編～",
