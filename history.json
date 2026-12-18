@@ -2570,7 +2570,7 @@
       {
        "stream_id": "316861846129",
        "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T10:06:03.624Z",
+       "end": "2026-12-18T10:16:03.886Z",
        "end_source": "poll",
        "live": true,
        "title": "謎のゲーム１０ミリオンピクセル←魔聖王と申します",
@@ -4360,7 +4360,7 @@
       {
        "stream_id": "316873965170",
        "start": "2026-12-18T08:59:32.000Z",
-       "end": "2026-12-18T10:06:03.625Z",
+       "end": "2026-12-18T10:16:03.887Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍",
@@ -4771,6 +4771,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2947943703",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/25ec7928164c566d75f9_oniyadayo_316869627507_1796301403//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316874192242",
+       "start": "2026-12-18T10:09:01.000Z",
+       "end": "2026-12-18T10:16:03.887Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "関優太とおにやのバジリスクⅣ最速解析チャンネル生放送！絶対に解析して見せる",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/oniyadayo",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oniyadayo-320x180.jpg"
       }
      ]
     },
@@ -6679,7 +6690,7 @@
       {
        "stream_id": "316874114034",
        "start": "2026-12-18T09:46:49.000Z",
-       "end": "2026-12-18T10:06:03.626Z",
+       "end": "2026-12-18T10:16:03.888Z",
        "end_source": "poll",
        "live": true,
        "title": "なにかする",
