@@ -2570,7 +2570,7 @@
       {
        "stream_id": "316861846129",
        "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T14:56:25.740Z",
+       "end": "2026-12-18T15:06:25.482Z",
        "end_source": "poll",
        "live": true,
        "title": "深夜焼肉←謎のゲーム１０ミリオンピクセル←魔聖王と申します",
@@ -4360,7 +4360,7 @@
       {
        "stream_id": "316873965170",
        "start": "2026-12-18T08:59:32.000Z",
-       "end": "2026-12-18T14:56:25.740Z",
+       "end": "2026-12-18T15:06:25.483Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 初見プレイ",
@@ -6690,7 +6690,7 @@
       {
        "stream_id": "316874114034",
        "start": "2026-12-18T09:46:49.000Z",
-       "end": "2026-12-18T14:56:25.741Z",
+       "end": "2026-12-18T15:06:25.484Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#1 ネタバレあり© SQUARE ENIX",
@@ -7611,11 +7611,11 @@
       {
        "stream_id": "316863386353",
        "start": "2026-12-18T12:54:08.000Z",
-       "end": "2026-12-18T14:56:25.741Z",
+       "end": "2026-12-18T15:06:25.484Z",
        "end_source": "poll",
        "live": true,
        "title": "新居から少しだけ",
-       "game": "WarioWare: Move It!",
+       "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/batora324",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
@@ -8402,9 +8402,9 @@
       {
        "stream_id": "OX8rN4kvDTo",
        "start": "2026-12-18T12:02:03.000Z",
-       "end": "2026-12-18T14:56:25.741Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-18T15:04:22.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "幕末志士の進撃の巨人3　～#2 トロスト区奪還編～",
        "game": null,
        "url": "https://www.youtube.com/watch?v=OX8rN4kvDTo",
