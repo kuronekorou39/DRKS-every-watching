@@ -7610,14 +7610,14 @@
       },
       {
        "stream_id": "316863386353",
-       "start": "2026-12-18T12:54:08.000Z",
-       "end": "2026-12-18T16:36:51.594Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-18T12:54:13.000Z",
+       "end": "2026-12-18T16:41:54.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "新居から少しだけ",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2962065992",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/747a7141af6dab49a634_batora324_316863386353_1797598448//thumb/thumb0-320x180.jpg"
       }
      ]
     }
