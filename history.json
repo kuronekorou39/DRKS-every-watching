@@ -2569,14 +2569,14 @@
       },
       {
        "stream_id": "316861846129",
-       "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T15:56:51.251Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-18T05:54:06.000Z",
+       "end": "2026-12-18T16:00:09.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "深夜焼肉←謎のゲーム１０ミリオンピクセル←魔聖王と申します",
        "game": "Others",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2961904190",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/46e9818e6e207d4699a9_indegnasen0706_316861846129_1797573240//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7611,7 +7611,7 @@
       {
        "stream_id": "316863386353",
        "start": "2026-12-18T12:54:08.000Z",
-       "end": "2026-12-18T15:56:51.254Z",
+       "end": "2026-12-18T16:06:52.073Z",
        "end_source": "poll",
        "live": true,
        "title": "新居から少しだけ",
