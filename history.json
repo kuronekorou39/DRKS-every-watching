@@ -2570,7 +2570,7 @@
       {
        "stream_id": "316861846129",
        "start": "2026-12-18T05:54:00.000Z",
-       "end": "2026-12-18T11:56:24.590Z",
+       "end": "2026-12-18T12:06:24.549Z",
        "end_source": "poll",
        "live": true,
        "title": "謎のゲーム１０ミリオンピクセル←魔聖王と申します",
@@ -4360,7 +4360,7 @@
       {
        "stream_id": "316873965170",
        "start": "2026-12-18T08:59:32.000Z",
-       "end": "2026-12-18T11:56:24.591Z",
+       "end": "2026-12-18T12:06:24.550Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 初見プレイ",
@@ -4775,7 +4775,7 @@
       {
        "stream_id": "316874192242",
        "start": "2026-12-18T10:09:01.000Z",
-       "end": "2026-12-18T11:56:24.591Z",
+       "end": "2026-12-18T12:06:24.550Z",
        "end_source": "poll",
        "live": true,
        "title": "関優太とおにやのバジリスクⅣ最速解析チャンネル生放送！絶対に解析して見せる#PR",
@@ -6690,7 +6690,7 @@
       {
        "stream_id": "316874114034",
        "start": "2026-12-18T09:46:49.000Z",
-       "end": "2026-12-18T11:56:24.592Z",
+       "end": "2026-12-18T12:06:24.551Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#1 ネタバレあり© SQUARE ENIX",
@@ -8387,6 +8387,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=Y_h-JucmWKw",
        "thumb": "https://i.ytimg.com/vi/Y_h-JucmWKw/mqdefault.jpg"
+      },
+      {
+       "stream_id": "OX8rN4kvDTo",
+       "start": "2026-12-18T12:02:03.000Z",
+       "end": "2026-12-18T12:06:24.552Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "幕末志士の進撃の巨人3　～#2 トロスト区奪還編～",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=OX8rN4kvDTo",
+       "thumb": "https://i.ytimg.com/vi/OX8rN4kvDTo/mqdefault.jpg?v=6b24f10c"
       }
      ]
     }
