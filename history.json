@@ -1525,14 +1525,14 @@
       },
       {
        "stream_id": "316864820465",
-       "start": "2026-12-18T20:22:11.000Z",
-       "end": "2026-12-19T04:17:25.049Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-18T20:22:16.000Z",
+       "end": "2026-12-19T04:26:41.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "RONB RUN 最終章4日目",
        "game": "ROB RUN",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2962397677",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1e37a04788ce64cb3ed1_kato_junichi0817_316864820465_1797625331//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -7633,7 +7633,7 @@
       {
        "stream_id": "316866004977",
        "start": "2026-12-19T04:09:57.000Z",
-       "end": "2026-12-19T04:17:25.052Z",
+       "end": "2026-12-19T04:27:24.722Z",
        "end_source": "poll",
        "live": true,
        "title": "ども",
