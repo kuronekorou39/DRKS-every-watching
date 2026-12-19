@@ -1526,7 +1526,7 @@
       {
        "stream_id": "316864820465",
        "start": "2026-12-18T20:22:11.000Z",
-       "end": "2026-12-19T04:07:24.072Z",
+       "end": "2026-12-19T04:17:25.049Z",
        "end_source": "poll",
        "live": true,
        "title": "RONB RUN 最終章4日目",
@@ -7629,6 +7629,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2962065992",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/747a7141af6dab49a634_batora324_316863386353_1797598448//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316866004977",
+       "start": "2026-12-19T04:09:57.000Z",
+       "end": "2026-12-19T04:17:25.052Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ども",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
