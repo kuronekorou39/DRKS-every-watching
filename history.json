@@ -1533,6 +1533,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2962397677",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1e37a04788ce64cb3ed1_kato_junichi0817_316864820465_1797625331//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316878860402",
+       "start": "2026-12-19T10:05:22.000Z",
+       "end": "2026-12-19T10:07:40.508Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "進撃の巨人",
+       "game": "Attack on Titan 3",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2592,7 +2603,7 @@
       {
        "stream_id": "316877911282",
        "start": "2026-12-19T05:18:41.000Z",
-       "end": "2026-12-19T09:57:40.681Z",
+       "end": "2026-12-19T10:07:40.509Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 初日 ネタバレあり  ビッツ禁止 ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームスあにー？やってるー？19時半まで",
