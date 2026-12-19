@@ -1547,14 +1547,14 @@
       },
       {
        "stream_id": "316868671985",
-       "start": "2026-12-19T15:31:14.000Z",
-       "end": "2026-12-19T19:28:13.841Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-19T15:31:20.000Z",
+       "end": "2026-12-19T19:35:53.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ROB RUN最終章５日目",
        "game": "ROB RUN",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2963115048",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3a4cea2f7abaa7f06460_kato_junichi0817_316868671985_1797694274//thumb/thumb0-320x180.jpg"
       }
      ]
     },
