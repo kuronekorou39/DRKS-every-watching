@@ -2592,7 +2592,7 @@
       {
        "stream_id": "316877911282",
        "start": "2026-12-19T05:18:41.000Z",
-       "end": "2026-12-19T09:27:40.483Z",
+       "end": "2026-12-19T09:37:40.027Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 初日 ネタバレあり  ビッツ禁止 ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームスあにー？やってるー？19時半まで",
@@ -7643,14 +7643,14 @@
       },
       {
        "stream_id": "316866004977",
-       "start": "2026-12-19T04:09:57.000Z",
-       "end": "2026-12-19T09:27:40.484Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-19T04:10:03.000Z",
+       "end": "2026-12-19T09:32:13.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "steamのおもしろそうなゲームいろいろやる",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2962760817",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/2223034e193bcecce239_batora324_316866004977_1797653397//thumb/thumb0-320x180.jpg"
       }
      ]
     }
