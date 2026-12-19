@@ -2592,7 +2592,7 @@
       {
        "stream_id": "316877911282",
        "start": "2026-12-19T05:18:41.000Z",
-       "end": "2026-12-19T06:27:24.505Z",
+       "end": "2026-12-19T06:37:24.521Z",
        "end_source": "poll",
        "live": true,
        "title": "あにー？やってるー？19時半まで",
@@ -7644,11 +7644,11 @@
       {
        "stream_id": "316866004977",
        "start": "2026-12-19T04:09:57.000Z",
-       "end": "2026-12-19T06:27:24.507Z",
+       "end": "2026-12-19T06:37:24.522Z",
        "end_source": "poll",
        "live": true,
        "title": "steamのおもしろそうなゲームいろいろやる",
-       "game": "Drawaoke: Sing, Scribble, Showdown!",
+       "game": "OUTLiER",
        "url": "https://www.twitch.tv/batora324",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
