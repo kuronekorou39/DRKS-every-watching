@@ -1536,14 +1536,14 @@
       },
       {
        "stream_id": "316878860402",
-       "start": "2026-12-19T10:05:22.000Z",
-       "end": "2026-12-19T15:07:56.232Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-19T10:05:29.000Z",
+       "end": "2026-12-19T15:08:34.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ついに人類と巨人の決着が！？ 進撃の巨人3実況プレイ6日目",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2962924454",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/560ab427bc2afaa254e9_kato_junichi0817_316878860402_1797674722//thumb/thumb0-320x180.jpg"
       }
      ]
     },
