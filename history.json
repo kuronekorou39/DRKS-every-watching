@@ -2588,6 +2588,17 @@
        "game": "Others",
        "url": "https://www.twitch.tv/videos/2961904190",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/46e9818e6e207d4699a9_indegnasen0706_316861846129_1797573240//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316877911282",
+       "start": "2026-12-19T05:18:41.000Z",
+       "end": "2026-12-19T05:27:24.551Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "あにー？やってるー？19時半まで",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -7633,11 +7644,11 @@
       {
        "stream_id": "316866004977",
        "start": "2026-12-19T04:09:57.000Z",
-       "end": "2026-12-19T05:17:24.553Z",
+       "end": "2026-12-19T05:27:24.553Z",
        "end_source": "poll",
        "live": true,
-       "title": "ども",
-       "game": "Just Chatting",
+       "title": "steamのおもしろそうなゲームいろいろやる",
+       "game": "Drawaoke: Sing, Scribble, Showdown!",
        "url": "https://www.twitch.tv/batora324",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
