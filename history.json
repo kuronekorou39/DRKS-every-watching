@@ -1537,7 +1537,7 @@
       {
        "stream_id": "316878860402",
        "start": "2026-12-19T10:05:22.000Z",
-       "end": "2026-12-19T14:17:56.137Z",
+       "end": "2026-12-19T14:27:56.635Z",
        "end_source": "poll",
        "live": true,
        "title": "ついに人類と巨人の決着が！？ 進撃の巨人3実況プレイ6日目",
@@ -2613,14 +2613,14 @@
       },
       {
        "stream_id": "316868011249",
-       "start": "2026-12-19T13:00:03.000Z",
-       "end": "2026-12-19T14:17:56.138Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-19T13:00:08.000Z",
+       "end": "2026-12-19T14:26:46.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【PUBG MOBILE×DRKS】布団ちゃん バトラ、おにや#PR",
        "game": "PUBG MOBILE",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2963013358",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1e80eb2cc039fc09d934_indegnasen0706_316868011249_1797685203//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -4829,14 +4829,14 @@
       },
       {
        "stream_id": "316879684594",
-       "start": "2026-12-19T13:00:09.000Z",
-       "end": "2026-12-19T14:17:56.139Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-19T13:00:15.000Z",
+       "end": "2026-12-19T14:26:41.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "スマホーゲーのプロによる布団ちゃん、バトラさん完全キャリーチャンネルいくぞ！！！【PUBG MOBILE】#PR",
        "game": "PUBG MOBILE",
-       "url": "https://www.twitch.tv/oniyadayo",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_oniyadayo-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2963013499",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/978328270f4e1c296843_oniyadayo_316879684594_1797685209//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -7687,14 +7687,14 @@
       },
       {
        "stream_id": "316879683314",
-       "start": "2026-12-19T13:00:03.000Z",
-       "end": "2026-12-19T14:17:56.140Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-19T13:00:08.000Z",
+       "end": "2026-12-19T14:26:52.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "PUBG MOBILE を布団ちゃん、おにやとやる！！ #PR",
        "game": "PUBG MOBILE",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2963013370",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/16010a30ee31c455b7b6_batora324_316879683314_1797685203//thumb/thumb0-320x180.jpg"
       }
      ]
     }
