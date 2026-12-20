@@ -1559,7 +1559,7 @@
       {
        "stream_id": "316870649329",
        "start": "2026-12-20T04:11:55.000Z",
-       "end": "2026-12-20T14:49:15.966Z",
+       "end": "2026-12-20T14:59:16.097Z",
        "end_source": "poll",
        "live": true,
        "title": "まさかの展開！！あなたは何派？ 進撃の巨人3 実況プレイ7日目",
@@ -2647,7 +2647,7 @@
       {
        "stream_id": "316870732529",
        "start": "2026-12-20T04:36:31.000Z",
-       "end": "2026-12-20T14:49:15.967Z",
+       "end": "2026-12-20T14:59:16.098Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 今日が第一話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス曜の昼もやってるー？",
@@ -3439,7 +3439,7 @@
       {
        "stream_id": "kick-2026-12-20T14:14:29.000Z",
        "start": "2026-12-20T14:14:29.000Z",
-       "end": "2026-12-20T14:49:15.967Z",
+       "end": "2026-12-20T14:59:16.099Z",
        "end_source": "poll",
        "live": true,
        "title": "うおｗ",
@@ -6130,13 +6130,13 @@
       {
        "stream_id": "qbZowa4HLDQ",
        "start": "2026-12-20T12:45:45.000Z",
-       "end": "2026-12-20T14:49:15.968Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-20T14:52:03.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【緊急株ライブ】遂に迎えるキオクシア10万円の信用期限ウィーク。自社株買いも明日から！絶望の果てに待つのは敗北か、それとも奇跡か。日経平均時間外は好調、さぁ…決戦の作戦会議をする。魂の休日株ライブ！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=qbZowa4HLDQ",
-       "thumb": "https://i.ytimg.com/vi/qbZowa4HLDQ/mqdefault.jpg?v=6b27b8c9"
+       "thumb": "https://i.ytimg.com/vi/qbZowa4HLDQ/mqdefault.jpg"
       }
      ]
     },
@@ -6833,7 +6833,7 @@
       {
        "stream_id": "316883635698",
        "start": "2026-12-20T10:09:59.000Z",
-       "end": "2026-12-20T14:49:15.969Z",
+       "end": "2026-12-20T14:59:16.100Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#2 ネタバレあり© SQUARE ENIX",
@@ -8179,14 +8179,14 @@
       },
       {
        "stream_id": "316884387826",
-       "start": "2026-12-20T12:51:45.000Z",
-       "end": "2026-12-20T14:49:15.969Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-20T12:51:50.000Z",
+       "end": "2026-12-20T14:53:23.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "死んだら終わりのダクソ 全クリ編 ※ビッツ禁止",
        "game": "Dark Souls: Remastered",
-       "url": "https://www.twitch.tv/bakumatsu_shishi",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2963963968",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/7d225a0186709979a9ae_bakumatsu_shishi_316884387826_1797771104//thumb/thumb0-320x180.jpg"
       }
      ]
     },
