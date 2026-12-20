@@ -1559,7 +1559,7 @@
       {
        "stream_id": "316870649329",
        "start": "2026-12-20T04:11:55.000Z",
-       "end": "2026-12-20T10:09:00.825Z",
+       "end": "2026-12-20T10:18:59.853Z",
        "end_source": "poll",
        "live": true,
        "title": "昼寝する前に雑談",
@@ -2647,7 +2647,7 @@
       {
        "stream_id": "316870732529",
        "start": "2026-12-20T04:36:31.000Z",
-       "end": "2026-12-20T10:09:00.826Z",
+       "end": "2026-12-20T10:18:59.854Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 今日が第一話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス曜の昼もやってるー？",
@@ -3419,7 +3419,7 @@
        "start": "2026-12-20T07:31:38.000Z",
        "end": "2026-12-20T10:09:00.826Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "こんにちは",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
@@ -6796,6 +6796,17 @@
        "game": "NieR:Automata",
        "url": "https://www.twitch.tv/videos/2961985845",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/492e9d0beb1846002dbb_assarisyoko1_316874114034_1797587209//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316883635698",
+       "start": "2026-12-20T10:09:59.000Z",
+       "end": "2026-12-20T10:18:59.856Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ニーア#2 ネタバレあり© SQUARE ENIX",
+       "game": "NieR:Automata",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
@@ -7743,7 +7754,7 @@
       {
        "stream_id": "316882061298",
        "start": "2026-12-20T02:48:25.000Z",
-       "end": "2026-12-20T10:09:00.828Z",
+       "end": "2026-12-20T10:18:59.856Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ初見プレイ バッコリいく",
