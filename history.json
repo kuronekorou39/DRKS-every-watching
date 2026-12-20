@@ -1559,7 +1559,7 @@
       {
        "stream_id": "316870649329",
        "start": "2026-12-20T04:11:55.000Z",
-       "end": "2026-12-20T12:39:15.204Z",
+       "end": "2026-12-20T12:49:15.836Z",
        "end_source": "poll",
        "live": true,
        "title": "まさかの展開！！あなたは何派？ 進撃の巨人3 実況プレイ7日目",
@@ -2647,7 +2647,7 @@
       {
        "stream_id": "316870732529",
        "start": "2026-12-20T04:36:31.000Z",
-       "end": "2026-12-20T12:39:15.205Z",
+       "end": "2026-12-20T12:49:15.837Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 今日が第一話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス曜の昼もやってるー？",
@@ -6104,6 +6104,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=uiu90M0YAh4",
        "thumb": "https://i.ytimg.com/vi/uiu90M0YAh4/mqdefault.jpg"
+      },
+      {
+       "stream_id": "qbZowa4HLDQ",
+       "start": "2026-12-20T12:45:45.000Z",
+       "end": "2026-12-20T12:49:15.839Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急株ライブ】遂に迎えるキオクシア10万円の信用期限ウィーク。自社株買いも明日から！絶望の果てに待つのは敗北か、それとも奇跡か。日経平均時間外は好調、さぁ…決戦の作戦会議をする。魂の休日株ライブ！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=qbZowa4HLDQ",
+       "thumb": "https://i.ytimg.com/vi/qbZowa4HLDQ/mqdefault.jpg?v=6b27b8c9"
       }
      ]
     },
@@ -6800,7 +6811,7 @@
       {
        "stream_id": "316883635698",
        "start": "2026-12-20T10:09:59.000Z",
-       "end": "2026-12-20T12:39:15.208Z",
+       "end": "2026-12-20T12:49:15.840Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#2 ネタバレあり© SQUARE ENIX",
@@ -7754,7 +7765,7 @@
       {
        "stream_id": "316882061298",
        "start": "2026-12-20T02:48:25.000Z",
-       "end": "2026-12-20T12:39:15.208Z",
+       "end": "2026-12-20T12:49:15.840Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ初見プレイ バッコリいく",
@@ -8135,14 +8146,14 @@
       },
       {
        "stream_id": "316872367857",
-       "start": "2026-12-20T11:59:49.000Z",
-       "end": "2026-12-20T12:39:15.208Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-20T11:59:55.000Z",
+       "end": "2026-12-20T12:41:22.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【オリジナルゲーム】赤鬼～ハイゲ編～【幕末志士】",
        "game": null,
-       "url": "https://www.twitch.tv/bakumatsu_shishi",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2963934469",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d9add2b63b2eb5c88287_bakumatsu_shishi_316872367857_1797767989//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -8567,13 +8578,13 @@
       {
        "stream_id": "plSw-H-cZdA",
        "start": "2026-12-20T12:00:55.000Z",
-       "end": "2026-12-20T12:39:15.209Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-20T12:41:48.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【オリジナルゲーム】赤鬼～ハイゲ編～【幕末志士】",
        "game": null,
        "url": "https://www.youtube.com/watch?v=plSw-H-cZdA",
-       "thumb": "https://i.ytimg.com/vi/plSw-H-cZdA/mqdefault.jpg?v=6b279ff7"
+       "thumb": "https://i.ytimg.com/vi/plSw-H-cZdA/mqdefault.jpg"
       }
      ]
     }
