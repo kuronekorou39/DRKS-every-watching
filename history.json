@@ -2646,14 +2646,14 @@
       },
       {
        "stream_id": "316870732529",
-       "start": "2026-12-20T04:36:31.000Z",
-       "end": "2026-12-20T16:39:16.295Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-20T04:36:36.000Z",
+       "end": "2026-12-20T16:47:11.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "進撃の巨人３ 今日が第一話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス曜の昼もやってるー？",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2963733039",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3fd8f1898659ce9420eb_indegnasen0706_316870732529_1797741391//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -3439,7 +3439,7 @@
       {
        "stream_id": "kick-2026-12-20T14:14:29.000Z",
        "start": "2026-12-20T14:14:29.000Z",
-       "end": "2026-12-20T16:39:16.296Z",
+       "end": "2026-12-20T16:49:16.247Z",
        "end_source": "poll",
        "live": true,
        "title": "うおｗ",
