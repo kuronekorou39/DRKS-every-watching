@@ -1577,6 +1577,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2964446693",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/df5fefd0f16055e52444_kato_junichi0817_316886032498_1797807684//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316951132275",
+       "start": "2026-12-21T10:11:31.000Z",
+       "end": "2026-12-21T10:20:47.089Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "進撃の巨人３最終回",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2669,7 +2680,7 @@
       {
        "stream_id": "316887846386",
        "start": "2026-12-21T10:08:05.000Z",
-       "end": "2026-12-21T10:10:47.102Z",
+       "end": "2026-12-21T10:20:47.090Z",
        "end_source": "poll",
        "live": true,
        "title": "雑煮しっぽり男による与太放送！",
@@ -4514,7 +4525,7 @@
       {
        "stream_id": "316875381361",
        "start": "2026-12-21T06:02:58.000Z",
-       "end": "2026-12-21T10:10:47.103Z",
+       "end": "2026-12-21T10:20:47.091Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 初見プレイ",
@@ -7853,7 +7864,7 @@
       {
        "stream_id": "316950542963",
        "start": "2026-12-21T07:01:26.000Z",
-       "end": "2026-12-21T10:10:47.105Z",
+       "end": "2026-12-21T10:20:47.092Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ヴェントゥス編 まじでこれ以上誰も不幸にならないでくれ！！",
