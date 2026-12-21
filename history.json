@@ -1592,7 +1592,7 @@
       {
        "stream_id": "316877493233",
        "start": "2026-12-21T14:53:18.000Z",
-       "end": "2026-12-21T16:21:04.956Z",
+       "end": "2026-12-21T16:31:05.341Z",
        "end_source": "poll",
        "live": true,
        "title": "ROB RUN最終章最終回",
@@ -6931,14 +6931,14 @@
       },
       {
        "stream_id": "316951182963",
-       "start": "2026-12-21T10:25:29.000Z",
-       "end": "2026-12-21T16:21:04.958Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-21T10:25:35.000Z",
+       "end": "2026-12-21T16:26:10.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ニーア#3 ネタバレあり© SQUARE ENIX",
        "game": "NieR:Automata",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2964809196",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3122dcc4c897bcdfe57d_assarisyoko1_316951182963_1797848729//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7897,7 +7897,7 @@
       {
        "stream_id": "316950542963",
        "start": "2026-12-21T07:01:26.000Z",
-       "end": "2026-12-21T16:21:04.958Z",
+       "end": "2026-12-21T16:31:05.343Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ヴェントゥス編 まじでこれ以上誰も不幸にならないでくれ！！",
