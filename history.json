@@ -1592,7 +1592,7 @@
       {
        "stream_id": "316877493233",
        "start": "2026-12-21T14:53:18.000Z",
-       "end": "2026-12-21T16:11:04.574Z",
+       "end": "2026-12-21T16:21:04.956Z",
        "end_source": "poll",
        "live": true,
        "title": "ROB RUN最終章最終回",
@@ -2690,14 +2690,14 @@
       },
       {
        "stream_id": "316887846386",
-       "start": "2026-12-21T10:08:05.000Z",
-       "end": "2026-12-21T16:11:04.575Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-21T10:08:10.000Z",
+       "end": "2026-12-21T16:16:46.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "進撃の巨人３ 第２話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 ←雑煮しっぽり男による与太放送！",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2964802666",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/707e48a743924d0aa4c5_indegnasen0706_316887846386_1797847685//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -6932,7 +6932,7 @@
       {
        "stream_id": "316951182963",
        "start": "2026-12-21T10:25:29.000Z",
-       "end": "2026-12-21T16:11:04.576Z",
+       "end": "2026-12-21T16:21:04.958Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#3 ネタバレあり© SQUARE ENIX",
@@ -7897,7 +7897,7 @@
       {
        "stream_id": "316950542963",
        "start": "2026-12-21T07:01:26.000Z",
-       "end": "2026-12-21T16:11:04.577Z",
+       "end": "2026-12-21T16:21:04.958Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ヴェントゥス編 まじでこれ以上誰も不幸にならないでくれ！！",
