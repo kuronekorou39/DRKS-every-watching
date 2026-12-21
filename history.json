@@ -1580,14 +1580,14 @@
       },
       {
        "stream_id": "316951132275",
-       "start": "2026-12-21T10:11:31.000Z",
-       "end": "2026-12-21T14:40:47.129Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-21T10:11:38.000Z",
+       "end": "2026-12-21T14:47:41.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "衝撃の最終回！まさかの展開に加藤純一も涙 進撃の巨人３実況プレイ",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2964803969",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5ec86c251ede78ecde44_kato_junichi0817_316951132275_1797847891//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2680,7 +2680,7 @@
       {
        "stream_id": "316887846386",
        "start": "2026-12-21T10:08:05.000Z",
-       "end": "2026-12-21T14:40:47.130Z",
+       "end": "2026-12-21T14:50:47.686Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 第２話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 ←雑煮しっぽり男による与太放送！",
@@ -6207,7 +6207,7 @@
       {
        "stream_id": "JkcntHGM_bY",
        "start": "2026-12-21T13:44:23.000Z",
-       "end": "2026-12-21T14:40:47.132Z",
+       "end": "2026-12-21T14:50:47.688Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】おい今日から自社株買いじゃなかったのか！？キオクシアだけマイナス3％！？もう僕には時間がない、この世界に救いはないのか？絶望の先にある黄金の希望を信じる漢、魂の米国時間株ライブ！",
@@ -6921,7 +6921,7 @@
       {
        "stream_id": "316951182963",
        "start": "2026-12-21T10:25:29.000Z",
-       "end": "2026-12-21T14:40:47.132Z",
+       "end": "2026-12-21T14:50:47.688Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#3 ネタバレあり© SQUARE ENIX",
@@ -7886,7 +7886,7 @@
       {
        "stream_id": "316950542963",
        "start": "2026-12-21T07:01:26.000Z",
-       "end": "2026-12-21T14:40:47.133Z",
+       "end": "2026-12-21T14:50:47.689Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ヴェントゥス編 まじでこれ以上誰も不幸にならないでくれ！！",
