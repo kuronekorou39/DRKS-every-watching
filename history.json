@@ -4503,11 +4503,11 @@
       {
        "stream_id": "316875381361",
        "start": "2026-12-21T06:02:58.000Z",
-       "end": "2026-12-21T07:00:31.106Z",
+       "end": "2026-12-21T07:10:30.205Z",
        "end_source": "poll",
        "live": true,
-       "title": "押忍",
-       "game": "Just Chatting",
+       "title": "あつまれどうぶつの森 初見プレイ",
+       "game": "Animal Crossing: New Horizons",
        "url": "https://www.twitch.tv/yuyuta0702",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
@@ -7838,6 +7838,17 @@
        "game": "Kingdom Hearts HD 1.5 + 2.5 ReMIX",
        "url": "https://www.twitch.tv/videos/2963663524",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/6c5032b8364919d16eb0_batora324_316882061298_1797734905//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316950542963",
+       "start": "2026-12-21T07:01:26.000Z",
+       "end": "2026-12-21T07:10:30.206Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "はやくヴェンやりたいが夜まで我慢男",
+       "game": "Super Mario Maker 2",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
