@@ -1570,7 +1570,7 @@
       {
        "stream_id": "316886032498",
        "start": "2026-12-20T23:01:24.000Z",
-       "end": "2026-12-21T02:30:15.409Z",
+       "end": "2026-12-21T02:40:14.358Z",
        "end_source": "poll",
        "live": true,
        "title": "だらっとやって夜に進撃最終回",
@@ -3461,7 +3461,7 @@
       {
        "stream_id": "kick-2026-12-21T00:06:08.000Z",
        "start": "2026-12-21T00:06:08.000Z",
-       "end": "2026-12-21T02:30:15.411Z",
+       "end": "2026-12-21T02:40:14.360Z",
        "end_source": "poll",
        "live": true,
        "title": "あ",
@@ -6169,7 +6169,7 @@
        "title": "ついに来てしまった信用期限6ヶ月フル満期の週明け。自社株買いどうなる。ずっと怖かった。ずっと逃げたかった。だが俺は向き合う。半導体メモリーの爆上げ日経平均お願いします。朝の寄り付き株ライブ生放送！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=sZeMoKMmlPQ",
-       "thumb": "https://i.ytimg.com/vi/sZeMoKMmlPQ/mqdefault.jpg?v=6b27f4e0"
+       "thumb": "https://i.ytimg.com/vi/sZeMoKMmlPQ/mqdefault.jpg"
       }
      ]
     },
