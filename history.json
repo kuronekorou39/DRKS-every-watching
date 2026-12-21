@@ -1569,14 +1569,14 @@
       },
       {
        "stream_id": "316886032498",
-       "start": "2026-12-20T23:01:24.000Z",
-       "end": "2026-12-21T03:20:15.515Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-20T23:01:30.000Z",
+       "end": "2026-12-21T03:26:59.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "だらっとやって夜に進撃最終回",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2964446693",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/df5fefd0f16055e52444_kato_junichi0817_316886032498_1797807684//thumb/thumb0-320x180.jpg"
       }
      ]
     },
