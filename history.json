@@ -1599,6 +1599,17 @@
        "game": "ROB RUN",
        "url": "https://www.twitch.tv/videos/2964947440",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/c09323021f95809a4dda_kato_junichi0817_316877493233_1797864798//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316892511858",
+       "start": "2026-12-22T11:50:18.000Z",
+       "end": "2026-12-22T11:52:14.199Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "今年がもうすぐ終わる",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2702,7 +2713,7 @@
       {
        "stream_id": "316891722226",
        "start": "2026-12-22T08:07:51.000Z",
-       "end": "2026-12-22T11:42:13.095Z",
+       "end": "2026-12-22T11:52:14.200Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 第３話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス",
@@ -4558,7 +4569,7 @@
       {
        "stream_id": "316891635826",
        "start": "2026-12-22T07:38:02.000Z",
-       "end": "2026-12-22T11:42:13.095Z",
+       "end": "2026-12-22T11:52:14.201Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 初見プレイ ３日目",
@@ -6976,7 +6987,7 @@
       {
        "stream_id": "316955353459",
        "start": "2026-12-22T09:44:26.000Z",
-       "end": "2026-12-22T11:42:13.096Z",
+       "end": "2026-12-22T11:52:14.201Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#4 ネタバレあり© SQUARE ENIX",
@@ -7952,7 +7963,7 @@
       {
        "stream_id": "316880264049",
        "start": "2026-12-22T09:15:25.000Z",
-       "end": "2026-12-22T11:42:13.096Z",
+       "end": "2026-12-22T11:52:14.202Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ついにアクア編 たのむから報われてくれ！！",
