@@ -2698,6 +2698,17 @@
        "game": "Attack on Titan 3",
        "url": "https://www.twitch.tv/videos/2964802666",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/707e48a743924d0aa4c5_indegnasen0706_316887846386_1797847685//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316891722226",
+       "start": "2026-12-22T08:07:51.000Z",
+       "end": "2026-12-22T08:12:13.087Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "あにーやってるー？放送！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -4547,7 +4558,7 @@
       {
        "stream_id": "316891635826",
        "start": "2026-12-22T07:38:02.000Z",
-       "end": "2026-12-22T08:02:13.313Z",
+       "end": "2026-12-22T08:12:13.088Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍ｗ",
