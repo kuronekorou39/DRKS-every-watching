@@ -1610,6 +1610,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2965761357",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a23af18947b45ff6f30e_kato_junichi0817_316892511858_1797940218//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316882977905",
+       "start": "2026-12-22T23:04:39.000Z",
+       "end": "2026-12-22T23:12:44.589Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "朝からバーガーキングﾒﾝ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
