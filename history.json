@@ -1603,7 +1603,7 @@
       {
        "stream_id": "316892511858",
        "start": "2026-12-22T11:50:18.000Z",
-       "end": "2026-12-22T16:12:29.864Z",
+       "end": "2026-12-22T16:22:31.351Z",
        "end_source": "poll",
        "live": true,
        "title": "今年がもうすぐ終わる",
@@ -6284,13 +6284,13 @@
       {
        "stream_id": "R81e7lID_5I",
        "start": "2026-12-22T14:24:29.000Z",
-       "end": "2026-12-22T16:12:29.867Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-22T16:17:13.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【緊急株ライブ】まさかの時間外、大クラッシュなう。中国が米国に対抗措置を警告！？半導体が時間外で大暴落！ちょっと待ってくれ！！クリスマスラリーはどうした！激リバを信じる漢、修羅の米国時間株ライブ！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=R81e7lID_5I",
-       "thumb": "https://i.ytimg.com/vi/R81e7lID_5I/mqdefault.jpg?v=6b2a78e6"
+       "thumb": "https://i.ytimg.com/vi/R81e7lID_5I/mqdefault.jpg"
       }
      ]
     },
@@ -7985,7 +7985,7 @@
       {
        "stream_id": "316880264049",
        "start": "2026-12-22T09:15:25.000Z",
-       "end": "2026-12-22T16:12:29.867Z",
+       "end": "2026-12-22T16:22:31.355Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ついにアクア編 たのむから報われてくれ！！",
