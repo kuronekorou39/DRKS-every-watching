@@ -2702,7 +2702,7 @@
       {
        "stream_id": "316891722226",
        "start": "2026-12-22T08:07:51.000Z",
-       "end": "2026-12-22T09:42:12.818Z",
+       "end": "2026-12-22T09:52:13.815Z",
        "end_source": "poll",
        "live": true,
        "title": "あにーやってるー？放送！",
@@ -4558,7 +4558,7 @@
       {
        "stream_id": "316891635826",
        "start": "2026-12-22T07:38:02.000Z",
-       "end": "2026-12-22T09:42:12.819Z",
+       "end": "2026-12-22T09:52:13.816Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 初見プレイ ３日目",
@@ -6972,6 +6972,17 @@
        "game": "NieR:Automata",
        "url": "https://www.twitch.tv/videos/2964809196",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3122dcc4c897bcdfe57d_assarisyoko1_316951182963_1797848729//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316955353459",
+       "start": "2026-12-22T09:44:26.000Z",
+       "end": "2026-12-22T09:52:13.817Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ニーア#4 ネタバレあり© SQUARE ENIX",
+       "game": "NieR:Automata",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
@@ -7941,7 +7952,7 @@
       {
        "stream_id": "316880264049",
        "start": "2026-12-22T09:15:25.000Z",
-       "end": "2026-12-22T09:42:12.820Z",
+       "end": "2026-12-22T09:52:13.817Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ついにアクア編 たのむから報われてくれ！！",
