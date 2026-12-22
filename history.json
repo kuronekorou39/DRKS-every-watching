@@ -1603,7 +1603,7 @@
       {
        "stream_id": "316892511858",
        "start": "2026-12-22T11:50:18.000Z",
-       "end": "2026-12-22T15:42:29.727Z",
+       "end": "2026-12-22T15:52:29.625Z",
        "end_source": "poll",
        "live": true,
        "title": "今年がもうすぐ終わる",
@@ -2712,14 +2712,14 @@
       },
       {
        "stream_id": "316891722226",
-       "start": "2026-12-22T08:07:51.000Z",
-       "end": "2026-12-22T15:42:29.728Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-22T08:07:56.000Z",
+       "end": "2026-12-22T15:49:32.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "進撃の巨人３ 第３話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス",
        "game": "Attack on Titan 3",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2965675530",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b0fa59657ca127a74d10_indegnasen0706_316891722226_1797926871//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -3529,7 +3529,7 @@
        "start": "2026-12-22T13:45:51.000Z",
        "end": "2026-12-22T15:42:29.729Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "あ",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
@@ -6284,7 +6284,7 @@
       {
        "stream_id": "R81e7lID_5I",
        "start": "2026-12-22T14:24:29.000Z",
-       "end": "2026-12-22T15:42:29.730Z",
+       "end": "2026-12-22T15:52:29.628Z",
        "end_source": "poll",
        "live": true,
        "title": "【緊急株ライブ】まさかの時間外、大クラッシュなう。中国が米国に対抗措置を警告！？半導体が時間外で大暴落！ちょっと待ってくれ！！クリスマスラリーはどうした！激リバを信じる漢、修羅の米国時間株ライブ！",
@@ -7009,7 +7009,7 @@
       {
        "stream_id": "316955353459",
        "start": "2026-12-22T09:44:26.000Z",
-       "end": "2026-12-22T15:42:29.730Z",
+       "end": "2026-12-22T15:52:29.628Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#4 ネタバレあり© SQUARE ENIX",
@@ -7985,7 +7985,7 @@
       {
        "stream_id": "316880264049",
        "start": "2026-12-22T09:15:25.000Z",
-       "end": "2026-12-22T15:42:29.730Z",
+       "end": "2026-12-22T15:52:29.628Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ついにアクア編 たのむから報われてくれ！！",
