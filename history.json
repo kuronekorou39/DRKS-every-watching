@@ -1603,7 +1603,7 @@
       {
        "stream_id": "316892511858",
        "start": "2026-12-22T11:50:18.000Z",
-       "end": "2026-12-22T14:22:30.524Z",
+       "end": "2026-12-22T14:32:29.352Z",
        "end_source": "poll",
        "live": true,
        "title": "今年がもうすぐ終わる",
@@ -2713,7 +2713,7 @@
       {
        "stream_id": "316891722226",
        "start": "2026-12-22T08:07:51.000Z",
-       "end": "2026-12-22T14:22:30.525Z",
+       "end": "2026-12-22T14:32:29.353Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 第３話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス",
@@ -3527,7 +3527,7 @@
       {
        "stream_id": "kick-2026-12-22T13:45:51.000Z",
        "start": "2026-12-22T13:45:51.000Z",
-       "end": "2026-12-22T14:22:30.526Z",
+       "end": "2026-12-22T14:32:29.354Z",
        "end_source": "poll",
        "live": true,
        "title": "あ",
@@ -6280,6 +6280,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=mCABxrhMj0A",
        "thumb": "https://i.ytimg.com/vi/mCABxrhMj0A/mqdefault.jpg"
+      },
+      {
+       "stream_id": "R81e7lID_5I",
+       "start": "2026-12-22T14:24:29.000Z",
+       "end": "2026-12-22T14:32:29.355Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急株ライブ】まさかの時間外、大クラッシュなう。中国が米国に対抗措置を警告！？半導体が時間外で大暴落！ちょっと待ってくれ！！クリスマスラリーはどうした！激リバを信じる漢、修羅の米国時間株ライブ！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=R81e7lID_5I",
+       "thumb": "https://i.ytimg.com/vi/R81e7lID_5I/mqdefault.jpg?v=6b2a78e6"
       }
      ]
     },
@@ -6998,7 +7009,7 @@
       {
        "stream_id": "316955353459",
        "start": "2026-12-22T09:44:26.000Z",
-       "end": "2026-12-22T14:22:30.528Z",
+       "end": "2026-12-22T14:32:29.355Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#4 ネタバレあり© SQUARE ENIX",
@@ -7974,7 +7985,7 @@
       {
        "stream_id": "316880264049",
        "start": "2026-12-22T09:15:25.000Z",
-       "end": "2026-12-22T14:22:30.528Z",
+       "end": "2026-12-22T14:32:29.356Z",
        "end_source": "poll",
        "live": true,
        "title": "キングダムハーツ バースバイスリープ ついにアクア編 たのむから報われてくれ！！",
@@ -8809,9 +8820,9 @@
       {
        "stream_id": "oiLoaqL0yA8",
        "start": "2026-12-22T12:00:38.000Z",
-       "end": "2026-12-22T14:22:30.528Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-22T14:27:27.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "幕末志士が大学生の時にハマったゲーム(爆ボン、ガントレット、ブシブレ弐)",
        "game": null,
        "url": "https://www.youtube.com/watch?v=oiLoaqL0yA8",
