@@ -1625,7 +1625,7 @@
       {
        "stream_id": "316961423731",
        "start": "2026-12-23T15:41:59.000Z",
-       "end": "2026-12-23T17:04:01.300Z",
+       "end": "2026-12-23T17:14:01.792Z",
        "end_source": "poll",
        "live": true,
        "title": "今日で昼夜逆転を治せ！！",
@@ -8062,7 +8062,7 @@
       {
        "stream_id": "316885355889",
        "start": "2026-12-23T12:11:28.000Z",
-       "end": "2026-12-23T17:04:01.302Z",
+       "end": "2026-12-23T17:14:01.794Z",
        "end_source": "poll",
        "live": true,
        "title": "4Kモニターでマリメw ゴール奪い絶対します",
@@ -8465,14 +8465,14 @@
       },
       {
        "stream_id": "316884862449",
-       "start": "2026-12-23T10:29:36.000Z",
-       "end": "2026-12-23T17:04:01.302Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-23T10:29:41.000Z",
+       "end": "2026-12-23T17:11:38.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "四太郎の集い(幕末坂本、軍師ミノル、yunocy、あゆたろう)",
        "game": "Fart Together",
-       "url": "https://www.twitch.tv/bakumatsu_shishi",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2966649756",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/3553df78ba986e81ed45_bakumatsu_shishi_316884862449_1798021776//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -8919,9 +8919,9 @@
       {
        "stream_id": "YhPlxFAFkTU",
        "start": "2026-12-23T10:30:26.000Z",
-       "end": "2026-12-23T17:04:01.302Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-23T17:11:54.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "四太郎の集い(幕末坂本、軍師ミノル、yunocy、あゆたろう)",
        "game": null,
        "url": "https://www.youtube.com/watch?v=YhPlxFAFkTU",
