@@ -1625,7 +1625,7 @@
       {
        "stream_id": "316961423731",
        "start": "2026-12-23T15:41:59.000Z",
-       "end": "2026-12-23T18:44:02.972Z",
+       "end": "2026-12-23T18:54:01.536Z",
        "end_source": "poll",
        "live": true,
        "title": "今日で昼夜逆転を治せ！！",
@@ -8061,14 +8061,14 @@
       },
       {
        "stream_id": "316885355889",
-       "start": "2026-12-23T12:11:28.000Z",
-       "end": "2026-12-23T18:44:02.974Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-23T12:11:33.000Z",
+       "end": "2026-12-23T18:53:30.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "4Kモニターでマリメw ゴール奪い絶対します",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2966697054",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/235ad4139b4a752bf137_batora324_316885355889_1798027888//thumb/thumb0-320x180.jpg"
       }
      ]
     }
