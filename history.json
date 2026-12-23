@@ -1614,7 +1614,7 @@
       {
        "stream_id": "316882977905",
        "start": "2026-12-22T23:04:39.000Z",
-       "end": "2026-12-23T01:43:15.147Z",
+       "end": "2026-12-23T01:53:16.190Z",
        "end_source": "poll",
        "live": true,
        "title": "DBD",
@@ -3549,7 +3549,7 @@
       {
        "stream_id": "kick-2026-12-23T00:35:00.000Z",
        "start": "2026-12-23T00:35:00.000Z",
-       "end": "2026-12-23T01:43:15.148Z",
+       "end": "2026-12-23T01:53:16.192Z",
        "end_source": "poll",
        "live": true,
        "title": "あ",
@@ -6317,13 +6317,13 @@
       {
        "stream_id": "3eatVJ2GjRw",
        "start": "2026-12-22T23:43:27.000Z",
-       "end": "2026-12-23T01:43:15.149Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-23T01:44:29.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ついにクリスマスイブ前日。そう。１０万円ポジションの強制決済である。米中関係不安で半導体メモリー鬼下げ。結局マンデーなのか。俺はもう引けない。どうすれば良い日経平均！朝の寄り付き株ライブ！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=3eatVJ2GjRw",
-       "thumb": "https://i.ytimg.com/vi/3eatVJ2GjRw/mqdefault.jpg?v=6b2b210d"
+       "thumb": "https://i.ytimg.com/vi/3eatVJ2GjRw/mqdefault.jpg"
       }
      ]
     },
