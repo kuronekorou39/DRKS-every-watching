@@ -3551,7 +3551,7 @@
        "start": "2026-12-23T00:35:00.000Z",
        "end": "2026-12-23T04:33:15.515Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "あ",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
