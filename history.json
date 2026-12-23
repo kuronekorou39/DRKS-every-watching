@@ -8418,6 +8418,17 @@
        "game": "Dark Souls: Remastered",
        "url": "https://www.twitch.tv/videos/2963963968",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/7d225a0186709979a9ae_bakumatsu_shishi_316884387826_1797771104//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316884862449",
+       "start": "2026-12-23T10:29:36.000Z",
+       "end": "2026-12-23T10:33:33.315Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "四太郎の集い(幕末坂本、軍師ミノル、yunocy、あゆたろう)",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/bakumatsu_shishi",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
       }
      ]
     },
@@ -8860,6 +8871,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=oiLoaqL0yA8",
        "thumb": "https://i.ytimg.com/vi/oiLoaqL0yA8/mqdefault.jpg"
+      },
+      {
+       "stream_id": "YhPlxFAFkTU",
+       "start": "2026-12-23T10:30:26.000Z",
+       "end": "2026-12-23T10:33:33.316Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "四太郎の集い(幕末坂本、軍師ミノル、yunocy、あゆたろう)",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=YhPlxFAFkTU",
+       "thumb": "https://i.ytimg.com/vi/YhPlxFAFkTU/mqdefault.jpg?v=6b2b7536"
       }
      ]
     }
