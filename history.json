@@ -1625,7 +1625,7 @@
       {
        "stream_id": "316961423731",
        "start": "2026-12-23T15:41:59.000Z",
-       "end": "2026-12-23T17:24:02.082Z",
+       "end": "2026-12-23T17:34:04.884Z",
        "end_source": "poll",
        "live": true,
        "title": "今日で昼夜逆転を治せ！！",
@@ -8062,7 +8062,7 @@
       {
        "stream_id": "316885355889",
        "start": "2026-12-23T12:11:28.000Z",
-       "end": "2026-12-23T17:24:02.084Z",
+       "end": "2026-12-23T17:34:04.886Z",
        "end_source": "poll",
        "live": true,
        "title": "4Kモニターでマリメw ゴール奪い絶対します",
@@ -8925,7 +8925,7 @@
        "title": "四太郎の集い(幕末坂本、軍師ミノル、yunocy、あゆたろう)",
        "game": null,
        "url": "https://www.youtube.com/watch?v=YhPlxFAFkTU",
-       "thumb": "https://i.ytimg.com/vi/YhPlxFAFkTU/mqdefault.jpg?v=6b2b7536"
+       "thumb": "https://i.ytimg.com/vi/YhPlxFAFkTU/mqdefault.jpg"
       }
      ]
     }
