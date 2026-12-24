@@ -1624,14 +1624,14 @@
       },
       {
        "stream_id": "316961423731",
-       "start": "2026-12-23T15:41:59.000Z",
-       "end": "2026-12-24T02:54:23.918Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-23T15:42:05.000Z",
+       "end": "2026-12-24T03:00:13.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "今日で昼夜逆転を治せ！→ＤＢＤ",
        "game": "Dead by Daylight",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2966822273",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e76e793f12b38703ebbb_kato_junichi0817_316961423731_1798040519//thumb/thumb0-320x180.jpg"
       }
      ]
     },
