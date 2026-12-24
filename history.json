@@ -2753,6 +2753,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2967493410",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e0b3de784a36265034b7_indegnasen0706_316900248050_1798095689//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316964305267",
+       "start": "2026-12-24T10:05:13.000Z",
+       "end": "2026-12-24T10:05:16.000Z",
+       "end_source": "vod",
+       "live": false,
+       "title": "クソが喉がいてぇクルシミマス",
+       "game": null,
+       "url": "https://www.twitch.tv/videos/2967563083",
+       "thumb": "https://vod-secure.twitch.tv/_404/404_processing_320x180.png"
       }
      ]
     }
@@ -4657,7 +4668,7 @@
       {
        "stream_id": "316964093939",
        "start": "2026-12-24T08:59:36.000Z",
-       "end": "2026-12-24T09:55:20.490Z",
+       "end": "2026-12-24T10:05:20.096Z",
        "end_source": "poll",
        "live": true,
        "title": "メリークリス押忍",
