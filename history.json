@@ -2746,7 +2746,7 @@
       {
        "stream_id": "316900248050",
        "start": "2026-12-24T07:01:29.000Z",
-       "end": "2026-12-24T08:55:05.127Z",
+       "end": "2026-12-24T09:05:04.167Z",
        "end_source": "poll",
        "live": true,
        "title": "クリスマス？くだらねぇ。独身男よ叫べ！吠えろ！最高のクリスマスディナー。",
@@ -4653,6 +4653,17 @@
        "game": "Animal Crossing: New Horizons",
        "url": "https://www.twitch.tv/videos/2965664825",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/475f0b3ff8f1d289fd3c_yuyuta0702_316891635826_1797925082//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316964093939",
+       "start": "2026-12-24T08:59:36.000Z",
+       "end": "2026-12-24T09:05:04.168Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "メリークリス押忍",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
