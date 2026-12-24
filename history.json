@@ -8160,14 +8160,14 @@
       },
       {
        "stream_id": "316965195635",
-       "start": "2026-12-24T13:05:10.000Z",
-       "end": "2026-12-24T18:35:38.398Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-24T13:05:15.000Z",
+       "end": "2026-12-24T18:44:06.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "クリスマスのガキをヤる",
        "game": "Super Mario Maker 2",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2967647369",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/307ca04115d6154a5cb3_batora324_316965195635_1798117510//thumb/thumb0-320x180.jpg"
       }
      ]
     }
