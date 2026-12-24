@@ -2757,7 +2757,7 @@
       {
        "stream_id": "316964305267",
        "start": "2026-12-24T10:05:08.000Z",
-       "end": "2026-12-24T10:15:22.599Z",
+       "end": "2026-12-24T10:25:20.091Z",
        "end_source": "poll",
        "live": true,
        "title": "クソが喉がいてぇクルシミマス",
@@ -4668,7 +4668,7 @@
       {
        "stream_id": "316964093939",
        "start": "2026-12-24T08:59:36.000Z",
-       "end": "2026-12-24T10:15:22.600Z",
+       "end": "2026-12-24T10:25:20.092Z",
        "end_source": "poll",
        "live": true,
        "title": "メリークリス押忍",
@@ -7137,6 +7137,17 @@
        "game": "NieR:Automata",
        "url": "https://www.twitch.tv/videos/2965709987",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d5dad5dea289c761739d_assarisyoko1_316955353459_1797932666//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316964355699",
+       "start": "2026-12-24T10:18:48.000Z",
+       "end": "2026-12-24T10:25:20.093Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "こん",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
