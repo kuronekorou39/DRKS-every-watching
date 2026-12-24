@@ -2742,6 +2742,17 @@
        "game": "Attack on Titan 3",
        "url": "https://www.twitch.tv/videos/2965675530",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b0fa59657ca127a74d10_indegnasen0706_316891722226_1797926871//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316900248050",
+       "start": "2026-12-24T07:01:29.000Z",
+       "end": "2026-12-24T07:05:03.738Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "クリスマス？くだらねぇ。独身男よ叫べ！吠えろ！最高のクリスマスディナー。",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -3582,7 +3593,7 @@
       {
        "stream_id": "kick-2026-12-24T04:04:24.000Z",
        "start": "2026-12-24T04:04:24.000Z",
-       "end": "2026-12-24T06:55:03.869Z",
+       "end": "2026-12-24T07:05:03.738Z",
        "end_source": "poll",
        "live": true,
        "title": "今日と明日と週末配信しない配信者全員彼氏彼女いるor結婚してる",
