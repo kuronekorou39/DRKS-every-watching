@@ -2745,14 +2745,14 @@
       },
       {
        "stream_id": "316900248050",
-       "start": "2026-12-24T07:01:29.000Z",
-       "end": "2026-12-24T09:15:03.624Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-24T07:01:34.000Z",
+       "end": "2026-12-24T09:18:45.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "クリスマス？くだらねぇ。独身男よ叫べ！吠えろ！最高のクリスマスディナー。",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2967493410",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e0b3de784a36265034b7_indegnasen0706_316900248050_1798095689//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -4657,7 +4657,7 @@
       {
        "stream_id": "316964093939",
        "start": "2026-12-24T08:59:36.000Z",
-       "end": "2026-12-24T09:15:03.625Z",
+       "end": "2026-12-24T09:25:20.525Z",
        "end_source": "poll",
        "live": true,
        "title": "メリークリス押忍",
