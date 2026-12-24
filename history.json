@@ -2757,7 +2757,7 @@
       {
        "stream_id": "316964305267",
        "start": "2026-12-24T10:05:08.000Z",
-       "end": "2026-12-24T13:05:22.101Z",
+       "end": "2026-12-24T13:15:22.097Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 今日が４話 マサオ・アッカーマン ネタバレあり ビッツ禁止©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームスクソが喉がいてぇクルシミマス",
@@ -4668,7 +4668,7 @@
       {
        "stream_id": "316964093939",
        "start": "2026-12-24T08:59:36.000Z",
-       "end": "2026-12-24T13:05:22.102Z",
+       "end": "2026-12-24T13:15:22.098Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 ４日目",
@@ -7141,7 +7141,7 @@
       {
        "stream_id": "316964355699",
        "start": "2026-12-24T10:18:48.000Z",
-       "end": "2026-12-24T13:05:22.103Z",
+       "end": "2026-12-24T13:15:22.099Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#5 ネタバレあり© SQUARE ENIX/12/22",
@@ -8135,6 +8135,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2966697054",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/235ad4139b4a752bf137_batora324_316885355889_1798027888//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316965195635",
+       "start": "2026-12-24T13:05:10.000Z",
+       "end": "2026-12-24T13:15:22.099Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "クリスマスのガキをヤる",
+       "game": "Super Mario Maker 2",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
