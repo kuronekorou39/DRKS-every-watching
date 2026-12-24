@@ -3615,7 +3615,7 @@
       {
        "stream_id": "kick-2026-12-24T13:32:31.000Z",
        "start": "2026-12-24T13:32:31.000Z",
-       "end": "2026-12-24T15:25:42.299Z",
+       "end": "2026-12-24T15:35:38.958Z",
        "end_source": "poll",
        "live": true,
        "title": "すいません、24日25日は体調不良で配信できそうにありません。",
@@ -7162,14 +7162,14 @@
       },
       {
        "stream_id": "316964355699",
-       "start": "2026-12-24T10:18:48.000Z",
-       "end": "2026-12-24T15:25:42.300Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-24T10:18:55.000Z",
+       "end": "2026-12-24T15:33:21.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ニーア#5 ネタバレあり© SQUARE ENIX/12/22",
        "game": "NieR:Automata",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2967568173",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/7f2319761111725ef35f_assarisyoko1_316964355699_1798107528//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -8161,7 +8161,7 @@
       {
        "stream_id": "316965195635",
        "start": "2026-12-24T13:05:10.000Z",
-       "end": "2026-12-24T15:25:42.301Z",
+       "end": "2026-12-24T15:35:38.959Z",
        "end_source": "poll",
        "live": true,
        "title": "クリスマスのガキをヤる",
