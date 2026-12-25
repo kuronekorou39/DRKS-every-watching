@@ -1643,6 +1643,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2968241467",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a1c62810e4f679f5cb3c_kato_junichi0817_316892705009_1798176657//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316971700467",
+       "start": "2026-12-25T23:42:35.000Z",
+       "end": "2026-12-25T23:47:05.151Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "今日は忘年会なので休みです放送",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
