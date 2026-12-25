@@ -2767,14 +2767,14 @@
       },
       {
        "stream_id": "316904223346",
-       "start": "2026-12-25T04:40:46.000Z",
-       "end": "2026-12-25T04:56:20.283Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-25T04:40:50.000Z",
+       "end": "2026-12-25T05:05:08.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "2026年初熱",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2968218125",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/c1b7abbf602936f0fd14_indegnasen0706_316904223346_1798173646//thumb/thumb0-320x180.jpg"
       }
      ]
     }
