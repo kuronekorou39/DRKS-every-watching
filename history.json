@@ -1635,14 +1635,14 @@
       },
       {
        "stream_id": "316892705009",
-       "start": "2026-12-25T05:30:57.000Z",
-       "end": "2026-12-25T12:56:48.327Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-25T05:31:03.000Z",
+       "end": "2026-12-25T12:58:12.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "２０２６を１月からまるっと振り返る放送",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2968241467",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a1c62810e4f679f5cb3c_kato_junichi0817_316892705009_1798176657//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -9073,7 +9073,7 @@
       {
        "stream_id": "StixP5GQG9I",
        "start": "2026-12-25T12:02:11.000Z",
-       "end": "2026-12-25T12:56:48.330Z",
+       "end": "2026-12-25T13:06:48.071Z",
        "end_source": "poll",
        "live": true,
        "title": "【推定〇億円】中岡サンタの家宝放出【視聴者プレゼント】",
