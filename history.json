@@ -1636,7 +1636,7 @@
       {
        "stream_id": "316892705009",
        "start": "2026-12-25T05:30:57.000Z",
-       "end": "2026-12-25T11:56:35.396Z",
+       "end": "2026-12-25T12:06:35.229Z",
        "end_source": "poll",
        "live": true,
        "title": "２０２６を１月からまるっと振り返る放送",
@@ -9069,6 +9069,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=YhPlxFAFkTU",
        "thumb": "https://i.ytimg.com/vi/YhPlxFAFkTU/mqdefault.jpg"
+      },
+      {
+       "stream_id": "StixP5GQG9I",
+       "start": "2026-12-25T12:02:11.000Z",
+       "end": "2026-12-25T12:06:35.231Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【推定〇億円】中岡サンタの家宝放出【視聴者プレゼント】",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=StixP5GQG9I",
+       "thumb": "https://i.ytimg.com/vi/StixP5GQG9I/mqdefault.jpg?v=6b2e2ca9"
       }
      ]
     }
