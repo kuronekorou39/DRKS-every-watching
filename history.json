@@ -2789,14 +2789,14 @@
       },
       {
        "stream_id": "316906094962",
-       "start": "2026-12-25T13:16:36.000Z",
-       "end": "2026-12-25T13:16:46.000Z",
-       "end_source": "vod",
-       "live": false,
+       "start": "2026-12-25T13:16:31.000Z",
+       "end": "2026-12-25T13:26:49.842Z",
+       "end_source": "poll",
+       "live": true,
        "title": "緊急風邪Live！ミッション、栄養摂取をしろ！",
-       "game": null,
-       "url": "https://www.twitch.tv/videos/2968427408",
-       "thumb": "https://vod-secure.twitch.tv/_404/404_processing_320x180.png"
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -9084,7 +9084,7 @@
       {
        "stream_id": "StixP5GQG9I",
        "start": "2026-12-25T12:02:11.000Z",
-       "end": "2026-12-25T13:16:48.920Z",
+       "end": "2026-12-25T13:26:49.844Z",
        "end_source": "poll",
        "live": true,
        "title": "【推定〇億円】中岡サンタの家宝放出【視聴者プレゼント】",
