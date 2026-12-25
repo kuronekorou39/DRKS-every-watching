@@ -1632,6 +1632,17 @@
        "game": "Dead by Daylight",
        "url": "https://www.twitch.tv/videos/2966822273",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e76e793f12b38703ebbb_kato_junichi0817_316961423731_1798040519//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316892705009",
+       "start": "2026-12-25T05:30:57.000Z",
+       "end": "2026-12-25T05:36:18.106Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "１００時間寝ていた男",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
