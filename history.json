@@ -1636,7 +1636,7 @@
       {
        "stream_id": "316892705009",
        "start": "2026-12-25T05:30:57.000Z",
-       "end": "2026-12-25T08:56:34.309Z",
+       "end": "2026-12-25T09:06:34.603Z",
        "end_source": "poll",
        "live": true,
        "title": "クリスマスDBD",
@@ -4711,14 +4711,14 @@
       },
       {
        "stream_id": "316904490354",
-       "start": "2026-12-25T06:08:56.000Z",
-       "end": "2026-12-25T08:56:34.311Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-25T06:09:01.000Z",
+       "end": "2026-12-25T09:04:44.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "あつまれどうぶつの森 5日目",
        "game": "Animal Crossing: New Horizons",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2968258079",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/c0ba5826bc48a482e17b_yuyuta0702_316904490354_1798178936//thumb/thumb0-320x180.jpg"
       }
      ]
     }
