@@ -2764,6 +2764,17 @@
        "game": "Attack on Titan 3",
        "url": "https://www.twitch.tv/videos/2967563083",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e3e7ec7fa8f7e55fabbc_indegnasen0706_316964305267_1798106708//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316904223346",
+       "start": "2026-12-25T04:40:46.000Z",
+       "end": "2026-12-25T04:46:18.567Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "2026年初熱",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
