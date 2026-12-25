@@ -2790,7 +2790,7 @@
       {
        "stream_id": "316906094962",
        "start": "2026-12-25T13:16:31.000Z",
-       "end": "2026-12-25T13:26:49.842Z",
+       "end": "2026-12-25T13:36:49.207Z",
        "end_source": "poll",
        "live": true,
        "title": "緊急風邪Live！ミッション、栄養摂取をしろ！",
@@ -9084,9 +9084,9 @@
       {
        "stream_id": "StixP5GQG9I",
        "start": "2026-12-25T12:02:11.000Z",
-       "end": "2026-12-25T13:26:49.844Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-25T13:34:33.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "【推定〇億円】中岡サンタの家宝放出【視聴者プレゼント】",
        "game": null,
        "url": "https://www.youtube.com/watch?v=StixP5GQG9I",
