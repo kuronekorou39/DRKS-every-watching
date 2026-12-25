@@ -2789,14 +2789,14 @@
       },
       {
        "stream_id": "316906094962",
-       "start": "2026-12-25T13:16:31.000Z",
-       "end": "2026-12-25T13:46:47.957Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-25T13:16:36.000Z",
+       "end": "2026-12-25T13:51:19.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "緊急風邪Live！ミッション、栄養摂取をしろ！",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2968427408",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f1edc55381ddef9ca4a9_indegnasen0706_316906094962_1798204591//thumb/thumb0-320x180.jpg"
       }
      ]
     }
