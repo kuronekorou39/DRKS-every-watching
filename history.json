@@ -1658,7 +1658,7 @@
       {
        "stream_id": "316974522739",
        "start": "2026-12-26T13:12:19.000Z",
-       "end": "2026-12-26T13:48:10.326Z",
+       "end": "2026-12-26T13:58:10.224Z",
        "end_source": "poll",
        "live": true,
        "title": "忘年会から帰りし男の年の瀬雑談",
@@ -3703,7 +3703,7 @@
       {
        "stream_id": "kick-2026-12-26T13:18:44.000Z",
        "start": "2026-12-26T13:18:44.000Z",
-       "end": "2026-12-26T13:48:10.328Z",
+       "end": "2026-12-26T13:58:10.226Z",
        "end_source": "poll",
        "live": true,
        "title": "失望",
@@ -8278,6 +8278,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2967647369",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/307ca04115d6154a5cb3_batora324_316965195635_1798117510//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316974790387",
+       "start": "2026-12-26T13:56:26.000Z",
+       "end": "2026-12-26T13:58:10.227Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "正装してガチで盛りにいくマリメ。真剣に向き合う。",
+       "game": "Super Mario Maker 2",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
