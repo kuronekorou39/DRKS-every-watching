@@ -3672,7 +3672,7 @@
        "start": "2026-12-26T04:55:18.000Z",
        "end": "2026-12-26T08:27:50.809Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "失望",
        "game": "Outlier",
        "url": "https://kick.com/mokoutoaruotoko",
