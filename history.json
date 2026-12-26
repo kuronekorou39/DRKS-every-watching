@@ -1646,14 +1646,14 @@
       },
       {
        "stream_id": "316971700467",
-       "start": "2026-12-25T23:42:35.000Z",
-       "end": "2026-12-26T04:17:18.523Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-25T23:42:41.000Z",
+       "end": "2026-12-26T04:24:56.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "今日は忘年会なので休みです放送",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2968855455",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5530538e319962b8af7e_kato_junichi0817_316971700467_1798242155//thumb/thumb0-320x180.jpg"
       }
      ]
     },
