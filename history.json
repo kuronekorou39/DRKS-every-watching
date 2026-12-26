@@ -8652,14 +8652,14 @@
       },
       {
        "stream_id": "316909717618",
-       "start": "2026-12-26T10:00:45.000Z",
-       "end": "2026-12-26T10:58:10.432Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-26T10:00:50.000Z",
+       "end": "2026-12-26T11:03:57.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ピエロの加藤純一忘年会 反省会",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/bakumatsu_shishi",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bakumatsu_shishi-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2969181087",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1133f68332d457958157_bakumatsu_shishi_316909717618_1798279245//thumb/thumb0-320x180.jpg"
       }
      ]
     },
