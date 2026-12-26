@@ -2808,6 +2808,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2968427408",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f1edc55381ddef9ca4a9_indegnasen0706_316906094962_1798204591//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316974244979",
+       "start": "2026-12-26T12:25:18.000Z",
+       "end": "2026-12-26T12:28:10.905Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "緊急風邪Live！忘年会がうらめしい！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
