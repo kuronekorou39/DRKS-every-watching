@@ -1654,6 +1654,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2968855455",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5530538e319962b8af7e_kato_junichi0817_316971700467_1798242155//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316974522739",
+       "start": "2026-12-26T13:12:19.000Z",
+       "end": "2026-12-26T13:18:09.929Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "忘年会から帰りし男の年の瀬雑談",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
