@@ -1658,7 +1658,7 @@
       {
        "stream_id": "316974522739",
        "start": "2026-12-26T13:12:19.000Z",
-       "end": "2026-12-26T13:18:09.929Z",
+       "end": "2026-12-26T13:28:09.940Z",
        "end_source": "poll",
        "live": true,
        "title": "忘年会から帰りし男の年の瀬雑談",
@@ -3697,6 +3697,17 @@
        "live": false,
        "title": "失望",
        "game": "Outlier",
+       "url": "https://kick.com/mokoutoaruotoko",
+       "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
+      },
+      {
+       "stream_id": "kick-2026-12-26T13:18:44.000Z",
+       "start": "2026-12-26T13:18:44.000Z",
+       "end": "2026-12-26T13:28:09.942Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "失望",
+       "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
        "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
       }
