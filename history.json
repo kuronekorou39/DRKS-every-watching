@@ -3716,7 +3716,7 @@
        "start": "2026-12-26T15:29:25.000Z",
        "end": "2026-12-26T17:08:28.265Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "疲れました",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
