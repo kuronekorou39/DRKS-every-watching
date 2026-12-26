@@ -2811,14 +2811,14 @@
       },
       {
        "stream_id": "316974244979",
-       "start": "2026-12-26T12:25:18.000Z",
-       "end": "2026-12-26T12:58:10.362Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-26T12:25:23.000Z",
+       "end": "2026-12-26T12:58:45.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "緊急風邪Live！忘年会がうらめしい！",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2969246246",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/aa00708943c072d646f5_indegnasen0706_316974244979_1798287918//thumb/thumb0-320x180.jpg"
       }
      ]
     }
