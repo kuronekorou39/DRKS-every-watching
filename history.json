@@ -2866,14 +2866,14 @@
       },
       {
        "stream_id": "316903415665",
-       "start": "2026-12-27T12:45:49.000Z",
-       "end": "2026-12-27T14:50:19.222Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-27T12:45:54.000Z",
+       "end": "2026-12-27T14:54:06.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "緊急風邪Live！３日目のぶり返し熱に気を付けろ！",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2970196528",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/76c30efa10394174c6cf_indegnasen0706_316903415665_1798375549//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -3771,7 +3771,7 @@
        "start": "2026-12-27T13:17:34.000Z",
        "end": "2026-12-27T14:50:19.222Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "例の件",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
@@ -4855,7 +4855,7 @@
       {
        "stream_id": "316902012017",
        "start": "2026-12-27T06:33:45.000Z",
-       "end": "2026-12-27T14:50:19.223Z",
+       "end": "2026-12-27T15:00:19.667Z",
        "end_source": "poll",
        "live": true,
        "title": "学マス",
@@ -7361,7 +7361,7 @@
       {
        "stream_id": "316914294642",
        "start": "2026-12-27T10:11:35.000Z",
-       "end": "2026-12-27T14:50:19.223Z",
+       "end": "2026-12-27T15:00:19.668Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#6 ネタバレあり© SQUARE ENIX/12/27",
@@ -8381,7 +8381,7 @@
       {
        "stream_id": "316914863090",
        "start": "2026-12-27T12:24:04.000Z",
-       "end": "2026-12-27T14:50:19.223Z",
+       "end": "2026-12-27T15:00:19.668Z",
        "end_source": "poll",
        "live": true,
        "title": "残機なくなったら即リセットのスーパーマリオブラザーズ2 ※ワープ禁止",
@@ -8807,7 +8807,7 @@
       {
        "stream_id": "316903163249",
        "start": "2026-12-27T12:00:16.000Z",
-       "end": "2026-12-27T14:50:19.223Z",
+       "end": "2026-12-27T15:00:19.668Z",
        "end_source": "poll",
        "live": true,
        "title": "一年を振り返り、やらかした分だけラーメンを配る禊放送",
