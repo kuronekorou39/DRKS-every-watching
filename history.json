@@ -4854,14 +4854,14 @@
       },
       {
        "stream_id": "316902012017",
-       "start": "2026-12-27T06:33:45.000Z",
-       "end": "2026-12-27T15:00:19.667Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-27T06:33:50.000Z",
+       "end": "2026-12-27T15:04:46.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "学マス",
        "game": "Gakuen iDOLM@STER",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2970034219",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/39689920baec07a615e4_yuyuta0702_316902012017_1798353225//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7361,7 +7361,7 @@
       {
        "stream_id": "316914294642",
        "start": "2026-12-27T10:11:35.000Z",
-       "end": "2026-12-27T15:00:19.668Z",
+       "end": "2026-12-27T15:10:18.318Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#6 ネタバレあり© SQUARE ENIX/12/27",
@@ -8381,7 +8381,7 @@
       {
        "stream_id": "316914863090",
        "start": "2026-12-27T12:24:04.000Z",
-       "end": "2026-12-27T15:00:19.668Z",
+       "end": "2026-12-27T15:10:18.318Z",
        "end_source": "poll",
        "live": true,
        "title": "残機なくなったら即リセットのスーパーマリオブラザーズ2 ※ワープ禁止",
@@ -8807,7 +8807,7 @@
       {
        "stream_id": "316903163249",
        "start": "2026-12-27T12:00:16.000Z",
-       "end": "2026-12-27T15:00:19.668Z",
+       "end": "2026-12-27T15:10:18.318Z",
        "end_source": "poll",
        "live": true,
        "title": "一年を振り返り、やらかした分だけラーメンを配る禊放送",
