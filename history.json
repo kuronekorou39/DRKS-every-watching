@@ -1676,6 +1676,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2969644129",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/167d90770c5555a1bdfd_kato_junichi0817_316912036594_1798319884//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316914091122",
+       "start": "2026-12-27T09:07:46.000Z",
+       "end": "2026-12-27T09:09:41.786Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ムラゲシャドバ命にかけて応援する",
+       "game": "Shadowverse: Worlds Beyond",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -4811,7 +4822,7 @@
       {
        "stream_id": "316902012017",
        "start": "2026-12-27T06:33:45.000Z",
-       "end": "2026-12-27T08:59:41.108Z",
+       "end": "2026-12-27T09:09:41.788Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 6日目",
