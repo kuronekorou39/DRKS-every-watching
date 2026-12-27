@@ -1680,7 +1680,7 @@
       {
        "stream_id": "316914091122",
        "start": "2026-12-27T09:07:46.000Z",
-       "end": "2026-12-27T10:09:40.283Z",
+       "end": "2026-12-27T10:19:40.375Z",
        "end_source": "poll",
        "live": true,
        "title": "ムラゲシャドバ命にかけて応援する",
@@ -4822,7 +4822,7 @@
       {
        "stream_id": "316902012017",
        "start": "2026-12-27T06:33:45.000Z",
-       "end": "2026-12-27T10:09:40.284Z",
+       "end": "2026-12-27T10:19:40.376Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 6日目",
@@ -7324,6 +7324,17 @@
        "game": "NieR:Automata",
        "url": "https://www.twitch.tv/videos/2967568173",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/7f2319761111725ef35f_assarisyoko1_316964355699_1798107528//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316914294642",
+       "start": "2026-12-27T10:11:35.000Z",
+       "end": "2026-12-27T10:19:40.377Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ニーア#6 ネタバレあり© SQUARE ENIX/12/27",
+       "game": "NieR:Automata",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
