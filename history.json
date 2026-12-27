@@ -1669,7 +1669,7 @@
       {
        "stream_id": "316912036594",
        "start": "2026-12-26T21:18:04.000Z",
-       "end": "2026-12-27T06:29:05.083Z",
+       "end": "2026-12-27T06:39:05.842Z",
        "end_source": "poll",
        "live": true,
        "title": "プロ野球めっちゃ好きやねん・・・",
@@ -4807,6 +4807,17 @@
        "game": "Animal Crossing: New Horizons",
        "url": "https://www.twitch.tv/videos/2968258079",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/c0ba5826bc48a482e17b_yuyuta0702_316904490354_1798178936//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316902012017",
+       "start": "2026-12-27T06:33:45.000Z",
+       "end": "2026-12-27T06:39:05.844Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍ｗ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
