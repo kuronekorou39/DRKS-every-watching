@@ -7360,14 +7360,14 @@
       },
       {
        "stream_id": "316914294642",
-       "start": "2026-12-27T10:11:35.000Z",
-       "end": "2026-12-27T17:40:18.280Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-27T10:11:42.000Z",
+       "end": "2026-12-27T17:44:03.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ニーア#6 ネタバレあり© SQUARE ENIX/12/27",
        "game": "NieR:Automata",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2970122144",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/80e756324771ebc5fb55_assarisyoko1_316914294642_1798366295//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -8381,7 +8381,7 @@
       {
        "stream_id": "316914863090",
        "start": "2026-12-27T12:24:04.000Z",
-       "end": "2026-12-27T17:40:18.280Z",
+       "end": "2026-12-27T17:50:19.511Z",
        "end_source": "poll",
        "live": true,
        "title": "深夜の",
