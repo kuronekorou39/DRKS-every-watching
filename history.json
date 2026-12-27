@@ -1679,14 +1679,14 @@
       },
       {
        "stream_id": "316914091122",
-       "start": "2026-12-27T09:07:46.000Z",
-       "end": "2026-12-27T11:09:40.887Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-27T09:07:53.000Z",
+       "end": "2026-12-27T11:19:15.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ムラゲシャドバ命にかけて応援する",
        "game": "Shadowverse: Worlds Beyond",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2970096413",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/92d738dbcb7b1d696e34_kato_junichi0817_316914091122_1798362466//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -4822,7 +4822,7 @@
       {
        "stream_id": "316902012017",
        "start": "2026-12-27T06:33:45.000Z",
-       "end": "2026-12-27T11:09:40.889Z",
+       "end": "2026-12-27T11:19:40.664Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 6日目",
@@ -7328,7 +7328,7 @@
       {
        "stream_id": "316914294642",
        "start": "2026-12-27T10:11:35.000Z",
-       "end": "2026-12-27T11:09:40.889Z",
+       "end": "2026-12-27T11:19:40.664Z",
        "end_source": "poll",
        "live": true,
        "title": "ニーア#6 ネタバレあり© SQUARE ENIX/12/27",
