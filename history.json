@@ -2878,7 +2878,7 @@
       {
        "stream_id": "316918210418",
        "start": "2026-12-28T08:02:12.000Z",
-       "end": "2026-12-28T08:51:11.582Z",
+       "end": "2026-12-28T09:01:09.953Z",
        "end_source": "poll",
        "live": true,
        "title": "今日こそ進撃の続きをバッコリしたいと思うてます、放送！",
@@ -4873,6 +4873,17 @@
        "game": "Gakuen iDOLM@STER",
        "url": "https://www.twitch.tv/videos/2970034219",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/39689920baec07a615e4_yuyuta0702_316902012017_1798353225//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316982825715",
+       "start": "2026-12-28T09:00:28.000Z",
+       "end": "2026-12-28T09:01:09.953Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍ｗ",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
