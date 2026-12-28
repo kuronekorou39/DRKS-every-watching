@@ -2874,6 +2874,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2970196528",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/76c30efa10394174c6cf_indegnasen0706_316903415665_1798375549//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316918210418",
+       "start": "2026-12-28T08:02:12.000Z",
+       "end": "2026-12-28T08:11:09.924Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "今日こそ進撃の続きをバッコリしたいと思うてます、放送！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
