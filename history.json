@@ -2878,7 +2878,7 @@
       {
        "stream_id": "316918210418",
        "start": "2026-12-28T08:02:12.000Z",
-       "end": "2026-12-28T13:31:43.941Z",
+       "end": "2026-12-28T13:41:44.352Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ ６日目 マサオアッカーマンがいくぞいくぞ！ ©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス ←今日こそ進撃の続きをバッコリしたいと思うてます、放送！",
@@ -4877,7 +4877,7 @@
       {
        "stream_id": "316982825715",
        "start": "2026-12-28T09:00:28.000Z",
-       "end": "2026-12-28T13:31:43.942Z",
+       "end": "2026-12-28T13:41:44.353Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 7日目",
@@ -6632,6 +6632,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=GqlV99sdF-I",
        "thumb": "https://i.ytimg.com/vi/GqlV99sdF-I/mqdefault.jpg"
+      },
+      {
+       "stream_id": "8Ee9q9xPkSo",
+       "start": "2026-12-28T13:36:51.000Z",
+       "end": "2026-12-28T13:41:44.353Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "【緊急を超えた緊急株ライブ】おい。アメリカがキューバを攻撃の緊急報道。俺はもう休めない。有事の金は暴落。もはや株の動きは予測不能。半導体規制法案も強化へ。年末すら安寧は無い。アメリカ相場見届け放送！",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=8Ee9q9xPkSo",
+       "thumb": "https://i.ytimg.com/vi/8Ee9q9xPkSo/mqdefault.jpg?v=6b3263a1"
       }
      ]
     },
