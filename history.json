@@ -1713,7 +1713,7 @@
       {
        "stream_id": "316987390067",
        "start": "2026-12-29T08:58:37.000Z",
-       "end": "2026-12-29T11:43:10.677Z",
+       "end": "2026-12-29T11:53:10.580Z",
        "end_source": "poll",
        "live": true,
        "title": "みなとビッグウォークをやる",
@@ -2911,7 +2911,7 @@
       {
        "stream_id": "316987343475",
        "start": "2026-12-29T08:43:18.000Z",
-       "end": "2026-12-29T11:43:10.678Z",
+       "end": "2026-12-29T11:53:10.581Z",
        "end_source": "poll",
        "live": true,
        "title": "今日はパカ垂れビッグウォークや！",
@@ -8476,6 +8476,17 @@
        "game": "Super Mario Maker 2",
        "url": "https://www.twitch.tv/videos/2970184547",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f584835187138c24dc51_batora324_316914863090_1798374244//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316923412210",
+       "start": "2026-12-29T11:45:30.000Z",
+       "end": "2026-12-29T11:53:10.582Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "21時から3Dマリオトライアスロン",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
