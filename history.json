@@ -1713,7 +1713,7 @@
       {
        "stream_id": "316987390067",
        "start": "2026-12-29T08:58:37.000Z",
-       "end": "2026-12-29T12:03:10.954Z",
+       "end": "2026-12-29T12:13:10.621Z",
        "end_source": "poll",
        "live": true,
        "title": "みなとビッグウォークをやる",
@@ -2911,7 +2911,7 @@
       {
        "stream_id": "316987343475",
        "start": "2026-12-29T08:43:18.000Z",
-       "end": "2026-12-29T12:03:10.955Z",
+       "end": "2026-12-29T12:13:10.622Z",
        "end_source": "poll",
        "live": true,
        "title": "今日はパカ垂れビッグウォークや！",
@@ -8480,11 +8480,11 @@
       {
        "stream_id": "316923412210",
        "start": "2026-12-29T11:45:30.000Z",
-       "end": "2026-12-29T12:03:10.957Z",
+       "end": "2026-12-29T12:13:10.624Z",
        "end_source": "poll",
        "live": true,
-       "title": "21時から3Dマリオトライアスロン",
-       "game": "Just Chatting",
+       "title": "3Dマリオトライアスロン 6作品全部クリアするまで寝ない ~24時間以内に絶対クリアするぞ年末SP~",
+       "game": "Super Mario 64",
        "url": "https://www.twitch.tv/batora324",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
@@ -9381,7 +9381,7 @@
       {
        "stream_id": "lMISdfMid7E",
        "start": "2026-12-29T12:01:52.000Z",
-       "end": "2026-12-29T12:03:10.957Z",
+       "end": "2026-12-29T12:13:10.624Z",
        "end_source": "poll",
        "live": true,
        "title": "幕末志士の青春格ゲー決着SP(ギルティギア、ストⅡ、トバル2)",
