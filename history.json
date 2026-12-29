@@ -1713,7 +1713,7 @@
       {
        "stream_id": "316987390067",
        "start": "2026-12-29T08:58:37.000Z",
-       "end": "2026-12-29T15:43:10.807Z",
+       "end": "2026-12-29T15:53:10.489Z",
        "end_source": "poll",
        "live": true,
        "title": "みなとビッグウォークをやる",
@@ -2911,7 +2911,7 @@
       {
        "stream_id": "316987343475",
        "start": "2026-12-29T08:43:18.000Z",
-       "end": "2026-12-29T15:43:10.807Z",
+       "end": "2026-12-29T15:53:10.491Z",
        "end_source": "poll",
        "live": true,
        "title": "今日はパカ垂れビッグウォークや！",
@@ -3826,7 +3826,7 @@
        "start": "2026-12-29T12:52:32.000Z",
        "end": "2026-12-29T15:43:10.808Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "逆鱗",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
@@ -6719,7 +6719,7 @@
        "title": "【緊急株ライブ】さぁ！今年最後の株配信！しかし１月２日にAI半導体輸出規制法案の著名期限。更にOpen AIの売り上げ目標未達の噂も。来い黄金よ。激動の2026年を戦い抜いた漢のアメリカ見届けライブ！",
        "game": null,
        "url": "https://www.youtube.com/watch?v=SLZdpkubPGg",
-       "thumb": "https://i.ytimg.com/vi/SLZdpkubPGg/mqdefault.jpg?v=6b33b900"
+       "thumb": "https://i.ytimg.com/vi/SLZdpkubPGg/mqdefault.jpg"
       }
      ]
     },
@@ -8502,7 +8502,7 @@
       {
        "stream_id": "316923412210",
        "start": "2026-12-29T11:45:30.000Z",
-       "end": "2026-12-29T15:43:10.809Z",
+       "end": "2026-12-29T15:53:10.492Z",
        "end_source": "poll",
        "live": true,
        "title": "3Dマリオトライアスロン 6作品全部クリアするまで寝ない ~24時間以内に絶対クリアするぞ年末SP~",
