@@ -1712,14 +1712,14 @@
       },
       {
        "stream_id": "316987390067",
-       "start": "2026-12-29T08:58:37.000Z",
-       "end": "2026-12-29T15:53:10.489Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-29T08:58:44.000Z",
+       "end": "2026-12-29T16:00:33.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "みなとビッグウォークをやる",
        "game": "Big Walk",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2972005396",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eacf51ba6b50698b501c_kato_junichi0817_316987390067_1798534717//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2910,14 +2910,14 @@
       },
       {
        "stream_id": "316987343475",
-       "start": "2026-12-29T08:43:18.000Z",
-       "end": "2026-12-29T15:53:10.491Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-29T08:43:23.000Z",
+       "end": "2026-12-29T16:00:27.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "今日はパカ垂れビッグウォークや！",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2971999802",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b53aa6e48524282c3adb_indegnasen0706_316987343475_1798533798//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -8502,7 +8502,7 @@
       {
        "stream_id": "316923412210",
        "start": "2026-12-29T11:45:30.000Z",
-       "end": "2026-12-29T15:53:10.492Z",
+       "end": "2026-12-29T16:03:51.629Z",
        "end_source": "poll",
        "live": true,
        "title": "3Dマリオトライアスロン 6作品全部クリアするまで寝ない ~24時間以内に絶対クリアするぞ年末SP~",
