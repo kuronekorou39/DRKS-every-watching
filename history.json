@@ -1709,6 +1709,17 @@
        "game": "Dead by Daylight",
        "url": "https://www.twitch.tv/videos/2971608696",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d744f8c4929387ed64dc_kato_junichi0817_316909468785_1798497702//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316987390067",
+       "start": "2026-12-29T08:58:37.000Z",
+       "end": "2026-12-29T09:02:55.443Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "みなとビッグウォークをやる",
+       "game": "Big Walk",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2900,7 +2911,7 @@
       {
        "stream_id": "316987343475",
        "start": "2026-12-29T08:43:18.000Z",
-       "end": "2026-12-29T08:52:55.552Z",
+       "end": "2026-12-29T09:02:55.444Z",
        "end_source": "poll",
        "live": true,
        "title": "今日はパカ垂れビッグウォークや！",
