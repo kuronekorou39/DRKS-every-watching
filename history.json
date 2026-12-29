@@ -2896,6 +2896,17 @@
        "game": "Attack on Titan 3",
        "url": "https://www.twitch.tv/videos/2971022182",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d1dcdf25c428122ef6fe_indegnasen0706_316918210418_1798444932//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316987343475",
+       "start": "2026-12-29T08:43:18.000Z",
+       "end": "2026-12-29T08:52:55.552Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "今日はパカ垂れビッグウォークや！",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
