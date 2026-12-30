@@ -7536,14 +7536,14 @@
       },
       {
        "stream_id": "316992370419",
-       "start": "2026-12-30T11:28:02.000Z",
-       "end": "2026-12-30T16:45:07.995Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-30T11:28:08.000Z",
+       "end": "2026-12-30T16:50:29.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "もう2027か→坂ちゃんがつくった赤鬼やる",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2973027231",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1044910fbbc79f89fd72_assarisyoko1_316992370419_1798630082//thumb/thumb0-320x180.jpg"
       }
      ]
     }
