@@ -1724,7 +1724,7 @@
       {
        "stream_id": "316990817907",
        "start": "2026-12-30T03:38:32.000Z",
-       "end": "2026-12-30T09:34:48.140Z",
+       "end": "2026-12-30T09:44:47.956Z",
        "end_source": "poll",
        "live": true,
        "title": "２０時から加藤純一流行語大賞DBD",
@@ -1770,9 +1770,9 @@
       {
        "stream_id": "u-nT65AKGcc",
        "start": "2026-12-30T09:00:10.000Z",
-       "end": "2026-12-30T09:34:48.141Z",
-       "end_source": "poll",
-       "live": true,
+       "end": "2026-12-30T09:36:32.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "MURASH全部門合同忘年会【DRKS.MRG.MRF.CUT純】",
        "game": null,
        "url": "https://www.youtube.com/watch?v=u-nT65AKGcc",
@@ -4976,7 +4976,7 @@
       {
        "stream_id": "316991832435",
        "start": "2026-12-30T09:01:29.000Z",
-       "end": "2026-12-30T09:34:48.143Z",
+       "end": "2026-12-30T09:44:47.958Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍",
@@ -8546,7 +8546,7 @@
       {
        "stream_id": "316923412210",
        "start": "2026-12-29T11:45:30.000Z",
-       "end": "2026-12-30T09:34:48.144Z",
+       "end": "2026-12-30T09:44:47.960Z",
        "end_source": "poll",
        "live": true,
        "title": "3Dマリオトライアスロン 6作品全部クリアするまで寝ない ~24時間以内に絶対クリアするぞ年末SP~",
