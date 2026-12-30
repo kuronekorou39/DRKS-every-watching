@@ -1724,7 +1724,7 @@
       {
        "stream_id": "316990817907",
        "start": "2026-12-30T03:38:32.000Z",
-       "end": "2026-12-30T09:54:48.964Z",
+       "end": "2026-12-30T10:04:48.024Z",
        "end_source": "poll",
        "live": true,
        "title": "２０時から加藤純一流行語大賞DBD",
@@ -4976,7 +4976,7 @@
       {
        "stream_id": "316991832435",
        "start": "2026-12-30T09:01:29.000Z",
-       "end": "2026-12-30T09:54:48.967Z",
+       "end": "2026-12-30T10:04:48.026Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍",
@@ -8545,14 +8545,14 @@
       },
       {
        "stream_id": "316923412210",
-       "start": "2026-12-29T11:45:30.000Z",
-       "end": "2026-12-30T09:54:48.968Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-29T11:45:35.000Z",
+       "end": "2026-12-30T10:02:46.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "3Dマリオトライアスロン 6作品全部クリアするまで寝ない ~24時間以内に絶対クリアするぞ年末SP~",
        "game": "Super Mario Odyssey",
-       "url": "https://www.twitch.tv/batora324",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2972073125",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/deb812d078bad2574e3f_batora324_316923412210_1798544730//thumb/thumb0-320x180.jpg"
       }
      ]
     }
