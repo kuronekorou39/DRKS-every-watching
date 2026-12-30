@@ -1724,7 +1724,7 @@
       {
        "stream_id": "316990817907",
        "start": "2026-12-30T03:38:32.000Z",
-       "end": "2026-12-30T08:54:48.091Z",
+       "end": "2026-12-30T09:04:47.918Z",
        "end_source": "poll",
        "live": true,
        "title": "２０時から加藤純一流行語大賞DBD",
@@ -1766,6 +1766,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=Yks0L0A1mkI",
        "thumb": "https://i.ytimg.com/vi/Yks0L0A1mkI/mqdefault.jpg"
+      },
+      {
+       "stream_id": "u-nT65AKGcc",
+       "start": "2026-12-30T09:00:10.000Z",
+       "end": "2026-12-30T09:04:47.919Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "MURASH全部門合同忘年会【DRKS.MRG.MRF.CUT純】",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=u-nT65AKGcc",
+       "thumb": "https://i.ytimg.com/vi/u-nT65AKGcc/mqdefault.jpg"
       }
      ]
     }
@@ -4961,6 +4972,17 @@
        "game": "Animal Crossing: New Horizons",
        "url": "https://www.twitch.tv/videos/2971910481",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e8b13a1abadb9d52f56f_yuyuta0702_316910516081_1798521182//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316991832435",
+       "start": "2026-12-30T09:01:29.000Z",
+       "end": "2026-12-30T09:04:47.920Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
@@ -8524,7 +8546,7 @@
       {
        "stream_id": "316923412210",
        "start": "2026-12-29T11:45:30.000Z",
-       "end": "2026-12-30T08:54:48.095Z",
+       "end": "2026-12-30T09:04:47.921Z",
        "end_source": "poll",
        "live": true,
        "title": "3Dマリオトライアスロン 6作品全部クリアするまで寝ない ~24時間以内に絶対クリアするぞ年末SP~",
