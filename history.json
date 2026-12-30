@@ -1720,6 +1720,17 @@
        "game": "Big Walk",
        "url": "https://www.twitch.tv/videos/2972005396",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/eacf51ba6b50698b501c_kato_junichi0817_316987390067_1798534717//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316990817907",
+       "start": "2026-12-30T03:38:32.000Z",
+       "end": "2026-12-30T03:44:33.168Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "２０時から加藤純一流行語大賞",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -3828,6 +3839,17 @@
        "end_source": "poll",
        "live": false,
        "title": "逆鱗",
+       "game": "Just Chatting",
+       "url": "https://kick.com/mokoutoaruotoko",
+       "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
+      },
+      {
+       "stream_id": "kick-2026-12-30T03:42:30.000Z",
+       "start": "2026-12-30T03:42:30.000Z",
+       "end": "2026-12-30T03:44:33.169Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "闘志",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
        "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
@@ -8502,7 +8524,7 @@
       {
        "stream_id": "316923412210",
        "start": "2026-12-29T11:45:30.000Z",
-       "end": "2026-12-30T03:34:32.537Z",
+       "end": "2026-12-30T03:44:33.170Z",
        "end_source": "poll",
        "live": true,
        "title": "3Dマリオトライアスロン 6作品全部クリアするまで寝ない ~24時間以内に絶対クリアするぞ年末SP~",
