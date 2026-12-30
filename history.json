@@ -1723,14 +1723,14 @@
       },
       {
        "stream_id": "316990817907",
-       "start": "2026-12-30T03:38:32.000Z",
-       "end": "2026-12-30T12:24:47.702Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-30T03:38:39.000Z",
+       "end": "2026-12-30T12:25:10.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "第三回加藤純一流行語大賞【2026】",
        "game": "Special Events",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2972812190",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/cea9cfc7d31f81b72487_kato_junichi0817_316990817907_1798601912//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -4976,7 +4976,7 @@
       {
        "stream_id": "316991832435",
        "start": "2026-12-30T09:01:29.000Z",
-       "end": "2026-12-30T12:24:47.704Z",
+       "end": "2026-12-30T12:34:48.385Z",
        "end_source": "poll",
        "live": true,
        "title": "あつまれどうぶつの森 ９日目",
@@ -7526,7 +7526,7 @@
       {
        "stream_id": "316992370419",
        "start": "2026-12-30T11:28:02.000Z",
-       "end": "2026-12-30T12:24:47.705Z",
+       "end": "2026-12-30T12:34:48.386Z",
        "end_source": "poll",
        "live": true,
        "title": "もう2027か",
