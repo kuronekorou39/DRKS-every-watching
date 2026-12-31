@@ -1734,14 +1734,14 @@
       },
       {
        "stream_id": "316918515697",
-       "start": "2026-12-31T00:17:59.000Z",
-       "end": "2026-12-31T03:25:39.081Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-31T00:18:06.000Z",
+       "end": "2026-12-31T03:35:12.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "DBD",
        "game": "Dead by Daylight",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2973607446",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e097368eaf6f11e54389_kato_junichi0817_316918515697_1798676279//thumb/thumb0-320x180.jpg"
       }
      ]
     },
