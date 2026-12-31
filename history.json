@@ -1742,6 +1742,17 @@
        "game": "Dead by Daylight",
        "url": "https://www.twitch.tv/videos/2973607446",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e097368eaf6f11e54389_kato_junichi0817_316918515697_1798676279//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316932450930",
+       "start": "2026-12-31T12:04:32.000Z",
+       "end": "2026-12-31T12:06:10.192Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "2027年にやることを話しながら年を越す",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -2955,7 +2966,7 @@
       {
        "stream_id": "316996853747",
        "start": "2026-12-31T11:15:10.000Z",
-       "end": "2026-12-31T11:55:53.002Z",
+       "end": "2026-12-31T12:06:10.193Z",
        "end_source": "poll",
        "live": true,
        "title": "緊急年越し風邪Live！【年越し蕎麦】〜何で俺だけ体調不良なのか、神よ 編〜",
@@ -5020,7 +5031,7 @@
       {
        "stream_id": "316931776498",
        "start": "2026-12-31T09:00:27.000Z",
-       "end": "2026-12-31T11:55:53.003Z",
+       "end": "2026-12-31T12:06:10.194Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍晦日",
@@ -7581,7 +7592,7 @@
       {
        "stream_id": "316932072690",
        "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T11:55:53.004Z",
+       "end": "2026-12-31T12:06:10.194Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリア",
