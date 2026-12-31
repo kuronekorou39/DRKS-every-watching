@@ -2951,6 +2951,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2971999802",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b53aa6e48524282c3adb_indegnasen0706_316987343475_1798533798//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316996853747",
+       "start": "2026-12-31T11:15:10.000Z",
+       "end": "2026-12-31T11:15:57.103Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "緊急年越し風邪Live！【年越し蕎麦】〜何で俺だけ体調不良なのか、神よ 編〜",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
@@ -5009,7 +5020,7 @@
       {
        "stream_id": "316931776498",
        "start": "2026-12-31T09:00:27.000Z",
-       "end": "2026-12-31T11:05:54.761Z",
+       "end": "2026-12-31T11:15:57.103Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍晦日",
@@ -7570,7 +7581,7 @@
       {
        "stream_id": "316932072690",
        "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T11:05:54.762Z",
+       "end": "2026-12-31T11:15:57.104Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリア",
@@ -8612,7 +8623,7 @@
       {
        "stream_id": "316920163313",
        "start": "2026-12-31T09:17:33.000Z",
-       "end": "2026-12-31T11:05:54.762Z",
+       "end": "2026-12-31T11:15:57.105Z",
        "end_source": "poll",
        "live": true,
        "title": "今年もありがとうございました！19時から今年を動画で振り返る",
