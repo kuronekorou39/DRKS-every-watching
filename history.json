@@ -1753,6 +1753,17 @@
        "game": "Tomodachi Life: Living the Dream",
        "url": "https://www.twitch.tv/videos/2974005192",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a3b74fba1a6dc9a0ee9f_kato_junichi0817_316932450930_1798718672//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316999109107",
+       "start": "2026-12-31T22:53:26.000Z",
+       "end": "2026-12-31T22:56:26.432Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "１０時に福袋買いに行く",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
@@ -7603,7 +7614,7 @@
       {
        "stream_id": "316932072690",
        "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T22:46:26.448Z",
+       "end": "2026-12-31T22:56:26.435Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリア",
