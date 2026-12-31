@@ -2977,11 +2977,11 @@
       {
        "stream_id": "316997629939",
        "start": "2026-12-31T14:02:11.000Z",
-       "end": "2026-12-31T15:26:10.426Z",
+       "end": "2026-12-31T15:36:10.560Z",
        "end_source": "poll",
        "live": true,
-       "title": "今年は本当に本当にありがとう！年越しして来年のこととか話します！",
-       "game": "Just Chatting",
+       "title": "新年おみくじパブ←今年は本当に本当にありがとう！年越しして来年のこととか話します！",
+       "game": "PUBG: BATTLEGROUNDS",
        "url": "https://www.twitch.tv/indegnasen0706",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
@@ -5041,14 +5041,14 @@
       },
       {
        "stream_id": "316931776498",
-       "start": "2026-12-31T09:00:27.000Z",
-       "end": "2026-12-31T15:26:10.427Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-31T09:00:32.000Z",
+       "end": "2026-12-31T15:26:09.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "押忍晦日",
        "game": "Animal Crossing: New Horizons",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2973929840",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1d4beb065b3b249559a4_yuyuta0702_316931776498_1798707627//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7603,7 +7603,7 @@
       {
        "stream_id": "316932072690",
        "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T15:26:10.428Z",
+       "end": "2026-12-31T15:36:10.561Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリア",
@@ -9557,7 +9557,7 @@
       {
        "stream_id": "PX4YvQbP3EI",
        "start": "2026-12-31T13:30:14.000Z",
-       "end": "2026-12-31T15:26:10.428Z",
+       "end": "2026-12-31T15:36:10.562Z",
        "end_source": "poll",
        "live": true,
        "title": "幕末志士のスマブラ超決戦 in 2026年越しカウントダウン",
