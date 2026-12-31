@@ -2976,14 +2976,14 @@
       },
       {
        "stream_id": "316997629939",
-       "start": "2026-12-31T14:02:11.000Z",
-       "end": "2026-12-31T16:26:10.862Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-31T14:02:16.000Z",
+       "end": "2026-12-31T16:28:39.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "新年おみくじパブ←今年は本当に本当にありがとう！年越しして来年のこととか話します！",
        "game": "PUBG: BATTLEGROUNDS",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974068945",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1fb0090a035e738d0f8b_indegnasen0706_316997629939_1798725731//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7603,7 +7603,7 @@
       {
        "stream_id": "316932072690",
        "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T16:26:10.863Z",
+       "end": "2026-12-31T16:36:10.432Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリア",
