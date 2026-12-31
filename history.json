@@ -5009,7 +5009,7 @@
       {
        "stream_id": "316931776498",
        "start": "2026-12-31T09:00:27.000Z",
-       "end": "2026-12-31T09:15:54.328Z",
+       "end": "2026-12-31T09:25:53.157Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍晦日",
@@ -8597,6 +8597,17 @@
        "game": "Super Mario Odyssey",
        "url": "https://www.twitch.tv/videos/2972073125",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/deb812d078bad2574e3f_batora324_316923412210_1798544730//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316920163313",
+       "start": "2026-12-31T09:17:33.000Z",
+       "end": "2026-12-31T09:25:53.158Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "今年もありがとうございました！19時から今年を動画で振り返る",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/batora324",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg"
       }
      ]
     }
