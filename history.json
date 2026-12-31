@@ -5005,6 +5005,17 @@
        "game": "Animal Crossing: New Horizons",
        "url": "https://www.twitch.tv/videos/2972968629",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/b25e1efbbdcf2b3dd393_yuyuta0702_316991832435_1798621289//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316931776498",
+       "start": "2026-12-31T09:00:27.000Z",
+       "end": "2026-12-31T09:05:53.328Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "押忍晦日",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
