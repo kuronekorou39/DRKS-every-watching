@@ -1745,14 +1745,14 @@
       },
       {
        "stream_id": "316932450930",
-       "start": "2026-12-31T12:04:32.000Z",
-       "end": "2026-12-31T15:06:09.965Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-31T12:04:39.000Z",
+       "end": "2026-12-31T15:06:28.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "トモコレしながら年を越す",
        "game": "Tomodachi Life: Living the Dream",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974005192",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/a3b74fba1a6dc9a0ee9f_kato_junichi0817_316932450930_1798718672//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -2977,7 +2977,7 @@
       {
        "stream_id": "316997629939",
        "start": "2026-12-31T14:02:11.000Z",
-       "end": "2026-12-31T15:06:09.966Z",
+       "end": "2026-12-31T15:16:14.429Z",
        "end_source": "poll",
        "live": true,
        "title": "今年は本当に本当にありがとう！年越しして来年のこととか話します！",
@@ -5042,7 +5042,7 @@
       {
        "stream_id": "316931776498",
        "start": "2026-12-31T09:00:27.000Z",
-       "end": "2026-12-31T15:06:09.967Z",
+       "end": "2026-12-31T15:16:14.430Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍晦日",
@@ -7603,7 +7603,7 @@
       {
        "stream_id": "316932072690",
        "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T15:06:09.967Z",
+       "end": "2026-12-31T15:16:14.431Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリア",
@@ -9557,7 +9557,7 @@
       {
        "stream_id": "PX4YvQbP3EI",
        "start": "2026-12-31T13:30:14.000Z",
-       "end": "2026-12-31T15:06:09.968Z",
+       "end": "2026-12-31T15:16:14.431Z",
        "end_source": "poll",
        "live": true,
        "title": "幕末志士のスマブラ超決戦 in 2026年越しカウントダウン",
