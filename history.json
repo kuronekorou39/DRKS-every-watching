@@ -1731,6 +1731,17 @@
        "game": "Special Events",
        "url": "https://www.twitch.tv/videos/2972812190",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/cea9cfc7d31f81b72487_kato_junichi0817_316990817907_1798601912//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316918515697",
+       "start": "2026-12-31T00:17:59.000Z",
+       "end": "2026-12-31T00:25:23.474Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "大晦日",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
