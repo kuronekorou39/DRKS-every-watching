@@ -1746,7 +1746,7 @@
       {
        "stream_id": "316932450930",
        "start": "2026-12-31T12:04:32.000Z",
-       "end": "2026-12-31T13:26:10.259Z",
+       "end": "2026-12-31T13:36:10.793Z",
        "end_source": "poll",
        "live": true,
        "title": "2027年にやることを話しながら年を越す",
@@ -2965,14 +2965,14 @@
       },
       {
        "stream_id": "316996853747",
-       "start": "2026-12-31T11:15:10.000Z",
-       "end": "2026-12-31T13:26:10.260Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-31T11:15:15.000Z",
+       "end": "2026-12-31T13:33:13.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "緊急年越し風邪Live！【年越し蕎麦】〜何で俺だけ体調不良なのか、神よ 編〜",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2973982755",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/355d613dc15f31ea5ee0_indegnasen0706_316996853747_1798715710//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -5031,7 +5031,7 @@
       {
        "stream_id": "316931776498",
        "start": "2026-12-31T09:00:27.000Z",
-       "end": "2026-12-31T13:26:10.261Z",
+       "end": "2026-12-31T13:36:10.795Z",
        "end_source": "poll",
        "live": true,
        "title": "押忍晦日",
@@ -7592,7 +7592,7 @@
       {
        "stream_id": "316932072690",
        "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T13:26:10.261Z",
+       "end": "2026-12-31T13:36:10.796Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリア",
@@ -9542,6 +9542,17 @@
        "game": null,
        "url": "https://www.youtube.com/watch?v=lMISdfMid7E",
        "thumb": "https://i.ytimg.com/vi/lMISdfMid7E/mqdefault.jpg"
+      },
+      {
+       "stream_id": "PX4YvQbP3EI",
+       "start": "2026-12-31T13:30:14.000Z",
+       "end": "2026-12-31T13:36:10.797Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "幕末志士のスマブラ超決戦 in 2026年越しカウントダウン",
+       "game": null,
+       "url": "https://www.youtube.com/watch?v=PX4YvQbP3EI",
+       "thumb": "https://i.ytimg.com/vi/PX4YvQbP3EI/mqdefault.jpg?v=6b3613ab"
       }
      ]
     }
