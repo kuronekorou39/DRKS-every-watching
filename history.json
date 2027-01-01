@@ -3958,7 +3958,7 @@
        "start": "2027-01-01T03:20:14.000Z",
        "end": "2027-01-01T05:20:25.175Z",
        "end_source": "poll",
-       "live": true,
+       "live": false,
        "title": "新年放送",
        "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
