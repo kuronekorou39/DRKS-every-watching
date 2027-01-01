@@ -3017,6 +3017,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2974625554",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f2201340bd22cda0c8c3_indegnasen0706_316935139826_1798774116//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "317000176371",
+       "start": "2027-01-01T05:39:01.000Z",
+       "end": "2027-01-01T05:40:25.944Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "何度も言う「あけましておめでとう」と",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/indegnasen0706",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
       }
      ]
     }
