@@ -5151,14 +5151,14 @@
       },
       {
        "stream_id": "317001429107",
-       "start": "2027-01-01T11:58:48.000Z",
-       "end": "2027-01-01T19:31:09.054Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-01T11:58:53.000Z",
+       "end": "2027-01-01T19:39:07.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "深夜の熱盛",
        "game": "Animal Crossing: New Horizons",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974849791",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/67846702c5cdb6e678be_yuyuta0702_317001429107_1798804728//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7724,7 +7724,7 @@
       {
        "stream_id": "316936515442",
        "start": "2027-01-01T10:51:21.000Z",
-       "end": "2027-01-01T19:31:09.055Z",
+       "end": "2027-01-01T19:41:06.250Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリアー2",
