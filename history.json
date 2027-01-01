@@ -3021,7 +3021,7 @@
       {
        "stream_id": "317000176371",
        "start": "2027-01-01T05:39:01.000Z",
-       "end": "2027-01-01T08:50:39.019Z",
+       "end": "2027-01-01T09:00:43.552Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 最終日 ネタバレあり©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス←何度も言う「あけましておめでとう」と",
@@ -5104,6 +5104,17 @@
        "game": "Animal Crossing: New Horizons",
        "url": "https://www.twitch.tv/videos/2973929840",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/1d4beb065b3b249559a4_yuyuta0702_316931776498_1798707627//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316924443121",
+       "start": "2027-01-01T09:00:15.000Z",
+       "end": "2027-01-01T09:00:43.553Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "賀正",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
