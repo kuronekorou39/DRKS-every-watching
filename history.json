@@ -1756,14 +1756,14 @@
       },
       {
        "stream_id": "316999109107",
-       "start": "2026-12-31T22:53:26.000Z",
-       "end": "2026-12-31T23:37:03.150Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-31T22:53:33.000Z",
+       "end": "2026-12-31T23:44:37.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "１０時に福袋買いに行く",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974436274",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/0aa20fe693f04fb45c8c_kato_junichi0817_316999109107_1798757606//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -7613,14 +7613,14 @@
       },
       {
        "stream_id": "316932072690",
-       "start": "2026-12-31T10:31:10.000Z",
-       "end": "2026-12-31T23:37:03.152Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2026-12-31T10:31:17.000Z",
+       "end": "2027-01-01T01:52:19.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ジャンプキング3面クリア",
        "game": "Jump King",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2973964433",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/98532892fd704fec0364_assarisyoko1_316932072690_1798713070//thumb/thumb0-320x180.jpg"
       }
      ]
     }
