@@ -7723,14 +7723,14 @@
       },
       {
        "stream_id": "316936515442",
-       "start": "2027-01-01T10:51:21.000Z",
-       "end": "2027-01-01T20:51:06.410Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-01T10:51:27.000Z",
+       "end": "2027-01-01T20:52:12.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ジャンプキング3面クリアー2",
        "game": "Jump King",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974822426",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/40451408d6b008a81a22_assarisyoko1_316936515442_1798800681//thumb/thumb0-320x180.jpg"
       }
      ]
     }
