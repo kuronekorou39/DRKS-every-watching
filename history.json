@@ -3031,14 +3031,14 @@
       },
       {
        "stream_id": "317000176371",
-       "start": "2027-01-01T05:39:01.000Z",
-       "end": "2027-01-01T16:10:53.974Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-01T05:39:06.000Z",
+       "end": "2027-01-01T16:11:19.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "まさか下宿生が美女ですって？２←雑煮食ったらギャルゲ",
        "game": "Five Hearts Under One Roof 2",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974699846",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/41a73f43cca72dcb76cc_indegnasen0706_317000176371_1798781941//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -3989,7 +3989,7 @@
       {
        "stream_id": "kick-2027-01-01T12:24:27.000Z",
        "start": "2027-01-01T12:24:27.000Z",
-       "end": "2027-01-01T16:10:53.975Z",
+       "end": "2027-01-01T16:20:54.832Z",
        "end_source": "poll",
        "live": true,
        "title": "漢の放送",
@@ -5152,11 +5152,11 @@
       {
        "stream_id": "317001429107",
        "start": "2027-01-01T11:58:48.000Z",
-       "end": "2027-01-01T16:10:53.975Z",
+       "end": "2027-01-01T16:20:54.832Z",
        "end_source": "poll",
        "live": true,
-       "title": "賀正",
-       "game": "Pogostuck: Rage With Your Friends",
+       "title": "深夜の熱盛",
+       "game": "Animal Crossing: New Horizons",
        "url": "https://www.twitch.tv/yuyuta0702",
        "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
@@ -7724,7 +7724,7 @@
       {
        "stream_id": "316936515442",
        "start": "2027-01-01T10:51:21.000Z",
-       "end": "2027-01-01T16:10:53.976Z",
+       "end": "2027-01-01T16:20:54.833Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリアー2",
