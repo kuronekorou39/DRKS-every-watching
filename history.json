@@ -1767,14 +1767,14 @@
       },
       {
        "stream_id": "316936326642",
-       "start": "2027-01-01T09:54:28.000Z",
-       "end": "2027-01-01T11:50:39.204Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-01T09:54:35.000Z",
+       "end": "2027-01-01T11:58:33.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "加藤純一魂の福袋開封!!!2027",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974801520",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/23ce24445f1a2beaed4a_kato_junichi0817_316936326642_1798797268//thumb/thumb0-320x180.jpg"
       }
      ]
     },
@@ -3032,7 +3032,7 @@
       {
        "stream_id": "317000176371",
        "start": "2027-01-01T05:39:01.000Z",
-       "end": "2027-01-01T11:50:39.205Z",
+       "end": "2027-01-01T12:00:40.116Z",
        "end_source": "poll",
        "live": true,
        "title": "まさか下宿生が美女ですって？２←雑煮食ったらギャルゲ",
@@ -5137,6 +5137,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2974818640",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/fc8aef8ee6a7a74c8328_yuyuta0702_316924754161_1798800054//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "317001429107",
+       "start": "2027-01-01T11:58:48.000Z",
+       "end": "2027-01-01T12:00:40.117Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "賀正",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/yuyuta0702",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
       }
      ]
     }
@@ -7702,7 +7713,7 @@
       {
        "stream_id": "316936515442",
        "start": "2027-01-01T10:51:21.000Z",
-       "end": "2027-01-01T11:50:39.206Z",
+       "end": "2027-01-01T12:00:40.117Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリアー2",
