@@ -3021,7 +3021,7 @@
       {
        "stream_id": "317000176371",
        "start": "2027-01-01T05:39:01.000Z",
-       "end": "2027-01-01T09:40:40.036Z",
+       "end": "2027-01-01T09:50:39.507Z",
        "end_source": "poll",
        "live": true,
        "title": "進撃の巨人３ 最終日 ネタバレあり©諫山創・講談社／「進撃の巨人」The Final Season製作委員会 ©2026 コーエーテクモゲームス←何度も言う「あけましておめでとう」と",
@@ -5107,14 +5107,14 @@
       },
       {
        "stream_id": "316924443121",
-       "start": "2027-01-01T09:00:15.000Z",
-       "end": "2027-01-01T09:40:40.037Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-01T09:00:20.000Z",
+       "end": "2027-01-01T09:48:13.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "賀正",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974782818",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/770dac1afe007f8801bb_yuyuta0702_316924443121_1798794015//thumb/thumb0-320x180.jpg"
       }
      ]
     }
