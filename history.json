@@ -1775,6 +1775,17 @@
        "game": "Just Chatting",
        "url": "https://www.twitch.tv/videos/2974801520",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/23ce24445f1a2beaed4a_kato_junichi0817_316936326642_1798797268//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316927067761",
+       "start": "2027-01-01T23:34:35.000Z",
+       "end": "2027-01-01T23:41:06.718Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "１２時にいったん終わります",
+       "game": "Just Chatting",
+       "url": "https://www.twitch.tv/kato_junichi0817",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
       }
      ]
     },
