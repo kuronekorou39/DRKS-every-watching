@@ -3009,14 +3009,14 @@
       },
       {
        "stream_id": "316935139826",
-       "start": "2027-01-01T03:28:36.000Z",
-       "end": "2027-01-01T04:40:25.478Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-01T03:28:41.000Z",
+       "end": "2027-01-01T04:42:50.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "あけおめ！３日分の雑煮をつくるお！放送！",
        "game": "Just Chatting",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2974625554",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/f2201340bd22cda0c8c3_indegnasen0706_316935139826_1798774116//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -3956,7 +3956,7 @@
       {
        "stream_id": "kick-2027-01-01T03:20:14.000Z",
        "start": "2027-01-01T03:20:14.000Z",
-       "end": "2027-01-01T04:40:25.479Z",
+       "end": "2027-01-01T04:50:26.041Z",
        "end_source": "poll",
        "live": true,
        "title": "新年放送",
