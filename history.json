@@ -3054,7 +3054,7 @@
       {
        "stream_id": "316928864497",
        "start": "2027-01-02T09:46:52.000Z",
-       "end": "2027-01-02T15:51:47.883Z",
+       "end": "2027-01-02T16:01:48.922Z",
        "end_source": "poll",
        "live": true,
        "title": "まさか下宿生が美女ですいって？２ 全エンド攻略放送！←俺は何度でも言うぜ「あけましておめでとう」",
@@ -7778,14 +7778,14 @@
       },
       {
        "stream_id": "316940687602",
-       "start": "2027-01-02T10:16:34.000Z",
-       "end": "2027-01-02T15:51:47.884Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-02T10:16:41.000Z",
+       "end": "2027-01-02T15:58:55.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "ジャンプキング3面クリアー3",
        "game": "Jump King",
-       "url": "https://www.twitch.tv/assarisyoko1",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2975742127",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/5974834e2f9d5eac5cd1_assarisyoko1_316940687602_1798884994//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -8832,7 +8832,7 @@
       {
        "stream_id": "316929384561",
        "start": "2027-01-02T12:01:52.000Z",
-       "end": "2027-01-02T15:51:47.884Z",
+       "end": "2027-01-02T16:01:48.924Z",
        "end_source": "poll",
        "live": true,
        "title": "ポゴやる俺はやる",
