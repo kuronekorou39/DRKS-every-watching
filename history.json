@@ -3053,14 +3053,14 @@
       },
       {
        "stream_id": "316928864497",
-       "start": "2027-01-02T09:46:52.000Z",
-       "end": "2027-01-02T18:21:59.610Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-02T09:46:58.000Z",
+       "end": "2027-01-02T18:26:30.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "まさか下宿生が美女ですいって？２ 全エンド攻略放送！←俺は何度でも言うぜ「あけましておめでとう」",
        "game": "Five Hearts Under One Roof 2",
-       "url": "https://www.twitch.tv/indegnasen0706",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2975730286",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/8bbfe9ca17bade977080_indegnasen0706_316928864497_1798883212//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -8832,7 +8832,7 @@
       {
        "stream_id": "316929384561",
        "start": "2027-01-02T12:01:52.000Z",
-       "end": "2027-01-02T18:21:59.612Z",
+       "end": "2027-01-02T18:31:59.898Z",
        "end_source": "poll",
        "live": true,
        "title": "ポゴやる俺はやる",
