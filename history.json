@@ -3054,7 +3054,7 @@
       {
        "stream_id": "316928864497",
        "start": "2027-01-02T09:46:52.000Z",
-       "end": "2027-01-02T11:51:47.699Z",
+       "end": "2027-01-02T12:01:47.945Z",
        "end_source": "poll",
        "live": true,
        "title": "まさか下宿生が美女ですいって？２ 全エンド攻略放送！←俺は何度でも言うぜ「あけましておめでとう」",
@@ -4016,6 +4016,17 @@
        "live": false,
        "title": "漢の放送",
        "game": "Pachinko",
+       "url": "https://kick.com/mokoutoaruotoko",
+       "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
+      },
+      {
+       "stream_id": "kick-2027-01-02T11:56:24.000Z",
+       "start": "2027-01-02T11:56:24.000Z",
+       "end": "2027-01-02T12:01:47.946Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "うおｗクカｗどわｗクイヤｗ最後の餃子ｗ龍になるつもりかｗあｗうゆｗ",
+       "game": "Just Chatting",
        "url": "https://kick.com/mokoutoaruotoko",
        "thumb": "https://web.kick.com/api/v1/channels/56495977/thumbnail.jpeg?height=720"
       }
@@ -5185,7 +5196,7 @@
       {
        "stream_id": "316940568818",
        "start": "2027-01-02T09:41:24.000Z",
-       "end": "2027-01-02T11:51:47.700Z",
+       "end": "2027-01-02T12:01:47.946Z",
        "end_source": "poll",
        "live": true,
        "title": "新年祝い！放課後ゲリラ軽音部( ﾟДﾟ)【king knu～紅白の続き編】feat天才おにや",
@@ -7768,7 +7779,7 @@
       {
        "stream_id": "316940687602",
        "start": "2027-01-02T10:16:34.000Z",
-       "end": "2027-01-02T11:51:47.701Z",
+       "end": "2027-01-02T12:01:47.947Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリアー3",
