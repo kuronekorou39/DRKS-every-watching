@@ -3054,7 +3054,7 @@
       {
        "stream_id": "316928864497",
        "start": "2027-01-02T09:46:52.000Z",
-       "end": "2027-01-02T14:11:47.517Z",
+       "end": "2027-01-02T14:21:47.565Z",
        "end_source": "poll",
        "live": true,
        "title": "まさか下宿生が美女ですいって？２ 全エンド攻略放送！←俺は何度でも言うぜ「あけましておめでとう」",
@@ -5195,14 +5195,14 @@
       },
       {
        "stream_id": "316940568818",
-       "start": "2027-01-02T09:41:24.000Z",
-       "end": "2027-01-02T14:11:47.518Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-02T09:41:29.000Z",
+       "end": "2027-01-02T14:13:38.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "リズム←新年スマブラ←新年祝い！放課後ゲリラ軽音部( ﾟДﾟ)【king knu～紅白の続き編】feat天才おにや",
        "game": "Rhythm Heaven Groove",
-       "url": "https://www.twitch.tv/yuyuta0702",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yuyuta0702-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2975728235",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/80131cba2cfeb680a0b6_yuyuta0702_316940568818_1798882884//thumb/thumb0-320x180.jpg"
       }
      ]
     }
@@ -7779,7 +7779,7 @@
       {
        "stream_id": "316940687602",
        "start": "2027-01-02T10:16:34.000Z",
-       "end": "2027-01-02T14:11:47.518Z",
+       "end": "2027-01-02T14:21:47.566Z",
        "end_source": "poll",
        "live": true,
        "title": "ジャンプキング3面クリアー3",
@@ -8832,7 +8832,7 @@
       {
        "stream_id": "316929384561",
        "start": "2027-01-02T12:01:52.000Z",
-       "end": "2027-01-02T14:11:47.519Z",
+       "end": "2027-01-02T14:21:47.566Z",
        "end_source": "poll",
        "live": true,
        "title": "ポゴやる俺はやる",
