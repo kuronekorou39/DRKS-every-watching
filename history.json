@@ -3054,7 +3054,7 @@
       {
        "stream_id": "316928864497",
        "start": "2027-01-02T09:46:52.000Z",
-       "end": "2027-01-02T10:11:30.954Z",
+       "end": "2027-01-02T10:21:30.310Z",
        "end_source": "poll",
        "live": true,
        "title": "俺は何度でも言うぜ「あけましておめでとう」",
@@ -5185,7 +5185,7 @@
       {
        "stream_id": "316940568818",
        "start": "2027-01-02T09:41:24.000Z",
-       "end": "2027-01-02T10:11:30.955Z",
+       "end": "2027-01-02T10:21:30.311Z",
        "end_source": "poll",
        "live": true,
        "title": "新年祝い！放課後ゲリラ軽音部( ﾟДﾟ)【king knu～紅白の続き編】feat天才おにや",
@@ -7764,6 +7764,17 @@
        "game": "Jump King",
        "url": "https://www.twitch.tv/videos/2974822426",
        "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/40451408d6b008a81a22_assarisyoko1_316936515442_1798800681//thumb/thumb0-320x180.jpg"
+      },
+      {
+       "stream_id": "316940687602",
+       "start": "2027-01-02T10:16:34.000Z",
+       "end": "2027-01-02T10:21:30.312Z",
+       "end_source": "poll",
+       "live": true,
+       "title": "ジャンプキング3面クリアー3",
+       "game": "Jump King",
+       "url": "https://www.twitch.tv/assarisyoko1",
+       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_assarisyoko1-320x180.jpg"
       }
      ]
     }
