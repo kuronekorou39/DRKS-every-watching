@@ -1778,14 +1778,14 @@
       },
       {
        "stream_id": "316927067761",
-       "start": "2027-01-01T23:34:35.000Z",
-       "end": "2027-01-02T01:51:17.902Z",
-       "end_source": "poll",
-       "live": true,
+       "start": "2027-01-01T23:34:41.000Z",
+       "end": "2027-01-02T01:52:06.000Z",
+       "end_source": "vod",
+       "live": false,
        "title": "１２時にいったん終わります",
        "game": "Dead by Daylight",
-       "url": "https://www.twitch.tv/kato_junichi0817",
-       "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg"
+       "url": "https://www.twitch.tv/videos/2975360233",
+       "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/768381111285054f2b08_kato_junichi0817_316927067761_1798846475//thumb/thumb0-320x180.jpg"
       }
      ]
     },
